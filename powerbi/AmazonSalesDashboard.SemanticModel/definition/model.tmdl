@@ -1,0 +1,16 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["sales_summary", "sales_by_month", "cancelled_by_category", "top_states"]
+
+ref table sales_summary
+ref table sales_by_month
+ref table cancelled_by_category
+ref table top_states

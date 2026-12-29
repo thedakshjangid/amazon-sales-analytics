@@ -1,6 +1,6 @@
 from flask import Flask, request, jsonify
 from datetime import datetime
-import sqlite3 # Using sqlite for mock simplicity, in production this is MySQL
+import sqlite3
 import os
 
 app = Flask(__name__)
@@ -13,23 +13,25 @@ def get_db_connection():
 
 def validate_sales_payload(data):
     """
-    Data Quality & Validation Check:
     Ensures required fields exist, data types are correct, and quantities are logical.
     """
+    if not isinstance(data, dict):
+        return False, "Body must be a JSON object"
+
     required_fields = ['product_id', 'quantity_sold', 'sale_price', 'sale_date']
     for field in required_fields:
         if field not in data:
             return False, f"Missing required field: {field}"
     
-    if not isinstance(data['quantity_sold'], int) or data['quantity_sold'] <= 0:
+    if type(data['quantity_sold']) is not int or data['quantity_sold'] <= 0:
         return False, "quantity_sold must be a positive integer"
         
-    if not (isinstance(data['sale_price'], float) or isinstance(data['sale_price'], int)) or data['sale_price'] < 0:
-        return False, "sale_price must be a positive number"
+    if type(data['sale_price']) not in (int, float) or data['sale_price'] < 0:
+        return False, "sale_price must be 0 or more"
         
     try:
         datetime.strptime(data['sale_date'], '%Y-%m-%d')
-    except ValueError:
+    except (TypeError, ValueError):
         return False, "sale_date must be in YYYY-MM-DD format"
         
     return True, "Valid payload"
@@ -39,39 +41,38 @@ def record_sale():
     """
     Ingests raw sales data, performs validation, and updates the inventory database.
     """
-    payload = request.json
+    payload = request.get_json(silent=True)
     
     # 1. Data Validation
     is_valid, message = validate_sales_payload(payload)
     if not is_valid:
         return jsonify({"status": "error", "message": f"Data Quality Error: {message}"}), 400
         
-    # 2. Database Insertion (ETL Source)
+    # 2. Save the sale and reduce the stock in one transaction
     conn = get_db_connection()
     cursor = conn.cursor()
     
     try:
         # Check if product exists
-        cursor.execute("SELECT current_stock FROM products WHERE id = ?", (payload['product_id'],))
+        cursor.execute("SELECT id FROM products WHERE id = ?", (payload['product_id'],))
         product = cursor.fetchone()
         
         if not product:
             return jsonify({"status": "error", "message": "Product not found"}), 404
             
-        # Reconciliation Check: Ensure sufficient stock
-        if product['current_stock'] < payload['quantity_sold']:
-             return jsonify({"status": "error", "message": "Reconciliation Error: Insufficient stock"}), 400
-             
+        # Reduce stock only if there is enough. Checking and updating in one
+        # statement means two sales at the same time cannot oversell.
+        cursor.execute(
+            "UPDATE products SET current_stock = current_stock - ? WHERE id = ? AND current_stock >= ?",
+            (payload['quantity_sold'], payload['product_id'], payload['quantity_sold'])
+        )
+        if cursor.rowcount == 0:
+            return jsonify({"status": "error", "message": "Insufficient stock"}), 400
+
         # Record sale
         cursor.execute(
             "INSERT INTO sales (product_id, quantity, sale_price, sale_date) VALUES (?, ?, ?, ?)",
             (payload['product_id'], payload['quantity_sold'], payload['sale_price'], payload['sale_date'])
-        )
-        
-        # Deduct inventory
-        cursor.execute(
-            "UPDATE products SET current_stock = current_stock - ? WHERE id = ?",
-            (payload['quantity_sold'], payload['product_id'])
         )
         
         conn.commit()
@@ -81,12 +82,12 @@ def record_sale():
     finally:
         conn.close()
         
-    return jsonify({"status": "success", "message": "Sale recorded and inventory reconciled successfully."}), 201
+    return jsonify({"status": "success", "message": "Sale recorded and stock updated."}), 201
 
 @app.route('/api/inventory', methods=['GET'])
 def get_inventory():
     """
-    Endpoint for Power BI to extract current inventory statuses for the dashboard.
+    Returns the current stock and price of every product.
     """
     conn = get_db_connection()
     cursor = conn.cursor()
@@ -108,4 +109,4 @@ def init_db():
 
 if __name__ == '__main__':
     init_db()
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    app.run(port=5000)

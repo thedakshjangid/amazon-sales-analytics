@@ -1,56 +1,65 @@
-# Amazon Sales Data Analytics & Inventory System
+# Amazon Sales Analysis & Stock API
 
-This repository contains the backend API and database schemas for the **Amazon Sales Data Analytics & Inventory System**, a robust data engineering project designed to manage inventory and provide actionable sales insights via ETL pipelines.
+Which products bring in the money, and which orders get cancelled most?
 
-## Overview
+The main part analyses about **129,000 real order lines** from an Indian clothing seller on Amazon.in (31 March to 29 June 2022). A second, smaller part is a Flask API that records a sale and reduces the stock.
 
-The system bridges a Flask-driven REST API with a MySQL relational database to structure data movement, reduce manual tracking overhead, and validate incoming data streams. It is built with a focus on data quality, structured data movement, and automated reporting.
+## What I found
 
-## Key Features
+| | |
+|---|---|
+| Orders | 120,378 (128,969 product lines) |
+| Net sales | Rs 7.03 crore |
+| Cancelled | 14.2% of order lines |
 
-- **Relational Database Design**: Engineered a normalized MySQL schema for tracking inventory levels, product metadata, and Amazon sales records.
-- **REST API (Flask)**: Secure and structured endpoints for data ingestion, ensuring that all data movement between the application layer and the database is validated.
-- **Data Validation**: Implemented strict validation checks at the API layer to prevent dirty data from corrupting the sales analytics tables.
-- **Power BI / Power Query Integration**: Raw sales datasets are ingested, cleaned, and consistency-checked using Power Query ETL transformations before being served to interactive Power BI dashboards.
-- **SQL Exploratory Data Analysis (EDA)**: Complex SQL queries to identify data patterns, surface sales trends, and reconcile inventory discrepancies.
+1. **Two categories make most of the money.** Sets (49.8%) and kurtas (27.1%) are about 77% of net sales.
+2. **Orders the seller ships are cancelled more often** than orders Amazon ships: 17.5% vs 12.8%. The gap is there in all four big categories.
+3. **Sales slowed down.** Net sales fell from about Rs 8.6 lakh a day in April to Rs 7.3 lakh a day in June.
 
-## Technologies Used
+![Cancelled share by category](sales_analysis/output/cancelled_by_category.png)
 
-- **Backend**: Python, Flask
-- **Database**: MySQL, SQLAlchemy
-- **Data Analytics & ETL**: Power BI, Power Query, SQL
-- **Data Engineering**: Data Validation, Data Reconciliation, Exploratory Data Analysis
+**What I would suggest:** move some of the seller-shipped products to Amazon shipping as a small test, and see if cancellations fall.
 
-## System Architecture
+## What this data cannot say
 
-1. **Ingestion**: Raw sales and inventory data is pushed via the Flask REST API.
-2. **Validation**: Python scripts validate data types, handle missing values, and execute reconciliation checks against existing inventory counts.
-3. **Storage**: Validated data is committed to the MySQL database.
-4. **ETL & Visualization**: Power BI connects to the MySQL instance, pulling data via Power Query for final cleaning and visualization.
+- It shows that seller-shipped orders are cancelled more, not why. Seller-shipped orders also use the slower Standard delivery, so slow delivery could be the real reason.
+- Returns can't be compared, because the file only records returns for seller-shipped orders.
+- It has no costs, so there is no profit here. It covers one seller and three months.
 
-## Setup Instructions
+## How I cleaned the data
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/thedakshjangid/amazon-sales-analytics.git
-   cd amazon-sales-analytics
-   ```
+- Removed 6 exact duplicate rows.
+- Joined different spellings of the same state (69 names became 38, for example "RJ" and "Rajsthan" became Rajasthan).
+- Grouped 13 order statuses into 4: shipped, pending, cancelled, returned or lost.
+- Left 7,792 blank amounts blank instead of turning them into 0. Almost all of them are cancelled orders.
 
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+Net sales means the amount of all lines that were not cancelled, returned or lost.
 
-3. Initialize the database:
-   ```bash
-   mysql -u root -p < schema.sql
-   ```
+## Run the analysis
 
-4. Run the Flask application:
-   ```bash
-   python app.py
-   ```
+The raw file is 68 MB, so it is not in this repo. Download "Amazon Sale Report.csv" from Kaggle (search for "E-Commerce Sales Dataset") and put it in `sales_analysis/data/`.
 
-## Future Enhancements
-- Migration of the ETL pipeline to Databricks for distributed processing.
-- Implementation of automated data quality checks using Great Expectations.
+```bash
+pip install -r requirements.txt
+python sales_analysis/clean_data.py    # clean the CSV and load it into SQLite
+python sales_analysis/run_queries.py   # run the 6 SQL queries
+python sales_analysis/make_chart.py    # draw the chart
+```
+
+The queries are in [queries.sql](sales_analysis/queries.sql). The Power BI dashboard is in `powerbi/`: open `AmazonSalesDashboard.pbip` and click Refresh.
+
+## Stock API
+
+`app.py` is a small Flask API using SQLite and 4 made-up products. It is separate from the analysis above.
+
+- `POST /api/sales` checks the sale, saves it and reduces the stock in one transaction. It refuses a sale if there is not enough stock.
+- `GET /api/inventory` returns the current stock and prices.
+
+```bash
+python app.py
+python -m pytest tests
+```
+
+## AI help
+
+An AI assistant (Claude) helped write the code and text in this project.

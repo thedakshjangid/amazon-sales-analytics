@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AmazonSalesDashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "68896d59-2885-5447-87bc-3ca25387c98e"
+  }
+}

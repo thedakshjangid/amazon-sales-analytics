@@ -1,5 +1,4 @@
--- MySQL Database Schema for Amazon Sales Analytics & Inventory
--- This schema normalizes product data, inventory logs, and raw sales data for ETL processes.
+-- SQLite tables for the stock API: products and their sales
 
 CREATE TABLE products (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -21,17 +20,7 @@ CREATE TABLE sales (
     FOREIGN KEY (product_id) REFERENCES products(id)
 );
 
-CREATE TABLE inventory_reconciliation_logs (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    product_id INTEGER NOT NULL,
-    previous_stock INTEGER NOT NULL,
-    new_stock INTEGER NOT NULL,
-    reason VARCHAR(255) NOT NULL,
-    logged_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (product_id) REFERENCES products(id)
-);
-
--- Mock Initial Data
+-- Made-up sample data
 INSERT INTO products (sku, name, category, current_stock, unit_price) VALUES
 ('AMZ-ELC-001', 'Wireless Noise-Cancelling Headphones', 'Electronics', 150, 89.99),
 ('AMZ-SPO-120', 'Yoga Mat Premium', 'Sports & Fitness', 300, 25.50),

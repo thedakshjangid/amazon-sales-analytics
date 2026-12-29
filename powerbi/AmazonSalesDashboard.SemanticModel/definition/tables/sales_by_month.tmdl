@@ -1,0 +1,51 @@
+table sales_by_month
+	lineageTag: 597fba04-d0c2-591c-aa8b-7a00bb7049b5
+
+	measure 'Net sales per day (Rs lakh)' = SUM(sales_by_month[net_sales_per_day_rs]) / 100000
+		formatString: 0.00
+		lineageTag: 3fff99e5-3cc3-59d8-8342-70f9e711c1c6
+
+	column month
+		dataType: string
+		lineageTag: 313f1a86-faca-5c99-bed6-e6bd60cdcebb
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column days
+		dataType: int64
+		lineageTag: e2c44f79-a288-5ec3-aff7-6b77e4941100
+		summarizeBy: none
+		sourceColumn: days
+
+		annotation SummarizationSetBy = User
+
+	column order_lines
+		dataType: int64
+		lineageTag: 875c12e8-d7e1-546d-9214-ded556ea99e9
+		summarizeBy: none
+		sourceColumn: order_lines
+
+		annotation SummarizationSetBy = User
+
+	column net_sales_per_day_rs
+		dataType: double
+		lineageTag: d66c8b39-10ce-5326-b84b-6784d101b75e
+		summarizeBy: none
+		sourceColumn: net_sales_per_day_rs
+
+		annotation SummarizationSetBy = User
+
+	partition sales_by_month = m
+		mode: import
+		source =
+				let
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText("VcrBDcAwCAPAXXinlWsChFmi7L9G4dFHP7Zs3d5CkBemDFFUzIRb9TLzyRtyxmf61qcNoVEdFljxM143s2F49gjasmxzXg==", BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"month", "days", "order_lines", "net_sales_per_day_rs"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"month", type text}, {"days", Int64.Type}, {"order_lines", Int64.Type}, {"net_sales_per_day_rs", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

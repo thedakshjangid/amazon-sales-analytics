@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AmazonSalesDashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "63362f44-e3e9-5f0b-bb5d-f2546236094c"
+  }
+}

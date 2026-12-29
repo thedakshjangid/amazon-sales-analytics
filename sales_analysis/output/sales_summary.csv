@@ -1,0 +1,2641 @@
+month,category,shipped_by,outcome,state,order_lines,amount_rs
+2022-03,Blouse,Seller,Shipped,Uttar Pradesh,1,280.0
+2022-03,Ethnic Dress,Amazon,Cancelled,Maharashtra,1,1099.0
+2022-03,Kurta,Amazon,Cancelled,Uttar Pradesh,1,0.0
+2022-03,Kurta,Amazon,Shipped,Andhra Pradesh,2,1137.0
+2022-03,Kurta,Amazon,Shipped,Bihar,2,1119.0
+2022-03,Kurta,Amazon,Shipped,Chandigarh,1,353.0
+2022-03,Kurta,Amazon,Shipped,Gujarat,5,1822.0
+2022-03,Kurta,Amazon,Shipped,Haryana,5,1539.0
+2022-03,Kurta,Amazon,Shipped,Karnataka,10,4686.0
+2022-03,Kurta,Amazon,Shipped,Kerala,2,898.0
+2022-03,Kurta,Amazon,Shipped,Madhya Pradesh,1,499.0
+2022-03,Kurta,Amazon,Shipped,Maharashtra,11,6056.0
+2022-03,Kurta,Amazon,Shipped,Odisha,3,1181.0
+2022-03,Kurta,Amazon,Shipped,Rajasthan,1,324.0
+2022-03,Kurta,Amazon,Shipped,Tamil Nadu,7,3078.0
+2022-03,Kurta,Amazon,Shipped,Telangana,1,499.0
+2022-03,Kurta,Amazon,Shipped,Uttar Pradesh,8,3697.0
+2022-03,Kurta,Amazon,Shipped,West Bengal,7,3645.0
+2022-03,Kurta,Seller,Cancelled,Haryana,1,416.19
+2022-03,Kurta,Seller,Cancelled,Karnataka,1,471.43
+2022-03,Kurta,Seller,Cancelled,Tamil Nadu,1,360.95
+2022-03,Kurta,Seller,Shipped,Jharkhand,1,499.0
+2022-03,Kurta,Seller,Shipped,Karnataka,1,364.0
+2022-03,Kurta,Seller,Shipped,Kerala,1,248.0
+2022-03,Kurta,Seller,Shipped,Rajasthan,1,490.0
+2022-03,Kurta,Seller,Shipped,West Bengal,2,874.0
+2022-03,Set,Amazon,Cancelled,Karnataka,2,698.0
+2022-03,Set,Amazon,Cancelled,Madhya Pradesh,1,0.0
+2022-03,Set,Amazon,Cancelled,Maharashtra,2,1112.0
+2022-03,Set,Amazon,Cancelled,Telangana,3,542.0
+2022-03,Set,Amazon,Cancelled,West Bengal,2,0.0
+2022-03,Set,Amazon,Shipped,Andhra Pradesh,1,688.0
+2022-03,Set,Amazon,Shipped,Bihar,3,2519.0
+2022-03,Set,Amazon,Shipped,Chhattisgarh,1,899.0
+2022-03,Set,Amazon,Shipped,Delhi,9,7070.0
+2022-03,Set,Amazon,Shipped,Goa,1,542.0
+2022-03,Set,Amazon,Shipped,Gujarat,2,1224.0
+2022-03,Set,Amazon,Shipped,Haryana,2,1442.0
+2022-03,Set,Amazon,Shipped,Jharkhand,1,599.0
+2022-03,Set,Amazon,Shipped,Karnataka,8,6517.0
+2022-03,Set,Amazon,Shipped,Kerala,4,2382.0
+2022-03,Set,Amazon,Shipped,Maharashtra,8,7111.0
+2022-03,Set,Amazon,Shipped,Odisha,3,1892.0
+2022-03,Set,Amazon,Shipped,Rajasthan,1,698.0
+2022-03,Set,Amazon,Shipped,Tamil Nadu,2,1798.0
+2022-03,Set,Amazon,Shipped,Telangana,3,1940.0
+2022-03,Set,Amazon,Shipped,Uttar Pradesh,5,4304.0
+2022-03,Set,Amazon,Shipped,Uttarakhand,1,1138.0
+2022-03,Set,Amazon,Shipped,West Bengal,5,4454.0
+2022-03,Set,Seller,Returned or lost,Uttar Pradesh,1,627.0
+2022-03,Set,Seller,Shipped,Bihar,1,999.0
+2022-03,Set,Seller,Shipped,Maharashtra,1,730.0
+2022-03,Set,Seller,Shipped,Tamil Nadu,1,1271.0
+2022-03,Set,Seller,Shipped,Tripura,1,688.0
+2022-03,Top,Amazon,Shipped,Andhra Pradesh,1,798.0
+2022-03,Top,Amazon,Shipped,Delhi,1,354.0
+2022-03,Top,Amazon,Shipped,Karnataka,2,808.0
+2022-03,Top,Amazon,Shipped,Maharashtra,1,259.0
+2022-03,Top,Amazon,Shipped,Tamil Nadu,2,1297.0
+2022-03,Top,Amazon,Shipped,Uttar Pradesh,1,549.0
+2022-03,Top,Seller,Shipped,Gujarat,1,446.0
+2022-03,Western Dress,Amazon,Shipped,Gujarat,1,1099.0
+2022-03,Western Dress,Amazon,Shipped,Telangana,1,1099.0
+2022-03,Western Dress,Seller,Cancelled,Jammu & Kashmir,1,724.76
+2022-03,Western Dress,Seller,Cancelled,Kerala,2,1449.52
+2022-03,Western Dress,Seller,Shipped,Andhra Pradesh,1,998.0
+2022-03,Western Dress,Seller,Shipped,Tamil Nadu,1,761.0
+2022-03,Western Dress,Seller,Shipped,Uttar Pradesh,2,1522.0
+2022-04,Blouse,Amazon,Cancelled,Delhi,3,493.0
+2022-04,Blouse,Amazon,Cancelled,Gujarat,1,625.0
+2022-04,Blouse,Amazon,Cancelled,Haryana,1,0.0
+2022-04,Blouse,Amazon,Cancelled,Karnataka,8,2271.0
+2022-04,Blouse,Amazon,Cancelled,Kerala,1,0.0
+2022-04,Blouse,Amazon,Cancelled,Madhya Pradesh,2,884.0
+2022-04,Blouse,Amazon,Cancelled,Maharashtra,4,1750.0
+2022-04,Blouse,Amazon,Cancelled,Punjab,1,0.0
+2022-04,Blouse,Amazon,Cancelled,Tamil Nadu,3,1250.0
+2022-04,Blouse,Amazon,Cancelled,Telangana,2,339.0
+2022-04,Blouse,Amazon,Cancelled,Uttar Pradesh,2,838.0
+2022-04,Blouse,Amazon,Cancelled,West Bengal,3,0.0
+2022-04,Blouse,Amazon,Shipped,Andhra Pradesh,9,4561.0
+2022-04,Blouse,Amazon,Shipped,Assam,5,2299.0
+2022-04,Blouse,Amazon,Shipped,Bihar,6,3075.0
+2022-04,Blouse,Amazon,Shipped,Chhattisgarh,4,1913.0
+2022-04,Blouse,Amazon,Shipped,Delhi,22,10004.0
+2022-04,Blouse,Amazon,Shipped,Goa,6,2562.0
+2022-04,Blouse,Amazon,Shipped,Gujarat,15,6104.0
+2022-04,Blouse,Amazon,Shipped,Haryana,11,4150.0
+2022-04,Blouse,Amazon,Shipped,Himachal Pradesh,1,419.0
+2022-04,Blouse,Amazon,Shipped,Jharkhand,4,1786.0
+2022-04,Blouse,Amazon,Shipped,Karnataka,42,22144.0
+2022-04,Blouse,Amazon,Shipped,Kerala,4,1960.0
+2022-04,Blouse,Amazon,Shipped,Madhya Pradesh,4,2091.0
+2022-04,Blouse,Amazon,Shipped,Maharashtra,35,17846.0
+2022-04,Blouse,Amazon,Shipped,Manipur,3,1143.0
+2022-04,Blouse,Amazon,Shipped,Odisha,3,1534.0
+2022-04,Blouse,Amazon,Shipped,Puducherry,1,419.0
+2022-04,Blouse,Amazon,Shipped,Punjab,3,1417.0
+2022-04,Blouse,Amazon,Shipped,Rajasthan,4,1916.0
+2022-04,Blouse,Amazon,Shipped,Tamil Nadu,13,6885.0
+2022-04,Blouse,Amazon,Shipped,Telangana,22,9870.0
+2022-04,Blouse,Amazon,Shipped,Tripura,1,372.0
+2022-04,Blouse,Amazon,Shipped,Uttar Pradesh,29,13282.0
+2022-04,Blouse,Amazon,Shipped,Uttarakhand,3,1262.0
+2022-04,Blouse,Amazon,Shipped,West Bengal,11,6041.0
+2022-04,Blouse,Seller,Cancelled,Jharkhand,1,595.24
+2022-04,Blouse,Seller,Cancelled,Karnataka,6,2498.1
+2022-04,Blouse,Seller,Cancelled,Kerala,1,322.86
+2022-04,Blouse,Seller,Cancelled,Madhya Pradesh,2,883.81
+2022-04,Blouse,Seller,Cancelled,Maharashtra,4,2933.33
+2022-04,Blouse,Seller,Cancelled,Tamil Nadu,4,1998.1
+2022-04,Blouse,Seller,Cancelled,Telangana,3,438.1
+2022-04,Blouse,Seller,Cancelled,Uttar Pradesh,4,1267.62
+2022-04,Blouse,Seller,Cancelled,West Bengal,1,519.05
+2022-04,Blouse,Seller,Returned or lost,Assam,1,518.0
+2022-04,Blouse,Seller,Returned or lost,Gujarat,1,869.0
+2022-04,Blouse,Seller,Returned or lost,Jharkhand,2,1170.0
+2022-04,Blouse,Seller,Returned or lost,Maharashtra,1,419.0
+2022-04,Blouse,Seller,Returned or lost,Tamil Nadu,1,545.0
+2022-04,Blouse,Seller,Shipped,Andhra Pradesh,4,1915.0
+2022-04,Blouse,Seller,Shipped,Assam,3,884.0
+2022-04,Blouse,Seller,Shipped,Delhi,5,2220.0
+2022-04,Blouse,Seller,Shipped,Gujarat,2,1210.0
+2022-04,Blouse,Seller,Shipped,Haryana,4,2202.0
+2022-04,Blouse,Seller,Shipped,Jharkhand,2,1084.0
+2022-04,Blouse,Seller,Shipped,Karnataka,23,12729.0
+2022-04,Blouse,Seller,Shipped,Kerala,5,2926.0
+2022-04,Blouse,Seller,Shipped,Madhya Pradesh,1,493.0
+2022-04,Blouse,Seller,Shipped,Maharashtra,14,6896.0
+2022-04,Blouse,Seller,Shipped,Odisha,3,1298.0
+2022-04,Blouse,Seller,Shipped,Punjab,2,701.0
+2022-04,Blouse,Seller,Shipped,Rajasthan,1,493.0
+2022-04,Blouse,Seller,Shipped,Tamil Nadu,7,3887.0
+2022-04,Blouse,Seller,Shipped,Telangana,7,3315.0
+2022-04,Blouse,Seller,Shipped,Uttar Pradesh,7,2639.0
+2022-04,Blouse,Seller,Shipped,Uttarakhand,1,419.0
+2022-04,Blouse,Seller,Shipped,West Bengal,3,1790.0
+2022-04,Bottom,Amazon,Cancelled,Gujarat,1,518.0
+2022-04,Bottom,Amazon,Cancelled,Karnataka,4,0.0
+2022-04,Bottom,Amazon,Cancelled,Meghalaya,2,0.0
+2022-04,Bottom,Amazon,Cancelled,Punjab,2,629.0
+2022-04,Bottom,Amazon,Cancelled,Tamil Nadu,1,329.0
+2022-04,Bottom,Amazon,Cancelled,Telangana,1,241.0
+2022-04,Bottom,Amazon,Shipped,Andhra Pradesh,7,2054.0
+2022-04,Bottom,Amazon,Shipped,Arunachal Pradesh,1,518.0
+2022-04,Bottom,Amazon,Shipped,Assam,1,518.0
+2022-04,Bottom,Amazon,Shipped,Bihar,2,589.0
+2022-04,Bottom,Amazon,Shipped,Chandigarh,1,229.0
+2022-04,Bottom,Amazon,Shipped,Delhi,7,3295.0
+2022-04,Bottom,Amazon,Shipped,Goa,3,1381.0
+2022-04,Bottom,Amazon,Shipped,Gujarat,6,2081.0
+2022-04,Bottom,Amazon,Shipped,Haryana,3,1238.0
+2022-04,Bottom,Amazon,Shipped,Jharkhand,2,863.0
+2022-04,Bottom,Amazon,Shipped,Karnataka,16,5361.0
+2022-04,Bottom,Amazon,Shipped,Kerala,5,1693.0
+2022-04,Bottom,Amazon,Shipped,Maharashtra,24,9170.0
+2022-04,Bottom,Amazon,Shipped,Meghalaya,1,329.0
+2022-04,Bottom,Amazon,Shipped,Odisha,4,1324.0
+2022-04,Bottom,Amazon,Shipped,Punjab,2,747.0
+2022-04,Bottom,Amazon,Shipped,Rajasthan,4,1756.0
+2022-04,Bottom,Amazon,Shipped,Tamil Nadu,14,4497.0
+2022-04,Bottom,Amazon,Shipped,Telangana,5,1841.0
+2022-04,Bottom,Amazon,Shipped,Uttar Pradesh,6,2447.0
+2022-04,Bottom,Amazon,Shipped,Uttarakhand,4,1444.0
+2022-04,Bottom,Amazon,Shipped,West Bengal,10,3539.0
+2022-04,Bottom,Seller,Cancelled,Andhra Pradesh,1,359.05
+2022-04,Bottom,Seller,Cancelled,Gujarat,1,493.34
+2022-04,Bottom,Seller,Cancelled,Karnataka,2,613.34
+2022-04,Bottom,Seller,Cancelled,Maharashtra,4,685.72
+2022-04,Bottom,Seller,Returned or lost,Tamil Nadu,1,377.0
+2022-04,Bottom,Seller,Returned or lost,West Bengal,1,345.0
+2022-04,Bottom,Seller,Shipped,Delhi,1,518.0
+2022-04,Bottom,Seller,Shipped,Goa,1,518.0
+2022-04,Bottom,Seller,Shipped,Gujarat,3,1160.0
+2022-04,Bottom,Seller,Shipped,Haryana,1,518.0
+2022-04,Bottom,Seller,Shipped,Jammu & Kashmir,1,377.0
+2022-04,Bottom,Seller,Shipped,Karnataka,3,1223.0
+2022-04,Bottom,Seller,Shipped,Kerala,1,284.0
+2022-04,Bottom,Seller,Shipped,Maharashtra,6,1916.0
+2022-04,Bottom,Seller,Shipped,Manipur,1,360.0
+2022-04,Bottom,Seller,Shipped,Rajasthan,1,518.0
+2022-04,Bottom,Seller,Shipped,Tamil Nadu,4,1642.0
+2022-04,Bottom,Seller,Shipped,Uttar Pradesh,4,1391.0
+2022-04,Bottom,Seller,Shipped,West Bengal,4,1379.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Andhra Pradesh,1,0.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Delhi,1,0.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Gujarat,1,0.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Haryana,1,791.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Karnataka,3,1362.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Kerala,1,0.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Maharashtra,6,2189.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Odisha,1,0.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Tamil Nadu,5,0.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Telangana,2,1628.0
+2022-04,Ethnic Dress,Amazon,Cancelled,Uttar Pradesh,4,999.0
+2022-04,Ethnic Dress,Amazon,Shipped,Andhra Pradesh,10,7279.0
+2022-04,Ethnic Dress,Amazon,Shipped,Arunachal Pradesh,1,699.0
+2022-04,Ethnic Dress,Amazon,Shipped,Assam,2,776.0
+2022-04,Ethnic Dress,Amazon,Shipped,Bihar,3,2248.0
+2022-04,Ethnic Dress,Amazon,Shipped,Chandigarh,1,799.0
+2022-04,Ethnic Dress,Amazon,Shipped,Chhattisgarh,2,1391.0
+2022-04,Ethnic Dress,Amazon,Shipped,Delhi,10,5261.0
+2022-04,Ethnic Dress,Amazon,Shipped,Goa,4,2902.0
+2022-04,Ethnic Dress,Amazon,Shipped,Gujarat,9,5408.0
+2022-04,Ethnic Dress,Amazon,Shipped,Haryana,9,6849.0
+2022-04,Ethnic Dress,Amazon,Shipped,Jammu & Kashmir,1,569.0
+2022-04,Ethnic Dress,Amazon,Shipped,Karnataka,37,28428.0
+2022-04,Ethnic Dress,Amazon,Shipped,Kerala,7,5044.0
+2022-04,Ethnic Dress,Amazon,Shipped,Madhya Pradesh,6,5286.0
+2022-04,Ethnic Dress,Amazon,Shipped,Maharashtra,30,22552.0
+2022-04,Ethnic Dress,Amazon,Shipped,Mizoram,1,566.0
+2022-04,Ethnic Dress,Amazon,Shipped,Nagaland,2,1720.0
+2022-04,Ethnic Dress,Amazon,Shipped,Odisha,3,2739.0
+2022-04,Ethnic Dress,Amazon,Shipped,Punjab,2,1690.0
+2022-04,Ethnic Dress,Amazon,Shipped,Rajasthan,5,4131.0
+2022-04,Ethnic Dress,Amazon,Shipped,Tamil Nadu,18,13856.0
+2022-04,Ethnic Dress,Amazon,Shipped,Telangana,20,14753.0
+2022-04,Ethnic Dress,Amazon,Shipped,Uttar Pradesh,14,11653.0
+2022-04,Ethnic Dress,Amazon,Shipped,Uttarakhand,3,2640.0
+2022-04,Ethnic Dress,Amazon,Shipped,West Bengal,6,3814.0
+2022-04,Ethnic Dress,Seller,Cancelled,Andhra Pradesh,2,1609.52
+2022-04,Ethnic Dress,Seller,Cancelled,Chhattisgarh,1,804.76
+2022-04,Ethnic Dress,Seller,Cancelled,Gujarat,4,2229.52
+2022-04,Ethnic Dress,Seller,Cancelled,Haryana,1,686.67
+2022-04,Ethnic Dress,Seller,Cancelled,Himachal Pradesh,1,753.33
+2022-04,Ethnic Dress,Seller,Cancelled,Jharkhand,1,804.76
+2022-04,Ethnic Dress,Seller,Cancelled,Karnataka,2,804.76
+2022-04,Ethnic Dress,Seller,Cancelled,Madhya Pradesh,1,753.33
+2022-04,Ethnic Dress,Seller,Cancelled,Odisha,1,951.43
+2022-04,Ethnic Dress,Seller,Cancelled,Punjab,1,856.19
+2022-04,Ethnic Dress,Seller,Cancelled,Tamil Nadu,2,686.67
+2022-04,Ethnic Dress,Seller,Cancelled,Telangana,3,1756.19
+2022-04,Ethnic Dress,Seller,Cancelled,Uttar Pradesh,1,369.52
+2022-04,Ethnic Dress,Seller,Returned or lost,Haryana,1,845.0
+2022-04,Ethnic Dress,Seller,Returned or lost,Karnataka,1,845.0
+2022-04,Ethnic Dress,Seller,Returned or lost,Maharashtra,1,845.0
+2022-04,Ethnic Dress,Seller,Returned or lost,Odisha,1,999.0
+2022-04,Ethnic Dress,Seller,Returned or lost,Telangana,3,2589.0
+2022-04,Ethnic Dress,Seller,Returned or lost,Uttar Pradesh,1,845.0
+2022-04,Ethnic Dress,Seller,Shipped,Andhra Pradesh,2,1544.0
+2022-04,Ethnic Dress,Seller,Shipped,Assam,1,845.0
+2022-04,Ethnic Dress,Seller,Shipped,Bihar,2,1690.0
+2022-04,Ethnic Dress,Seller,Shipped,Chhattisgarh,1,388.0
+2022-04,Ethnic Dress,Seller,Shipped,Delhi,4,2931.0
+2022-04,Ethnic Dress,Seller,Shipped,Gujarat,4,3464.0
+2022-04,Ethnic Dress,Seller,Shipped,Haryana,6,4175.0
+2022-04,Ethnic Dress,Seller,Shipped,Karnataka,14,10686.0
+2022-04,Ethnic Dress,Seller,Shipped,Kerala,5,4139.0
+2022-04,Ethnic Dress,Seller,Shipped,Madhya Pradesh,1,783.0
+2022-04,Ethnic Dress,Seller,Shipped,Maharashtra,16,12768.0
+2022-04,Ethnic Dress,Seller,Shipped,Odisha,1,999.0
+2022-04,Ethnic Dress,Seller,Shipped,Punjab,1,699.0
+2022-04,Ethnic Dress,Seller,Shipped,Rajasthan,4,3234.0
+2022-04,Ethnic Dress,Seller,Shipped,Tamil Nadu,8,7122.0
+2022-04,Ethnic Dress,Seller,Shipped,Telangana,10,8234.0
+2022-04,Ethnic Dress,Seller,Shipped,Uttar Pradesh,7,4606.0
+2022-04,Ethnic Dress,Seller,Shipped,Uttarakhand,1,791.0
+2022-04,Ethnic Dress,Seller,Shipped,West Bengal,2,1512.0
+2022-04,Kurta,Amazon,Cancelled,Andaman & Nicobar,6,1736.0
+2022-04,Kurta,Amazon,Cancelled,Andhra Pradesh,118,27231.0
+2022-04,Kurta,Amazon,Cancelled,Assam,39,5773.0
+2022-04,Kurta,Amazon,Cancelled,Bihar,29,5569.0
+2022-04,Kurta,Amazon,Cancelled,Chandigarh,3,848.0
+2022-04,Kurta,Amazon,Cancelled,Chhattisgarh,8,2675.0
+2022-04,Kurta,Amazon,Cancelled,Delhi,59,14584.0
+2022-04,Kurta,Amazon,Cancelled,Goa,11,2676.0
+2022-04,Kurta,Amazon,Cancelled,Gujarat,44,11644.0
+2022-04,Kurta,Amazon,Cancelled,Haryana,41,6827.0
+2022-04,Kurta,Amazon,Cancelled,Himachal Pradesh,2,0.0
+2022-04,Kurta,Amazon,Cancelled,Jammu & Kashmir,10,2614.0
+2022-04,Kurta,Amazon,Cancelled,Jharkhand,24,3891.0
+2022-04,Kurta,Amazon,Cancelled,Karnataka,225,45409.0
+2022-04,Kurta,Amazon,Cancelled,Kerala,128,28252.0
+2022-04,Kurta,Amazon,Cancelled,Madhya Pradesh,22,4445.0
+2022-04,Kurta,Amazon,Cancelled,Maharashtra,275,60736.0
+2022-04,Kurta,Amazon,Cancelled,Manipur,1,453.0
+2022-04,Kurta,Amazon,Cancelled,Meghalaya,1,349.0
+2022-04,Kurta,Amazon,Cancelled,Mizoram,2,1014.0
+2022-04,Kurta,Amazon,Cancelled,Nagaland,1,0.0
+2022-04,Kurta,Amazon,Cancelled,Odisha,36,8839.0
+2022-04,Kurta,Amazon,Cancelled,Puducherry,9,799.0
+2022-04,Kurta,Amazon,Cancelled,Punjab,13,1315.0
+2022-04,Kurta,Amazon,Cancelled,Rajasthan,30,5445.0
+2022-04,Kurta,Amazon,Cancelled,Sikkim,1,399.0
+2022-04,Kurta,Amazon,Cancelled,Tamil Nadu,234,46120.0
+2022-04,Kurta,Amazon,Cancelled,Telangana,161,32762.0
+2022-04,Kurta,Amazon,Cancelled,Tripura,2,399.0
+2022-04,Kurta,Amazon,Cancelled,Unknown,1,399.0
+2022-04,Kurta,Amazon,Cancelled,Uttar Pradesh,100,23405.0
+2022-04,Kurta,Amazon,Cancelled,Uttarakhand,16,2503.0
+2022-04,Kurta,Amazon,Cancelled,West Bengal,101,20427.0
+2022-04,Kurta,Amazon,Pending,Uttarakhand,1,399.0
+2022-04,Kurta,Amazon,Shipped,Andaman & Nicobar,17,7032.0
+2022-04,Kurta,Amazon,Shipped,Andhra Pradesh,542,229550.0
+2022-04,Kurta,Amazon,Shipped,Arunachal Pradesh,5,2380.0
+2022-04,Kurta,Amazon,Shipped,Assam,158,67735.0
+2022-04,Kurta,Amazon,Shipped,Bihar,159,69023.0
+2022-04,Kurta,Amazon,Shipped,Chandigarh,13,5698.0
+2022-04,Kurta,Amazon,Shipped,Chhattisgarh,74,30872.0
+2022-04,Kurta,Amazon,Shipped,Dadra And Nagar,6,2111.0
+2022-04,Kurta,Amazon,Shipped,Delhi,522,222678.0
+2022-04,Kurta,Amazon,Shipped,Goa,120,52810.0
+2022-04,Kurta,Amazon,Shipped,Gujarat,362,146144.0
+2022-04,Kurta,Amazon,Shipped,Haryana,242,103126.0
+2022-04,Kurta,Amazon,Shipped,Himachal Pradesh,64,26859.0
+2022-04,Kurta,Amazon,Shipped,Jammu & Kashmir,45,20280.0
+2022-04,Kurta,Amazon,Shipped,Jharkhand,101,43069.0
+2022-04,Kurta,Amazon,Shipped,Karnataka,1582,683595.0
+2022-04,Kurta,Amazon,Shipped,Kerala,649,282195.0
+2022-04,Kurta,Amazon,Shipped,Ladakh,1,518.0
+2022-04,Kurta,Amazon,Shipped,Madhya Pradesh,183,79594.0
+2022-04,Kurta,Amazon,Shipped,Maharashtra,1885,811518.0
+2022-04,Kurta,Amazon,Shipped,Manipur,8,3301.0
+2022-04,Kurta,Amazon,Shipped,Meghalaya,15,5667.0
+2022-04,Kurta,Amazon,Shipped,Mizoram,2,1153.0
+2022-04,Kurta,Amazon,Shipped,Nagaland,3,1403.0
+2022-04,Kurta,Amazon,Shipped,Odisha,194,88778.0
+2022-04,Kurta,Amazon,Shipped,Puducherry,38,15668.0
+2022-04,Kurta,Amazon,Shipped,Punjab,144,61993.0
+2022-04,Kurta,Amazon,Shipped,Rajasthan,193,83934.0
+2022-04,Kurta,Amazon,Shipped,Sikkim,9,3947.0
+2022-04,Kurta,Amazon,Shipped,Tamil Nadu,1291,559220.0
+2022-04,Kurta,Amazon,Shipped,Telangana,992,427675.0
+2022-04,Kurta,Amazon,Shipped,Tripura,18,8031.0
+2022-04,Kurta,Amazon,Shipped,Unknown,3,1332.0
+2022-04,Kurta,Amazon,Shipped,Uttar Pradesh,800,351549.0
+2022-04,Kurta,Amazon,Shipped,Uttarakhand,123,53550.0
+2022-04,Kurta,Amazon,Shipped,West Bengal,659,292101.0
+2022-04,Kurta,Seller,Cancelled,Andaman & Nicobar,3,1330.48
+2022-04,Kurta,Seller,Cancelled,Andhra Pradesh,55,19451.42
+2022-04,Kurta,Seller,Cancelled,Arunachal Pradesh,1,411.43
+2022-04,Kurta,Seller,Cancelled,Assam,24,7999.99
+2022-04,Kurta,Seller,Cancelled,Bihar,17,5998.1
+2022-04,Kurta,Seller,Cancelled,Chandigarh,1,345.71
+2022-04,Kurta,Seller,Cancelled,Chhattisgarh,7,2870.48
+2022-04,Kurta,Seller,Cancelled,Delhi,66,21755.25
+2022-04,Kurta,Seller,Cancelled,Goa,10,3528.58
+2022-04,Kurta,Seller,Cancelled,Gujarat,38,13128.62
+2022-04,Kurta,Seller,Cancelled,Haryana,32,11913.34
+2022-04,Kurta,Seller,Cancelled,Himachal Pradesh,8,2053.34
+2022-04,Kurta,Seller,Cancelled,Jammu & Kashmir,5,824.76
+2022-04,Kurta,Seller,Cancelled,Jharkhand,16,4401.91
+2022-04,Kurta,Seller,Cancelled,Karnataka,134,38362.81
+2022-04,Kurta,Seller,Cancelled,Kerala,96,31942.81
+2022-04,Kurta,Seller,Cancelled,Madhya Pradesh,29,10416.18
+2022-04,Kurta,Seller,Cancelled,Maharashtra,218,71222.84
+2022-04,Kurta,Seller,Cancelled,Manipur,1,344.76
+2022-04,Kurta,Seller,Cancelled,Meghalaya,1,328.57
+2022-04,Kurta,Seller,Cancelled,Mizoram,3,380.0
+2022-04,Kurta,Seller,Cancelled,Nagaland,2,906.67
+2022-04,Kurta,Seller,Cancelled,Odisha,28,10642.86
+2022-04,Kurta,Seller,Cancelled,Puducherry,5,2002.86
+2022-04,Kurta,Seller,Cancelled,Punjab,11,2863.81
+2022-04,Kurta,Seller,Cancelled,Rajasthan,31,8680.02
+2022-04,Kurta,Seller,Cancelled,Sikkim,1,437.14
+2022-04,Kurta,Seller,Cancelled,Tamil Nadu,105,32041.86
+2022-04,Kurta,Seller,Cancelled,Telangana,97,33809.52
+2022-04,Kurta,Seller,Cancelled,Tripura,1,0.0
+2022-04,Kurta,Seller,Cancelled,Unknown,3,1140.0
+2022-04,Kurta,Seller,Cancelled,Uttar Pradesh,108,33153.33
+2022-04,Kurta,Seller,Cancelled,Uttarakhand,11,2958.09
+2022-04,Kurta,Seller,Cancelled,West Bengal,83,30421.94
+2022-04,Kurta,Seller,Returned or lost,Andhra Pradesh,18,7724.0
+2022-04,Kurta,Seller,Returned or lost,Assam,5,2279.0
+2022-04,Kurta,Seller,Returned or lost,Bihar,8,3888.0
+2022-04,Kurta,Seller,Returned or lost,Chandigarh,1,475.0
+2022-04,Kurta,Seller,Returned or lost,Chhattisgarh,3,1303.0
+2022-04,Kurta,Seller,Returned or lost,Delhi,20,8535.0
+2022-04,Kurta,Seller,Returned or lost,Goa,2,475.0
+2022-04,Kurta,Seller,Returned or lost,Gujarat,6,2851.0
+2022-04,Kurta,Seller,Returned or lost,Haryana,8,3662.0
+2022-04,Kurta,Seller,Returned or lost,Himachal Pradesh,2,1152.0
+2022-04,Kurta,Seller,Returned or lost,Jammu & Kashmir,3,1252.0
+2022-04,Kurta,Seller,Returned or lost,Jharkhand,8,3594.0
+2022-04,Kurta,Seller,Returned or lost,Karnataka,37,15064.0
+2022-04,Kurta,Seller,Returned or lost,Kerala,20,8705.0
+2022-04,Kurta,Seller,Returned or lost,Madhya Pradesh,15,5881.0
+2022-04,Kurta,Seller,Returned or lost,Maharashtra,44,19441.0
+2022-04,Kurta,Seller,Returned or lost,Manipur,1,499.0
+2022-04,Kurta,Seller,Returned or lost,Odisha,9,3901.0
+2022-04,Kurta,Seller,Returned or lost,Puducherry,3,1128.0
+2022-04,Kurta,Seller,Returned or lost,Punjab,11,5112.0
+2022-04,Kurta,Seller,Returned or lost,Rajasthan,8,3300.0
+2022-04,Kurta,Seller,Returned or lost,Tamil Nadu,40,16219.0
+2022-04,Kurta,Seller,Returned or lost,Telangana,29,12828.0
+2022-04,Kurta,Seller,Returned or lost,Uttar Pradesh,40,19144.0
+2022-04,Kurta,Seller,Returned or lost,Uttarakhand,5,2169.0
+2022-04,Kurta,Seller,Returned or lost,West Bengal,27,11694.0
+2022-04,Kurta,Seller,Shipped,Andaman & Nicobar,6,2281.0
+2022-04,Kurta,Seller,Shipped,Andhra Pradesh,223,94758.0
+2022-04,Kurta,Seller,Shipped,Arunachal Pradesh,4,1637.0
+2022-04,Kurta,Seller,Shipped,Assam,69,29572.0
+2022-04,Kurta,Seller,Shipped,Bihar,62,27241.0
+2022-04,Kurta,Seller,Shipped,Chandigarh,13,4914.0
+2022-04,Kurta,Seller,Shipped,Chhattisgarh,41,18359.0
+2022-04,Kurta,Seller,Shipped,Dadra And Nagar,4,1466.0
+2022-04,Kurta,Seller,Shipped,Delhi,235,103523.0
+2022-04,Kurta,Seller,Shipped,Goa,62,26327.0
+2022-04,Kurta,Seller,Shipped,Gujarat,167,74631.0
+2022-04,Kurta,Seller,Shipped,Haryana,138,62362.0
+2022-04,Kurta,Seller,Shipped,Himachal Pradesh,42,15636.0
+2022-04,Kurta,Seller,Shipped,Jammu & Kashmir,23,7923.0
+2022-04,Kurta,Seller,Shipped,Jharkhand,54,23307.0
+2022-04,Kurta,Seller,Shipped,Karnataka,657,280703.0
+2022-04,Kurta,Seller,Shipped,Kerala,296,129329.0
+2022-04,Kurta,Seller,Shipped,Madhya Pradesh,106,50226.0
+2022-04,Kurta,Seller,Shipped,Maharashtra,876,381664.0
+2022-04,Kurta,Seller,Shipped,Manipur,11,5241.0
+2022-04,Kurta,Seller,Shipped,Meghalaya,18,6827.0
+2022-04,Kurta,Seller,Shipped,Mizoram,2,953.0
+2022-04,Kurta,Seller,Shipped,Nagaland,2,854.0
+2022-04,Kurta,Seller,Shipped,Odisha,90,41851.0
+2022-04,Kurta,Seller,Shipped,Puducherry,15,5311.0
+2022-04,Kurta,Seller,Shipped,Punjab,70,30254.0
+2022-04,Kurta,Seller,Shipped,Rajasthan,120,51521.0
+2022-04,Kurta,Seller,Shipped,Sikkim,2,1008.0
+2022-04,Kurta,Seller,Shipped,Tamil Nadu,497,213417.0
+2022-04,Kurta,Seller,Shipped,Telangana,461,202979.0
+2022-04,Kurta,Seller,Shipped,Tripura,11,5362.0
+2022-04,Kurta,Seller,Shipped,Unknown,1,376.0
+2022-04,Kurta,Seller,Shipped,Uttar Pradesh,394,163170.0
+2022-04,Kurta,Seller,Shipped,Uttarakhand,63,27408.0
+2022-04,Kurta,Seller,Shipped,West Bengal,311,138384.0
+2022-04,Saree,Amazon,Cancelled,Goa,1,899.0
+2022-04,Saree,Amazon,Cancelled,Karnataka,2,648.0
+2022-04,Saree,Amazon,Cancelled,Maharashtra,1,0.0
+2022-04,Saree,Amazon,Cancelled,Uttar Pradesh,1,790.0
+2022-04,Saree,Amazon,Shipped,Bihar,3,1916.0
+2022-04,Saree,Amazon,Shipped,Delhi,5,3183.0
+2022-04,Saree,Amazon,Shipped,Gujarat,2,1779.0
+2022-04,Saree,Amazon,Shipped,Haryana,2,1497.0
+2022-04,Saree,Amazon,Shipped,Karnataka,7,5456.0
+2022-04,Saree,Amazon,Shipped,Maharashtra,9,7070.0
+2022-04,Saree,Amazon,Shipped,Puducherry,1,819.0
+2022-04,Saree,Amazon,Shipped,Rajasthan,1,790.0
+2022-04,Saree,Amazon,Shipped,Tamil Nadu,12,8129.0
+2022-04,Saree,Amazon,Shipped,Telangana,3,2508.0
+2022-04,Saree,Amazon,Shipped,Uttar Pradesh,3,2511.0
+2022-04,Saree,Amazon,Shipped,Uttarakhand,2,1312.0
+2022-04,Saree,Amazon,Shipped,West Bengal,2,1887.0
+2022-04,Saree,Seller,Cancelled,Goa,1,856.19
+2022-04,Saree,Seller,Cancelled,Haryana,1,856.19
+2022-04,Saree,Seller,Cancelled,Maharashtra,2,1712.38
+2022-04,Saree,Seller,Cancelled,Telangana,1,770.48
+2022-04,Saree,Seller,Shipped,Andhra Pradesh,1,819.0
+2022-04,Saree,Seller,Shipped,Delhi,1,749.0
+2022-04,Saree,Seller,Shipped,Haryana,1,749.0
+2022-04,Saree,Seller,Shipped,Tamil Nadu,7,5402.0
+2022-04,Saree,Seller,Shipped,Telangana,2,1798.0
+2022-04,Saree,Seller,Shipped,Uttar Pradesh,1,749.0
+2022-04,Set,Amazon,Cancelled,Andaman & Nicobar,7,2649.0
+2022-04,Set,Amazon,Cancelled,Andhra Pradesh,61,23687.0
+2022-04,Set,Amazon,Cancelled,Apo,1,0.0
+2022-04,Set,Amazon,Cancelled,Arunachal Pradesh,5,1513.0
+2022-04,Set,Amazon,Cancelled,Assam,25,9824.0
+2022-04,Set,Amazon,Cancelled,Bihar,68,29286.0
+2022-04,Set,Amazon,Cancelled,Chandigarh,2,0.0
+2022-04,Set,Amazon,Cancelled,Chhattisgarh,10,5510.0
+2022-04,Set,Amazon,Cancelled,Dadra And Nagar,2,1743.0
+2022-04,Set,Amazon,Cancelled,Delhi,111,39066.0
+2022-04,Set,Amazon,Cancelled,Goa,15,7555.0
+2022-04,Set,Amazon,Cancelled,Gujarat,52,15636.0
+2022-04,Set,Amazon,Cancelled,Haryana,95,37448.0
+2022-04,Set,Amazon,Cancelled,Himachal Pradesh,16,4699.0
+2022-04,Set,Amazon,Cancelled,Jammu & Kashmir,20,8759.0
+2022-04,Set,Amazon,Cancelled,Jharkhand,31,9471.0
+2022-04,Set,Amazon,Cancelled,Karnataka,246,117288.0
+2022-04,Set,Amazon,Cancelled,Kerala,82,37487.0
+2022-04,Set,Amazon,Cancelled,Ladakh,1,824.0
+2022-04,Set,Amazon,Cancelled,Madhya Pradesh,46,21348.0
+2022-04,Set,Amazon,Cancelled,Maharashtra,285,110166.0
+2022-04,Set,Amazon,Cancelled,Manipur,5,1990.0
+2022-04,Set,Amazon,Cancelled,Meghalaya,2,1115.0
+2022-04,Set,Amazon,Cancelled,Mizoram,1,0.0
+2022-04,Set,Amazon,Cancelled,Nagaland,4,1714.0
+2022-04,Set,Amazon,Cancelled,Odisha,45,16758.0
+2022-04,Set,Amazon,Cancelled,Puducherry,6,824.0
+2022-04,Set,Amazon,Cancelled,Punjab,27,12117.0
+2022-04,Set,Amazon,Cancelled,Rajasthan,54,16699.0
+2022-04,Set,Amazon,Cancelled,Sikkim,3,881.0
+2022-04,Set,Amazon,Cancelled,Tamil Nadu,103,46912.0
+2022-04,Set,Amazon,Cancelled,Telangana,143,56781.0
+2022-04,Set,Amazon,Cancelled,Tripura,1,0.0
+2022-04,Set,Amazon,Cancelled,Uttar Pradesh,194,74527.0
+2022-04,Set,Amazon,Cancelled,Uttarakhand,34,15636.0
+2022-04,Set,Amazon,Cancelled,West Bengal,78,19950.0
+2022-04,Set,Amazon,Shipped,Andaman & Nicobar,25,19311.0
+2022-04,Set,Amazon,Shipped,Andhra Pradesh,433,372955.0
+2022-04,Set,Amazon,Shipped,Arunachal Pradesh,13,11444.0
+2022-04,Set,Amazon,Shipped,Assam,205,169526.0
+2022-04,Set,Amazon,Shipped,Bihar,287,251489.0
+2022-04,Set,Amazon,Shipped,Chandigarh,43,33030.0
+2022-04,Set,Amazon,Shipped,Chhattisgarh,103,84933.0
+2022-04,Set,Amazon,Shipped,Dadra And Nagar,7,5476.0
+2022-04,Set,Amazon,Shipped,Delhi,797,661730.0
+2022-04,Set,Amazon,Shipped,Goa,101,84688.0
+2022-04,Set,Amazon,Shipped,Gujarat,405,318977.0
+2022-04,Set,Amazon,Shipped,Haryana,481,401925.0
+2022-04,Set,Amazon,Shipped,Himachal Pradesh,94,84610.0
+2022-04,Set,Amazon,Shipped,Jammu & Kashmir,85,73071.0
+2022-04,Set,Amazon,Shipped,Jharkhand,163,141640.0
+2022-04,Set,Amazon,Shipped,Karnataka,1615,1316855.0
+2022-04,Set,Amazon,Shipped,Kerala,462,372176.0
+2022-04,Set,Amazon,Shipped,Ladakh,10,9050.0
+2022-04,Set,Amazon,Shipped,Madhya Pradesh,268,222736.0
+2022-04,Set,Amazon,Shipped,Maharashtra,2095,1696795.0
+2022-04,Set,Amazon,Shipped,Manipur,48,43015.0
+2022-04,Set,Amazon,Shipped,Meghalaya,21,17879.0
+2022-04,Set,Amazon,Shipped,Mizoram,6,3967.0
+2022-04,Set,Amazon,Shipped,Nagaland,19,14964.0
+2022-04,Set,Amazon,Shipped,Odisha,225,196912.0
+2022-04,Set,Amazon,Shipped,Puducherry,26,20049.0
+2022-04,Set,Amazon,Shipped,Punjab,195,159643.0
+2022-04,Set,Amazon,Shipped,Rajasthan,296,247659.0
+2022-04,Set,Amazon,Shipped,Sikkim,26,20776.0
+2022-04,Set,Amazon,Shipped,Tamil Nadu,765,609272.0
+2022-04,Set,Amazon,Shipped,Telangana,870,715860.0
+2022-04,Set,Amazon,Shipped,Tripura,16,14584.0
+2022-04,Set,Amazon,Shipped,Unknown,2,1766.0
+2022-04,Set,Amazon,Shipped,Uttar Pradesh,1174,992375.0
+2022-04,Set,Amazon,Shipped,Uttarakhand,178,153721.0
+2022-04,Set,Amazon,Shipped,West Bengal,576,480878.0
+2022-04,Set,Seller,Cancelled,Andaman & Nicobar,1,1249.11
+2022-04,Set,Seller,Cancelled,Andhra Pradesh,42,24616.99
+2022-04,Set,Seller,Cancelled,Arunachal Pradesh,3,1580.95
+2022-04,Set,Seller,Cancelled,Assam,21,9004.89
+2022-04,Set,Seller,Cancelled,Bihar,28,17830.63
+2022-04,Set,Seller,Cancelled,Chandigarh,2,1527.62
+2022-04,Set,Seller,Cancelled,Chhattisgarh,12,7243.41
+2022-04,Set,Seller,Cancelled,Dadra And Nagar,3,921.9
+2022-04,Set,Seller,Cancelled,Delhi,72,42226.19
+2022-04,Set,Seller,Cancelled,Goa,5,1139.05
+2022-04,Set,Seller,Cancelled,Gujarat,33,16728.42
+2022-04,Set,Seller,Cancelled,Haryana,38,24985.23
+2022-04,Set,Seller,Cancelled,Himachal Pradesh,9,7347.97
+2022-04,Set,Seller,Cancelled,Jammu & Kashmir,13,7011.32
+2022-04,Set,Seller,Cancelled,Jharkhand,28,20007.56
+2022-04,Set,Seller,Cancelled,Karnataka,104,57209.16
+2022-04,Set,Seller,Cancelled,Kerala,59,30064.2
+2022-04,Set,Seller,Cancelled,Madhya Pradesh,24,13962.44
+2022-04,Set,Seller,Cancelled,Maharashtra,147,81801.07
+2022-04,Set,Seller,Cancelled,Manipur,1,568.57
+2022-04,Set,Seller,Cancelled,Meghalaya,1,519.05
+2022-04,Set,Seller,Cancelled,Nagaland,1,570.48
+2022-04,Set,Seller,Cancelled,Odisha,20,12151.27
+2022-04,Set,Seller,Cancelled,Puducherry,2,1081.9
+2022-04,Set,Seller,Cancelled,Punjab,22,16677.58
+2022-04,Set,Seller,Cancelled,Rajasthan,29,21032.4
+2022-04,Set,Seller,Cancelled,Sikkim,1,1149.11
+2022-04,Set,Seller,Cancelled,Tamil Nadu,45,23020.44
+2022-04,Set,Seller,Cancelled,Telangana,92,56123.28
+2022-04,Set,Seller,Cancelled,Tripura,2,0.0
+2022-04,Set,Seller,Cancelled,Uttar Pradesh,154,86338.43
+2022-04,Set,Seller,Cancelled,Uttarakhand,18,12324.36
+2022-04,Set,Seller,Cancelled,West Bengal,64,34764.58
+2022-04,Set,Seller,Returned or lost,Andaman & Nicobar,1,856.0
+2022-04,Set,Seller,Returned or lost,Andhra Pradesh,8,6197.0
+2022-04,Set,Seller,Returned or lost,Arunachal Pradesh,1,930.0
+2022-04,Set,Seller,Returned or lost,Assam,17,14855.0
+2022-04,Set,Seller,Returned or lost,Bihar,18,14712.0
+2022-04,Set,Seller,Returned or lost,Chandigarh,2,2260.0
+2022-04,Set,Seller,Returned or lost,Chhattisgarh,7,5091.0
+2022-04,Set,Seller,Returned or lost,Delhi,25,19491.0
+2022-04,Set,Seller,Returned or lost,Goa,2,1368.0
+2022-04,Set,Seller,Returned or lost,Gujarat,8,7148.0
+2022-04,Set,Seller,Returned or lost,Haryana,13,12100.0
+2022-04,Set,Seller,Returned or lost,Himachal Pradesh,3,2542.0
+2022-04,Set,Seller,Returned or lost,Jammu & Kashmir,8,7474.0
+2022-04,Set,Seller,Returned or lost,Jharkhand,14,10991.0
+2022-04,Set,Seller,Returned or lost,Karnataka,37,26549.0
+2022-04,Set,Seller,Returned or lost,Kerala,11,7589.0
+2022-04,Set,Seller,Returned or lost,Ladakh,1,1115.0
+2022-04,Set,Seller,Returned or lost,Madhya Pradesh,7,5788.0
+2022-04,Set,Seller,Returned or lost,Maharashtra,40,30132.0
+2022-04,Set,Seller,Returned or lost,Meghalaya,2,1839.0
+2022-04,Set,Seller,Returned or lost,Nagaland,1,647.0
+2022-04,Set,Seller,Returned or lost,Odisha,11,12014.0
+2022-04,Set,Seller,Returned or lost,Punjab,6,5378.0
+2022-04,Set,Seller,Returned or lost,Rajasthan,20,16192.0
+2022-04,Set,Seller,Returned or lost,Sikkim,2,1914.0
+2022-04,Set,Seller,Returned or lost,Tamil Nadu,15,10445.0
+2022-04,Set,Seller,Returned or lost,Telangana,23,16919.0
+2022-04,Set,Seller,Returned or lost,Unknown,1,654.0
+2022-04,Set,Seller,Returned or lost,Uttar Pradesh,52,42135.0
+2022-04,Set,Seller,Returned or lost,Uttarakhand,11,10405.0
+2022-04,Set,Seller,Returned or lost,West Bengal,22,19356.0
+2022-04,Set,Seller,Shipped,Andaman & Nicobar,7,5624.0
+2022-04,Set,Seller,Shipped,Andhra Pradesh,143,115702.0
+2022-04,Set,Seller,Shipped,Arunachal Pradesh,5,3296.0
+2022-04,Set,Seller,Shipped,Assam,74,57374.0
+2022-04,Set,Seller,Shipped,Bihar,104,84385.0
+2022-04,Set,Seller,Shipped,Chandigarh,16,12562.0
+2022-04,Set,Seller,Shipped,Chhattisgarh,53,40854.0
+2022-04,Set,Seller,Shipped,Dadra And Nagar,3,2866.0
+2022-04,Set,Seller,Shipped,Delhi,366,292067.0
+2022-04,Set,Seller,Shipped,Goa,40,32482.0
+2022-04,Set,Seller,Shipped,Gujarat,164,127752.0
+2022-04,Set,Seller,Shipped,Haryana,195,160569.0
+2022-04,Set,Seller,Shipped,Himachal Pradesh,49,35982.0
+2022-04,Set,Seller,Shipped,Jammu & Kashmir,36,30928.0
+2022-04,Set,Seller,Shipped,Jharkhand,98,76516.0
+2022-04,Set,Seller,Shipped,Karnataka,508,387587.0
+2022-04,Set,Seller,Shipped,Kerala,194,159477.0
+2022-04,Set,Seller,Shipped,Ladakh,3,2426.0
+2022-04,Set,Seller,Shipped,Lakshadweep,1,825.0
+2022-04,Set,Seller,Shipped,Madhya Pradesh,116,93087.0
+2022-04,Set,Seller,Shipped,Maharashtra,766,599873.0
+2022-04,Set,Seller,Shipped,Manipur,18,17062.0
+2022-04,Set,Seller,Shipped,Meghalaya,9,7044.0
+2022-04,Set,Seller,Shipped,Nagaland,6,4934.0
+2022-04,Set,Seller,Shipped,Odisha,81,69833.0
+2022-04,Set,Seller,Shipped,Puducherry,6,4590.0
+2022-04,Set,Seller,Shipped,Punjab,109,99642.0
+2022-04,Set,Seller,Shipped,Rajasthan,147,121303.0
+2022-04,Set,Seller,Shipped,Sikkim,15,12167.0
+2022-04,Set,Seller,Shipped,Tamil Nadu,241,186584.0
+2022-04,Set,Seller,Shipped,Telangana,290,236283.0
+2022-04,Set,Seller,Shipped,Tripura,5,4547.0
+2022-04,Set,Seller,Shipped,Unknown,1,1299.0
+2022-04,Set,Seller,Shipped,Uttar Pradesh,537,449112.0
+2022-04,Set,Seller,Shipped,Uttarakhand,89,76358.0
+2022-04,Set,Seller,Shipped,West Bengal,207,170218.0
+2022-04,Top,Amazon,Cancelled,Andhra Pradesh,6,1908.0
+2022-04,Top,Amazon,Cancelled,Assam,4,1265.0
+2022-04,Top,Amazon,Cancelled,Bihar,4,1685.0
+2022-04,Top,Amazon,Cancelled,Chandigarh,1,493.0
+2022-04,Top,Amazon,Cancelled,Chhattisgarh,6,1459.0
+2022-04,Top,Amazon,Cancelled,Delhi,13,5940.0
+2022-04,Top,Amazon,Cancelled,Goa,8,1867.0
+2022-04,Top,Amazon,Cancelled,Gujarat,9,1849.0
+2022-04,Top,Amazon,Cancelled,Haryana,17,3304.0
+2022-04,Top,Amazon,Cancelled,Himachal Pradesh,3,1643.0
+2022-04,Top,Amazon,Cancelled,Jammu & Kashmir,5,2004.0
+2022-04,Top,Amazon,Cancelled,Jharkhand,3,1006.0
+2022-04,Top,Amazon,Cancelled,Karnataka,38,9052.0
+2022-04,Top,Amazon,Cancelled,Kerala,20,7210.0
+2022-04,Top,Amazon,Cancelled,Madhya Pradesh,5,1301.0
+2022-04,Top,Amazon,Cancelled,Maharashtra,76,24735.0
+2022-04,Top,Amazon,Cancelled,Manipur,6,1799.0
+2022-04,Top,Amazon,Cancelled,Meghalaya,1,0.0
+2022-04,Top,Amazon,Cancelled,Odisha,3,784.0
+2022-04,Top,Amazon,Cancelled,Punjab,8,3643.0
+2022-04,Top,Amazon,Cancelled,Rajasthan,5,1213.0
+2022-04,Top,Amazon,Cancelled,Tamil Nadu,19,4138.0
+2022-04,Top,Amazon,Cancelled,Telangana,24,8885.0
+2022-04,Top,Amazon,Cancelled,Tripura,2,919.0
+2022-04,Top,Amazon,Cancelled,Uttar Pradesh,16,3982.0
+2022-04,Top,Amazon,Cancelled,Uttarakhand,8,2146.0
+2022-04,Top,Amazon,Cancelled,West Bengal,19,5463.0
+2022-04,Top,Amazon,Shipped,Andaman & Nicobar,3,1745.0
+2022-04,Top,Amazon,Shipped,Andhra Pradesh,47,23362.0
+2022-04,Top,Amazon,Shipped,Arunachal Pradesh,5,2256.0
+2022-04,Top,Amazon,Shipped,Assam,37,17081.0
+2022-04,Top,Amazon,Shipped,Bihar,23,11720.0
+2022-04,Top,Amazon,Shipped,Chandigarh,10,5310.0
+2022-04,Top,Amazon,Shipped,Chhattisgarh,13,6584.0
+2022-04,Top,Amazon,Shipped,Dadra And Nagar,1,469.0
+2022-04,Top,Amazon,Shipped,Delhi,180,86253.0
+2022-04,Top,Amazon,Shipped,Goa,38,17249.0
+2022-04,Top,Amazon,Shipped,Gujarat,114,55558.0
+2022-04,Top,Amazon,Shipped,Haryana,150,75638.0
+2022-04,Top,Amazon,Shipped,Himachal Pradesh,7,3347.0
+2022-04,Top,Amazon,Shipped,Jammu & Kashmir,6,3359.0
+2022-04,Top,Amazon,Shipped,Jharkhand,33,16586.0
+2022-04,Top,Amazon,Shipped,Karnataka,403,200829.0
+2022-04,Top,Amazon,Shipped,Kerala,78,39198.0
+2022-04,Top,Amazon,Shipped,Madhya Pradesh,36,17561.0
+2022-04,Top,Amazon,Shipped,Maharashtra,632,300842.0
+2022-04,Top,Amazon,Shipped,Manipur,11,4408.0
+2022-04,Top,Amazon,Shipped,Meghalaya,5,2081.0
+2022-04,Top,Amazon,Shipped,Mizoram,6,2853.0
+2022-04,Top,Amazon,Shipped,Nagaland,2,1005.0
+2022-04,Top,Amazon,Shipped,Odisha,33,16779.0
+2022-04,Top,Amazon,Shipped,Puducherry,2,892.0
+2022-04,Top,Amazon,Shipped,Punjab,57,27750.0
+2022-04,Top,Amazon,Shipped,Rajasthan,55,27280.0
+2022-04,Top,Amazon,Shipped,Sikkim,5,2259.0
+2022-04,Top,Amazon,Shipped,Tamil Nadu,179,85604.0
+2022-04,Top,Amazon,Shipped,Telangana,164,80468.0
+2022-04,Top,Amazon,Shipped,Tripura,3,1357.0
+2022-04,Top,Amazon,Shipped,Unknown,1,493.0
+2022-04,Top,Amazon,Shipped,Uttar Pradesh,189,94371.0
+2022-04,Top,Amazon,Shipped,Uttarakhand,31,16082.0
+2022-04,Top,Amazon,Shipped,West Bengal,165,76087.0
+2022-04,Top,Seller,Cancelled,Andhra Pradesh,2,546.67
+2022-04,Top,Seller,Cancelled,Bihar,4,1927.62
+2022-04,Top,Seller,Cancelled,Chhattisgarh,1,359.05
+2022-04,Top,Seller,Cancelled,Delhi,11,3560.01
+2022-04,Top,Seller,Cancelled,Goa,3,1200.95
+2022-04,Top,Seller,Cancelled,Gujarat,9,2508.56
+2022-04,Top,Seller,Cancelled,Haryana,7,2648.57
+2022-04,Top,Seller,Cancelled,Jammu & Kashmir,2,883.81
+2022-04,Top,Seller,Cancelled,Jharkhand,2,514.29
+2022-04,Top,Seller,Cancelled,Karnataka,15,3877.14
+2022-04,Top,Seller,Cancelled,Kerala,9,4295.07
+2022-04,Top,Seller,Cancelled,Madhya Pradesh,3,1190.48
+2022-04,Top,Seller,Cancelled,Maharashtra,30,11263.8
+2022-04,Top,Seller,Cancelled,Manipur,2,493.33
+2022-04,Top,Seller,Cancelled,Punjab,2,0.0
+2022-04,Top,Seller,Cancelled,Rajasthan,2,657.14
+2022-04,Top,Seller,Cancelled,Sikkim,1,313.33
+2022-04,Top,Seller,Cancelled,Tamil Nadu,9,3373.16
+2022-04,Top,Seller,Cancelled,Telangana,12,4229.54
+2022-04,Top,Seller,Cancelled,Tripura,1,475.24
+2022-04,Top,Seller,Cancelled,Uttar Pradesh,9,1824.76
+2022-04,Top,Seller,Cancelled,West Bengal,7,3165.7
+2022-04,Top,Seller,Returned or lost,Assam,2,1031.0
+2022-04,Top,Seller,Returned or lost,Bihar,1,423.0
+2022-04,Top,Seller,Returned or lost,Delhi,1,463.0
+2022-04,Top,Seller,Returned or lost,Gujarat,3,1258.0
+2022-04,Top,Seller,Returned or lost,Haryana,2,1148.0
+2022-04,Top,Seller,Returned or lost,Himachal Pradesh,1,0.0
+2022-04,Top,Seller,Returned or lost,Karnataka,6,2355.0
+2022-04,Top,Seller,Returned or lost,Kerala,1,599.0
+2022-04,Top,Seller,Returned or lost,Maharashtra,8,2566.0
+2022-04,Top,Seller,Returned or lost,Odisha,2,1036.0
+2022-04,Top,Seller,Returned or lost,Rajasthan,1,518.0
+2022-04,Top,Seller,Returned or lost,Telangana,4,1838.0
+2022-04,Top,Seller,Returned or lost,Tripura,1,359.0
+2022-04,Top,Seller,Returned or lost,Uttar Pradesh,5,2191.0
+2022-04,Top,Seller,Returned or lost,Uttarakhand,1,540.0
+2022-04,Top,Seller,Returned or lost,West Bengal,5,2546.0
+2022-04,Top,Seller,Shipped,Andaman & Nicobar,2,1139.0
+2022-04,Top,Seller,Shipped,Andhra Pradesh,9,4592.0
+2022-04,Top,Seller,Shipped,Arunachal Pradesh,3,1591.0
+2022-04,Top,Seller,Shipped,Assam,5,2021.0
+2022-04,Top,Seller,Shipped,Bihar,4,1657.0
+2022-04,Top,Seller,Shipped,Chandigarh,2,1139.0
+2022-04,Top,Seller,Shipped,Chhattisgarh,6,2636.0
+2022-04,Top,Seller,Shipped,Delhi,57,25310.0
+2022-04,Top,Seller,Shipped,Goa,7,3749.0
+2022-04,Top,Seller,Shipped,Gujarat,43,21700.0
+2022-04,Top,Seller,Shipped,Haryana,35,16676.0
+2022-04,Top,Seller,Shipped,Himachal Pradesh,6,2996.0
+2022-04,Top,Seller,Shipped,Jharkhand,8,4092.0
+2022-04,Top,Seller,Shipped,Karnataka,95,44210.0
+2022-04,Top,Seller,Shipped,Kerala,21,10252.0
+2022-04,Top,Seller,Shipped,Madhya Pradesh,19,9272.0
+2022-04,Top,Seller,Shipped,Maharashtra,170,79802.0
+2022-04,Top,Seller,Shipped,Manipur,5,2231.0
+2022-04,Top,Seller,Shipped,Meghalaya,4,1872.0
+2022-04,Top,Seller,Shipped,Odisha,5,2817.0
+2022-04,Top,Seller,Shipped,Puducherry,2,792.0
+2022-04,Top,Seller,Shipped,Punjab,8,4499.0
+2022-04,Top,Seller,Shipped,Rajasthan,8,4175.0
+2022-04,Top,Seller,Shipped,Sikkim,3,1666.0
+2022-04,Top,Seller,Shipped,Tamil Nadu,39,19027.0
+2022-04,Top,Seller,Shipped,Telangana,36,17085.0
+2022-04,Top,Seller,Shipped,Tripura,2,898.0
+2022-04,Top,Seller,Shipped,Uttar Pradesh,41,19579.0
+2022-04,Top,Seller,Shipped,Uttarakhand,8,4403.0
+2022-04,Top,Seller,Shipped,West Bengal,35,17427.0
+2022-04,Western Dress,Amazon,Cancelled,Andaman & Nicobar,1,725.0
+2022-04,Western Dress,Amazon,Cancelled,Andhra Pradesh,15,5170.0
+2022-04,Western Dress,Amazon,Cancelled,Arunachal Pradesh,2,1334.0
+2022-04,Western Dress,Amazon,Cancelled,Assam,4,744.0
+2022-04,Western Dress,Amazon,Cancelled,Bihar,4,1892.0
+2022-04,Western Dress,Amazon,Cancelled,Chhattisgarh,2,665.0
+2022-04,Western Dress,Amazon,Cancelled,Delhi,9,4428.0
+2022-04,Western Dress,Amazon,Cancelled,Goa,3,725.0
+2022-04,Western Dress,Amazon,Cancelled,Gujarat,23,12071.0
+2022-04,Western Dress,Amazon,Cancelled,Haryana,8,2434.0
+2022-04,Western Dress,Amazon,Cancelled,Jammu & Kashmir,1,771.0
+2022-04,Western Dress,Amazon,Cancelled,Jharkhand,3,1750.0
+2022-04,Western Dress,Amazon,Cancelled,Karnataka,34,13470.0
+2022-04,Western Dress,Amazon,Cancelled,Kerala,32,16634.0
+2022-04,Western Dress,Amazon,Cancelled,Madhya Pradesh,6,1217.0
+2022-04,Western Dress,Amazon,Cancelled,Maharashtra,45,16770.0
+2022-04,Western Dress,Amazon,Cancelled,Manipur,2,0.0
+2022-04,Western Dress,Amazon,Cancelled,Odisha,3,721.0
+2022-04,Western Dress,Amazon,Cancelled,Puducherry,1,0.0
+2022-04,Western Dress,Amazon,Cancelled,Punjab,3,690.0
+2022-04,Western Dress,Amazon,Cancelled,Rajasthan,4,0.0
+2022-04,Western Dress,Amazon,Cancelled,Sikkim,1,0.0
+2022-04,Western Dress,Amazon,Cancelled,Tamil Nadu,17,5614.0
+2022-04,Western Dress,Amazon,Cancelled,Telangana,32,10674.0
+2022-04,Western Dress,Amazon,Cancelled,Uttar Pradesh,12,3748.0
+2022-04,Western Dress,Amazon,Cancelled,Uttarakhand,3,0.0
+2022-04,Western Dress,Amazon,Cancelled,West Bengal,18,6517.0
+2022-04,Western Dress,Amazon,Shipped,Andaman & Nicobar,4,3246.0
+2022-04,Western Dress,Amazon,Shipped,Andhra Pradesh,87,64495.0
+2022-04,Western Dress,Amazon,Shipped,Arunachal Pradesh,2,1411.0
+2022-04,Western Dress,Amazon,Shipped,Assam,26,19386.0
+2022-04,Western Dress,Amazon,Shipped,Bihar,19,14827.0
+2022-04,Western Dress,Amazon,Shipped,Chandigarh,5,3455.0
+2022-04,Western Dress,Amazon,Shipped,Chhattisgarh,9,6521.0
+2022-04,Western Dress,Amazon,Shipped,Dadra And Nagar,2,1718.0
+2022-04,Western Dress,Amazon,Shipped,Delhi,92,70446.0
+2022-04,Western Dress,Amazon,Shipped,Goa,18,12351.0
+2022-04,Western Dress,Amazon,Shipped,Gujarat,111,82280.0
+2022-04,Western Dress,Amazon,Shipped,Haryana,68,50469.0
+2022-04,Western Dress,Amazon,Shipped,Himachal Pradesh,4,3139.0
+2022-04,Western Dress,Amazon,Shipped,Jammu & Kashmir,5,3374.0
+2022-04,Western Dress,Amazon,Shipped,Jharkhand,24,16934.0
+2022-04,Western Dress,Amazon,Shipped,Karnataka,360,269742.0
+2022-04,Western Dress,Amazon,Shipped,Kerala,134,97115.0
+2022-04,Western Dress,Amazon,Shipped,Madhya Pradesh,24,17781.0
+2022-04,Western Dress,Amazon,Shipped,Maharashtra,433,325270.0
+2022-04,Western Dress,Amazon,Shipped,Manipur,6,4650.0
+2022-04,Western Dress,Amazon,Shipped,Meghalaya,2,1488.0
+2022-04,Western Dress,Amazon,Shipped,Mizoram,1,658.0
+2022-04,Western Dress,Amazon,Shipped,Nagaland,2,2148.0
+2022-04,Western Dress,Amazon,Shipped,Odisha,32,24763.0
+2022-04,Western Dress,Amazon,Shipped,Puducherry,3,2139.0
+2022-04,Western Dress,Amazon,Shipped,Punjab,23,16447.0
+2022-04,Western Dress,Amazon,Shipped,Rajasthan,26,20877.0
+2022-04,Western Dress,Amazon,Shipped,Sikkim,1,761.0
+2022-04,Western Dress,Amazon,Shipped,Tamil Nadu,172,131176.0
+2022-04,Western Dress,Amazon,Shipped,Telangana,260,197767.0
+2022-04,Western Dress,Amazon,Shipped,Tripura,3,2132.0
+2022-04,Western Dress,Amazon,Shipped,Uttar Pradesh,141,103476.0
+2022-04,Western Dress,Amazon,Shipped,Uttarakhand,14,9512.0
+2022-04,Western Dress,Amazon,Shipped,West Bengal,100,69131.0
+2022-04,Western Dress,Seller,Cancelled,Andaman & Nicobar,2,1537.14
+2022-04,Western Dress,Seller,Cancelled,Andhra Pradesh,13,5850.48
+2022-04,Western Dress,Seller,Cancelled,Assam,2,560.0
+2022-04,Western Dress,Seller,Cancelled,Bihar,3,1764.76
+2022-04,Western Dress,Seller,Cancelled,Chhattisgarh,1,680.95
+2022-04,Western Dress,Seller,Cancelled,Delhi,9,4370.47
+2022-04,Western Dress,Seller,Cancelled,Goa,2,1399.05
+2022-04,Western Dress,Seller,Cancelled,Gujarat,14,8360.02
+2022-04,Western Dress,Seller,Cancelled,Haryana,7,4589.52
+2022-04,Western Dress,Seller,Cancelled,Himachal Pradesh,4,2141.9
+2022-04,Western Dress,Seller,Cancelled,Jammu & Kashmir,1,708.57
+2022-04,Western Dress,Seller,Cancelled,Jharkhand,3,2175.23
+2022-04,Western Dress,Seller,Cancelled,Karnataka,31,16675.24
+2022-04,Western Dress,Seller,Cancelled,Kerala,27,15784.8
+2022-04,Western Dress,Seller,Cancelled,Madhya Pradesh,6,1699.05
+2022-04,Western Dress,Seller,Cancelled,Maharashtra,30,15185.71
+2022-04,Western Dress,Seller,Cancelled,Odisha,1,708.57
+2022-04,Western Dress,Seller,Cancelled,Puducherry,2,1461.9
+2022-04,Western Dress,Seller,Cancelled,Punjab,1,708.57
+2022-04,Western Dress,Seller,Cancelled,Rajasthan,3,2324.77
+2022-04,Western Dress,Seller,Cancelled,Sikkim,1,680.95
+2022-04,Western Dress,Seller,Cancelled,Tamil Nadu,31,14591.41
+2022-04,Western Dress,Seller,Cancelled,Telangana,39,16692.38
+2022-04,Western Dress,Seller,Cancelled,Uttar Pradesh,21,12391.45
+2022-04,Western Dress,Seller,Cancelled,Uttarakhand,1,0.0
+2022-04,Western Dress,Seller,Cancelled,West Bengal,6,2787.62
+2022-04,Western Dress,Seller,Returned or lost,Andhra Pradesh,5,3443.0
+2022-04,Western Dress,Seller,Returned or lost,Assam,6,4701.0
+2022-04,Western Dress,Seller,Returned or lost,Bihar,4,2811.0
+2022-04,Western Dress,Seller,Returned or lost,Delhi,3,744.0
+2022-04,Western Dress,Seller,Returned or lost,Goa,2,1535.0
+2022-04,Western Dress,Seller,Returned or lost,Gujarat,2,1492.0
+2022-04,Western Dress,Seller,Returned or lost,Haryana,1,413.0
+2022-04,Western Dress,Seller,Returned or lost,Himachal Pradesh,1,625.0
+2022-04,Western Dress,Seller,Returned or lost,Jharkhand,2,1569.0
+2022-04,Western Dress,Seller,Returned or lost,Karnataka,13,8756.0
+2022-04,Western Dress,Seller,Returned or lost,Kerala,3,2184.0
+2022-04,Western Dress,Seller,Returned or lost,Maharashtra,16,13315.0
+2022-04,Western Dress,Seller,Returned or lost,Mizoram,1,453.0
+2022-04,Western Dress,Seller,Returned or lost,Odisha,1,761.0
+2022-04,Western Dress,Seller,Returned or lost,Punjab,4,2738.0
+2022-04,Western Dress,Seller,Returned or lost,Rajasthan,1,658.0
+2022-04,Western Dress,Seller,Returned or lost,Tamil Nadu,4,2969.0
+2022-04,Western Dress,Seller,Returned or lost,Telangana,4,3053.0
+2022-04,Western Dress,Seller,Returned or lost,Uttar Pradesh,7,5114.0
+2022-04,Western Dress,Seller,Returned or lost,West Bengal,1,496.0
+2022-04,Western Dress,Seller,Shipped,Andaman & Nicobar,6,3835.0
+2022-04,Western Dress,Seller,Shipped,Andhra Pradesh,65,47234.0
+2022-04,Western Dress,Seller,Shipped,Arunachal Pradesh,3,2270.0
+2022-04,Western Dress,Seller,Shipped,Assam,9,6999.0
+2022-04,Western Dress,Seller,Shipped,Bihar,16,14026.0
+2022-04,Western Dress,Seller,Shipped,Chandigarh,3,2175.0
+2022-04,Western Dress,Seller,Shipped,Chhattisgarh,5,3867.0
+2022-04,Western Dress,Seller,Shipped,Delhi,52,38400.0
+2022-04,Western Dress,Seller,Shipped,Goa,7,4924.0
+2022-04,Western Dress,Seller,Shipped,Gujarat,75,56425.0
+2022-04,Western Dress,Seller,Shipped,Haryana,43,31245.0
+2022-04,Western Dress,Seller,Shipped,Himachal Pradesh,4,2909.0
+2022-04,Western Dress,Seller,Shipped,Jammu & Kashmir,4,2001.0
+2022-04,Western Dress,Seller,Shipped,Jharkhand,8,5721.0
+2022-04,Western Dress,Seller,Shipped,Karnataka,175,131160.0
+2022-04,Western Dress,Seller,Shipped,Kerala,124,91231.0
+2022-04,Western Dress,Seller,Shipped,Madhya Pradesh,15,9771.0
+2022-04,Western Dress,Seller,Shipped,Maharashtra,246,177691.0
+2022-04,Western Dress,Seller,Shipped,Manipur,4,2909.0
+2022-04,Western Dress,Seller,Shipped,Mizoram,1,744.0
+2022-04,Western Dress,Seller,Shipped,Nagaland,4,2355.0
+2022-04,Western Dress,Seller,Shipped,Odisha,8,6194.0
+2022-04,Western Dress,Seller,Shipped,Puducherry,4,2946.0
+2022-04,Western Dress,Seller,Shipped,Punjab,15,10554.0
+2022-04,Western Dress,Seller,Shipped,Rajasthan,18,12257.0
+2022-04,Western Dress,Seller,Shipped,Sikkim,2,1459.0
+2022-04,Western Dress,Seller,Shipped,Tamil Nadu,118,85871.0
+2022-04,Western Dress,Seller,Shipped,Telangana,147,110104.0
+2022-04,Western Dress,Seller,Shipped,Uttar Pradesh,76,61648.0
+2022-04,Western Dress,Seller,Shipped,Uttarakhand,9,6920.0
+2022-04,Western Dress,Seller,Shipped,West Bengal,55,38426.0
+2022-05,Blouse,Amazon,Cancelled,Andhra Pradesh,1,0.0
+2022-05,Blouse,Amazon,Cancelled,Chhattisgarh,1,0.0
+2022-05,Blouse,Amazon,Cancelled,Haryana,2,377.0
+2022-05,Blouse,Amazon,Cancelled,Jharkhand,1,665.0
+2022-05,Blouse,Amazon,Cancelled,Karnataka,5,1708.0
+2022-05,Blouse,Amazon,Cancelled,Kerala,1,836.0
+2022-05,Blouse,Amazon,Cancelled,Manipur,1,545.0
+2022-05,Blouse,Amazon,Cancelled,Odisha,1,0.0
+2022-05,Blouse,Amazon,Cancelled,Telangana,4,460.0
+2022-05,Blouse,Amazon,Cancelled,Uttar Pradesh,3,545.0
+2022-05,Blouse,Amazon,Cancelled,West Bengal,2,0.0
+2022-05,Blouse,Amazon,Shipped,Andhra Pradesh,5,2736.0
+2022-05,Blouse,Amazon,Shipped,Assam,2,1290.0
+2022-05,Blouse,Amazon,Shipped,Bihar,4,2320.0
+2022-05,Blouse,Amazon,Shipped,Chandigarh,1,377.0
+2022-05,Blouse,Amazon,Shipped,Chhattisgarh,1,588.0
+2022-05,Blouse,Amazon,Shipped,Delhi,10,4113.0
+2022-05,Blouse,Amazon,Shipped,Goa,1,563.0
+2022-05,Blouse,Amazon,Shipped,Gujarat,5,1982.0
+2022-05,Blouse,Amazon,Shipped,Haryana,5,2548.0
+2022-05,Blouse,Amazon,Shipped,Himachal Pradesh,1,563.0
+2022-05,Blouse,Amazon,Shipped,Karnataka,60,31638.0
+2022-05,Blouse,Amazon,Shipped,Kerala,6,3310.0
+2022-05,Blouse,Amazon,Shipped,Madhya Pradesh,6,3356.0
+2022-05,Blouse,Amazon,Shipped,Maharashtra,29,14874.0
+2022-05,Blouse,Amazon,Shipped,Manipur,3,1267.0
+2022-05,Blouse,Amazon,Shipped,Odisha,4,2253.0
+2022-05,Blouse,Amazon,Shipped,Punjab,3,1555.0
+2022-05,Blouse,Amazon,Shipped,Rajasthan,2,1198.0
+2022-05,Blouse,Amazon,Shipped,Tamil Nadu,16,8718.0
+2022-05,Blouse,Amazon,Shipped,Telangana,27,11810.0
+2022-05,Blouse,Amazon,Shipped,Uttar Pradesh,20,10395.0
+2022-05,Blouse,Amazon,Shipped,Uttarakhand,2,1043.0
+2022-05,Blouse,Amazon,Shipped,West Bengal,8,4423.0
+2022-05,Blouse,Seller,Cancelled,Gujarat,1,0.0
+2022-05,Blouse,Seller,Cancelled,Jharkhand,1,633.33
+2022-05,Blouse,Seller,Cancelled,Karnataka,3,1694.29
+2022-05,Blouse,Seller,Cancelled,Kerala,1,369.52
+2022-05,Blouse,Seller,Cancelled,Madhya Pradesh,1,519.05
+2022-05,Blouse,Seller,Cancelled,Maharashtra,1,503.81
+2022-05,Blouse,Seller,Cancelled,Tamil Nadu,5,2436.19
+2022-05,Blouse,Seller,Cancelled,Telangana,1,0.0
+2022-05,Blouse,Seller,Cancelled,Uttar Pradesh,4,3510.49
+2022-05,Blouse,Seller,Returned or lost,Andhra Pradesh,1,436.0
+2022-05,Blouse,Seller,Returned or lost,Bihar,1,625.0
+2022-05,Blouse,Seller,Returned or lost,Maharashtra,1,545.0
+2022-05,Blouse,Seller,Returned or lost,Uttar Pradesh,1,625.0
+2022-05,Blouse,Seller,Shipped,Andhra Pradesh,4,2368.0
+2022-05,Blouse,Seller,Shipped,Assam,1,545.0
+2022-05,Blouse,Seller,Shipped,Gujarat,2,1004.0
+2022-05,Blouse,Seller,Shipped,Jammu & Kashmir,1,339.0
+2022-05,Blouse,Seller,Shipped,Jharkhand,1,665.0
+2022-05,Blouse,Seller,Shipped,Karnataka,8,4363.0
+2022-05,Blouse,Seller,Shipped,Kerala,1,499.0
+2022-05,Blouse,Seller,Shipped,Madhya Pradesh,3,1627.0
+2022-05,Blouse,Seller,Shipped,Maharashtra,7,3651.0
+2022-05,Blouse,Seller,Shipped,Odisha,1,301.0
+2022-05,Blouse,Seller,Shipped,Rajasthan,1,665.0
+2022-05,Blouse,Seller,Shipped,Tamil Nadu,11,4757.0
+2022-05,Blouse,Seller,Shipped,Telangana,6,3102.0
+2022-05,Blouse,Seller,Shipped,Uttar Pradesh,7,4030.0
+2022-05,Blouse,Seller,Shipped,Uttarakhand,1,625.0
+2022-05,Blouse,Seller,Shipped,West Bengal,3,1300.0
+2022-05,Bottom,Amazon,Cancelled,Andhra Pradesh,1,0.0
+2022-05,Bottom,Amazon,Cancelled,Bihar,1,0.0
+2022-05,Bottom,Amazon,Cancelled,Haryana,1,284.0
+2022-05,Bottom,Amazon,Cancelled,Tamil Nadu,3,602.0
+2022-05,Bottom,Amazon,Cancelled,Telangana,1,360.0
+2022-05,Bottom,Amazon,Cancelled,Uttar Pradesh,1,0.0
+2022-05,Bottom,Amazon,Cancelled,West Bengal,1,345.0
+2022-05,Bottom,Amazon,Shipped,Andhra Pradesh,1,317.0
+2022-05,Bottom,Amazon,Shipped,Bihar,1,301.0
+2022-05,Bottom,Amazon,Shipped,Delhi,1,518.0
+2022-05,Bottom,Amazon,Shipped,Goa,1,518.0
+2022-05,Bottom,Amazon,Shipped,Gujarat,3,1099.0
+2022-05,Bottom,Amazon,Shipped,Haryana,4,1261.0
+2022-05,Bottom,Amazon,Shipped,Jammu & Kashmir,1,518.0
+2022-05,Bottom,Amazon,Shipped,Jharkhand,1,360.0
+2022-05,Bottom,Amazon,Shipped,Karnataka,7,2137.0
+2022-05,Bottom,Amazon,Shipped,Kerala,3,1120.0
+2022-05,Bottom,Amazon,Shipped,Madhya Pradesh,1,518.0
+2022-05,Bottom,Amazon,Shipped,Maharashtra,3,1367.0
+2022-05,Bottom,Amazon,Shipped,Tamil Nadu,3,1150.0
+2022-05,Bottom,Amazon,Shipped,Telangana,7,2167.0
+2022-05,Bottom,Amazon,Shipped,Uttar Pradesh,2,878.0
+2022-05,Bottom,Amazon,Shipped,West Bengal,1,518.0
+2022-05,Bottom,Seller,Cancelled,Andhra Pradesh,2,593.34
+2022-05,Bottom,Seller,Cancelled,Bihar,4,2742.88
+2022-05,Bottom,Seller,Cancelled,Gujarat,1,0.0
+2022-05,Bottom,Seller,Cancelled,Haryana,2,0.0
+2022-05,Bottom,Seller,Cancelled,Himachal Pradesh,1,286.67
+2022-05,Bottom,Seller,Cancelled,Karnataka,2,504.77
+2022-05,Bottom,Seller,Cancelled,Madhya Pradesh,2,360.95
+2022-05,Bottom,Seller,Cancelled,Maharashtra,5,1558.09
+2022-05,Bottom,Seller,Cancelled,Tamil Nadu,2,649.53
+2022-05,Bottom,Seller,Cancelled,Telangana,1,306.67
+2022-05,Bottom,Seller,Cancelled,Uttar Pradesh,1,286.67
+2022-05,Bottom,Seller,Returned or lost,Andaman & Nicobar,1,518.0
+2022-05,Bottom,Seller,Returned or lost,Karnataka,1,379.0
+2022-05,Bottom,Seller,Returned or lost,Tamil Nadu,1,0.0
+2022-05,Bottom,Seller,Shipped,Andhra Pradesh,5,1477.0
+2022-05,Bottom,Seller,Shipped,Assam,1,360.0
+2022-05,Bottom,Seller,Shipped,Bihar,3,1440.0
+2022-05,Bottom,Seller,Shipped,Chandigarh,1,360.0
+2022-05,Bottom,Seller,Shipped,Delhi,3,1025.0
+2022-05,Bottom,Seller,Shipped,Gujarat,3,1293.0
+2022-05,Bottom,Seller,Shipped,Haryana,1,331.0
+2022-05,Bottom,Seller,Shipped,Jammu & Kashmir,1,356.0
+2022-05,Bottom,Seller,Shipped,Jharkhand,1,518.0
+2022-05,Bottom,Seller,Shipped,Karnataka,7,1857.0
+2022-05,Bottom,Seller,Shipped,Kerala,4,1442.0
+2022-05,Bottom,Seller,Shipped,Madhya Pradesh,1,379.0
+2022-05,Bottom,Seller,Shipped,Maharashtra,12,4207.0
+2022-05,Bottom,Seller,Shipped,Punjab,2,739.0
+2022-05,Bottom,Seller,Shipped,Rajasthan,3,1089.0
+2022-05,Bottom,Seller,Shipped,Tamil Nadu,8,2850.0
+2022-05,Bottom,Seller,Shipped,Telangana,4,1442.0
+2022-05,Bottom,Seller,Shipped,Uttar Pradesh,9,3134.0
+2022-05,Bottom,Seller,Shipped,Uttarakhand,1,360.0
+2022-05,Bottom,Seller,Shipped,West Bengal,5,1683.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Andhra Pradesh,3,1372.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Chhattisgarh,2,845.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Delhi,1,0.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Gujarat,2,0.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Karnataka,4,1342.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Kerala,1,899.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Maharashtra,4,2109.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Sikkim,1,0.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Tamil Nadu,2,899.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Telangana,5,1606.0
+2022-05,Ethnic Dress,Amazon,Cancelled,Uttarakhand,1,0.0
+2022-05,Ethnic Dress,Amazon,Cancelled,West Bengal,1,783.0
+2022-05,Ethnic Dress,Amazon,Pending,Sikkim,1,999.0
+2022-05,Ethnic Dress,Amazon,Shipped,Andhra Pradesh,9,6941.0
+2022-05,Ethnic Dress,Amazon,Shipped,Assam,2,934.0
+2022-05,Ethnic Dress,Amazon,Shipped,Bihar,1,899.0
+2022-05,Ethnic Dress,Amazon,Shipped,Chandigarh,1,373.0
+2022-05,Ethnic Dress,Amazon,Shipped,Chhattisgarh,2,1218.0
+2022-05,Ethnic Dress,Amazon,Shipped,Delhi,16,11837.0
+2022-05,Ethnic Dress,Amazon,Shipped,Gujarat,11,8379.0
+2022-05,Ethnic Dress,Amazon,Shipped,Haryana,7,5095.0
+2022-05,Ethnic Dress,Amazon,Shipped,Jharkhand,7,4716.0
+2022-05,Ethnic Dress,Amazon,Shipped,Karnataka,35,23604.0
+2022-05,Ethnic Dress,Amazon,Shipped,Kerala,7,4576.0
+2022-05,Ethnic Dress,Amazon,Shipped,Madhya Pradesh,6,4741.0
+2022-05,Ethnic Dress,Amazon,Shipped,Maharashtra,74,48913.0
+2022-05,Ethnic Dress,Amazon,Shipped,Meghalaya,1,399.0
+2022-05,Ethnic Dress,Amazon,Shipped,Odisha,2,1372.0
+2022-05,Ethnic Dress,Amazon,Shipped,Punjab,6,3243.0
+2022-05,Ethnic Dress,Amazon,Shipped,Rajasthan,3,2726.0
+2022-05,Ethnic Dress,Amazon,Shipped,Tamil Nadu,24,17810.0
+2022-05,Ethnic Dress,Amazon,Shipped,Telangana,31,22117.0
+2022-05,Ethnic Dress,Amazon,Shipped,Tripura,1,373.0
+2022-05,Ethnic Dress,Amazon,Shipped,Uttar Pradesh,18,13036.0
+2022-05,Ethnic Dress,Amazon,Shipped,West Bengal,10,7452.0
+2022-05,Ethnic Dress,Seller,Cancelled,Delhi,3,2054.29
+2022-05,Ethnic Dress,Seller,Cancelled,Gujarat,1,0.0
+2022-05,Ethnic Dress,Seller,Cancelled,Haryana,1,814.29
+2022-05,Ethnic Dress,Seller,Cancelled,Karnataka,11,3661.91
+2022-05,Ethnic Dress,Seller,Cancelled,Kerala,3,1212.38
+2022-05,Ethnic Dress,Seller,Cancelled,Maharashtra,2,856.19
+2022-05,Ethnic Dress,Seller,Cancelled,Tamil Nadu,5,2830.47
+2022-05,Ethnic Dress,Seller,Cancelled,Telangana,3,2663.81
+2022-05,Ethnic Dress,Seller,Returned or lost,Assam,1,546.0
+2022-05,Ethnic Dress,Seller,Returned or lost,Delhi,1,885.0
+2022-05,Ethnic Dress,Seller,Returned or lost,Haryana,2,746.0
+2022-05,Ethnic Dress,Seller,Returned or lost,Karnataka,2,1272.0
+2022-05,Ethnic Dress,Seller,Returned or lost,Odisha,1,899.0
+2022-05,Ethnic Dress,Seller,Returned or lost,West Bengal,1,373.0
+2022-05,Ethnic Dress,Seller,Shipped,Andhra Pradesh,1,837.0
+2022-05,Ethnic Dress,Seller,Shipped,Assam,1,373.0
+2022-05,Ethnic Dress,Seller,Shipped,Bihar,1,373.0
+2022-05,Ethnic Dress,Seller,Shipped,Chhattisgarh,1,373.0
+2022-05,Ethnic Dress,Seller,Shipped,Delhi,10,5767.0
+2022-05,Ethnic Dress,Seller,Shipped,Gujarat,5,2799.0
+2022-05,Ethnic Dress,Seller,Shipped,Haryana,6,3710.0
+2022-05,Ethnic Dress,Seller,Shipped,Himachal Pradesh,1,373.0
+2022-05,Ethnic Dress,Seller,Shipped,Karnataka,12,9171.0
+2022-05,Ethnic Dress,Seller,Shipped,Kerala,1,999.0
+2022-05,Ethnic Dress,Seller,Shipped,Madhya Pradesh,2,1247.0
+2022-05,Ethnic Dress,Seller,Shipped,Maharashtra,26,16074.0
+2022-05,Ethnic Dress,Seller,Shipped,Odisha,1,999.0
+2022-05,Ethnic Dress,Seller,Shipped,Puducherry,1,999.0
+2022-05,Ethnic Dress,Seller,Shipped,Tamil Nadu,7,4966.0
+2022-05,Ethnic Dress,Seller,Shipped,Telangana,16,10736.0
+2022-05,Ethnic Dress,Seller,Shipped,Uttar Pradesh,13,9227.0
+2022-05,Ethnic Dress,Seller,Shipped,Uttarakhand,3,2027.0
+2022-05,Ethnic Dress,Seller,Shipped,West Bengal,4,1620.0
+2022-05,Kurta,Amazon,Cancelled,Andaman & Nicobar,2,301.0
+2022-05,Kurta,Amazon,Cancelled,Andhra Pradesh,78,17748.0
+2022-05,Kurta,Amazon,Cancelled,Assam,9,399.0
+2022-05,Kurta,Amazon,Cancelled,Bihar,16,3757.0
+2022-05,Kurta,Amazon,Cancelled,Chandigarh,2,0.0
+2022-05,Kurta,Amazon,Cancelled,Chhattisgarh,3,0.0
+2022-05,Kurta,Amazon,Cancelled,Delhi,52,13882.0
+2022-05,Kurta,Amazon,Cancelled,Goa,8,1995.0
+2022-05,Kurta,Amazon,Cancelled,Gujarat,28,7472.0
+2022-05,Kurta,Amazon,Cancelled,Haryana,33,10317.0
+2022-05,Kurta,Amazon,Cancelled,Himachal Pradesh,6,382.0
+2022-05,Kurta,Amazon,Cancelled,Jammu & Kashmir,5,442.0
+2022-05,Kurta,Amazon,Cancelled,Jharkhand,13,2888.0
+2022-05,Kurta,Amazon,Cancelled,Karnataka,202,46691.0
+2022-05,Kurta,Amazon,Cancelled,Kerala,100,23089.0
+2022-05,Kurta,Amazon,Cancelled,Madhya Pradesh,36,8719.0
+2022-05,Kurta,Amazon,Cancelled,Maharashtra,213,48029.0
+2022-05,Kurta,Amazon,Cancelled,Manipur,1,0.0
+2022-05,Kurta,Amazon,Cancelled,Meghalaya,2,798.0
+2022-05,Kurta,Amazon,Cancelled,Mizoram,1,369.0
+2022-05,Kurta,Amazon,Cancelled,Nagaland,1,382.0
+2022-05,Kurta,Amazon,Cancelled,Odisha,15,5215.0
+2022-05,Kurta,Amazon,Cancelled,Puducherry,4,582.0
+2022-05,Kurta,Amazon,Cancelled,Punjab,12,2342.0
+2022-05,Kurta,Amazon,Cancelled,Rajasthan,21,5081.0
+2022-05,Kurta,Amazon,Cancelled,Tamil Nadu,151,30958.0
+2022-05,Kurta,Amazon,Cancelled,Telangana,131,30123.0
+2022-05,Kurta,Amazon,Cancelled,Uttar Pradesh,105,19972.0
+2022-05,Kurta,Amazon,Cancelled,Uttarakhand,12,1830.0
+2022-05,Kurta,Amazon,Cancelled,West Bengal,66,12914.0
+2022-05,Kurta,Amazon,Pending,Maharashtra,1,315.0
+2022-05,Kurta,Amazon,Shipped,Andaman & Nicobar,13,5931.0
+2022-05,Kurta,Amazon,Shipped,Andhra Pradesh,438,209407.0
+2022-05,Kurta,Amazon,Shipped,Arunachal Pradesh,2,845.0
+2022-05,Kurta,Amazon,Shipped,Assam,85,39574.0
+2022-05,Kurta,Amazon,Shipped,Bihar,82,40634.0
+2022-05,Kurta,Amazon,Shipped,Chandigarh,11,6517.0
+2022-05,Kurta,Amazon,Shipped,Chhattisgarh,52,26489.0
+2022-05,Kurta,Amazon,Shipped,Dadra And Nagar,3,1385.0
+2022-05,Kurta,Amazon,Shipped,Delhi,459,221043.0
+2022-05,Kurta,Amazon,Shipped,Goa,87,40832.0
+2022-05,Kurta,Amazon,Shipped,Gujarat,275,125574.0
+2022-05,Kurta,Amazon,Shipped,Haryana,266,131314.0
+2022-05,Kurta,Amazon,Shipped,Himachal Pradesh,36,17602.0
+2022-05,Kurta,Amazon,Shipped,Jammu & Kashmir,31,16147.0
+2022-05,Kurta,Amazon,Shipped,Jharkhand,99,48757.0
+2022-05,Kurta,Amazon,Shipped,Karnataka,1294,612712.0
+2022-05,Kurta,Amazon,Shipped,Kerala,499,230244.0
+2022-05,Kurta,Amazon,Shipped,Madhya Pradesh,163,76884.0
+2022-05,Kurta,Amazon,Shipped,Maharashtra,1576,744836.0
+2022-05,Kurta,Amazon,Shipped,Manipur,9,3801.0
+2022-05,Kurta,Amazon,Shipped,Meghalaya,13,6029.0
+2022-05,Kurta,Amazon,Shipped,Mizoram,5,2218.0
+2022-05,Kurta,Amazon,Shipped,Nagaland,3,1453.0
+2022-05,Kurta,Amazon,Shipped,Odisha,136,67577.0
+2022-05,Kurta,Amazon,Shipped,Puducherry,46,22447.0
+2022-05,Kurta,Amazon,Shipped,Punjab,105,52873.0
+2022-05,Kurta,Amazon,Shipped,Rajasthan,171,81294.0
+2022-05,Kurta,Amazon,Shipped,Sikkim,1,487.0
+2022-05,Kurta,Amazon,Shipped,Tamil Nadu,1186,559144.0
+2022-05,Kurta,Amazon,Shipped,Telangana,977,482317.0
+2022-05,Kurta,Amazon,Shipped,Tripura,10,4772.0
+2022-05,Kurta,Amazon,Shipped,Unknown,4,2664.0
+2022-05,Kurta,Amazon,Shipped,Uttar Pradesh,647,310706.0
+2022-05,Kurta,Amazon,Shipped,Uttarakhand,112,51918.0
+2022-05,Kurta,Amazon,Shipped,West Bengal,471,227389.0
+2022-05,Kurta,Seller,Cancelled,Andaman & Nicobar,2,843.81
+2022-05,Kurta,Seller,Cancelled,Andhra Pradesh,42,15699.08
+2022-05,Kurta,Seller,Cancelled,Assam,7,2122.86
+2022-05,Kurta,Seller,Cancelled,Bihar,11,4032.38
+2022-05,Kurta,Seller,Cancelled,Chandigarh,2,1196.19
+2022-05,Kurta,Seller,Cancelled,Chhattisgarh,6,2526.67
+2022-05,Kurta,Seller,Cancelled,Delhi,23,7648.59
+2022-05,Kurta,Seller,Cancelled,Goa,9,2210.47
+2022-05,Kurta,Seller,Cancelled,Gujarat,24,9238.08
+2022-05,Kurta,Seller,Cancelled,Haryana,17,6892.39
+2022-05,Kurta,Seller,Cancelled,Himachal Pradesh,9,3259.04
+2022-05,Kurta,Seller,Cancelled,Jammu & Kashmir,1,302.86
+2022-05,Kurta,Seller,Cancelled,Jharkhand,17,4304.77
+2022-05,Kurta,Seller,Cancelled,Karnataka,86,27172.4
+2022-05,Kurta,Seller,Cancelled,Kerala,50,14652.38
+2022-05,Kurta,Seller,Cancelled,Madhya Pradesh,12,3971.43
+2022-05,Kurta,Seller,Cancelled,Maharashtra,122,43320.03
+2022-05,Kurta,Seller,Cancelled,Manipur,1,332.38
+2022-05,Kurta,Seller,Cancelled,Meghalaya,2,286.67
+2022-05,Kurta,Seller,Cancelled,Nagaland,1,380.0
+2022-05,Kurta,Seller,Cancelled,Odisha,9,4438.11
+2022-05,Kurta,Seller,Cancelled,Puducherry,2,720.0
+2022-05,Kurta,Seller,Cancelled,Punjab,12,2923.83
+2022-05,Kurta,Seller,Cancelled,Rajasthan,9,3310.47
+2022-05,Kurta,Seller,Cancelled,Tamil Nadu,103,34969.54
+2022-05,Kurta,Seller,Cancelled,Telangana,55,16143.84
+2022-05,Kurta,Seller,Cancelled,Uttar Pradesh,60,18616.23
+2022-05,Kurta,Seller,Cancelled,Uttarakhand,2,1198.1
+2022-05,Kurta,Seller,Cancelled,West Bengal,32,9540.02
+2022-05,Kurta,Seller,Returned or lost,Andaman & Nicobar,3,1108.0
+2022-05,Kurta,Seller,Returned or lost,Andhra Pradesh,17,6851.0
+2022-05,Kurta,Seller,Returned or lost,Assam,6,3584.0
+2022-05,Kurta,Seller,Returned or lost,Bihar,4,2309.0
+2022-05,Kurta,Seller,Returned or lost,Chhattisgarh,1,368.0
+2022-05,Kurta,Seller,Returned or lost,Delhi,7,4002.0
+2022-05,Kurta,Seller,Returned or lost,Goa,1,442.0
+2022-05,Kurta,Seller,Returned or lost,Gujarat,8,4487.0
+2022-05,Kurta,Seller,Returned or lost,Haryana,9,7988.0
+2022-05,Kurta,Seller,Returned or lost,Jharkhand,4,2163.0
+2022-05,Kurta,Seller,Returned or lost,Karnataka,25,11222.0
+2022-05,Kurta,Seller,Returned or lost,Kerala,11,4138.0
+2022-05,Kurta,Seller,Returned or lost,Madhya Pradesh,4,2497.0
+2022-05,Kurta,Seller,Returned or lost,Maharashtra,28,12785.0
+2022-05,Kurta,Seller,Returned or lost,Meghalaya,1,449.0
+2022-05,Kurta,Seller,Returned or lost,Mizoram,2,608.0
+2022-05,Kurta,Seller,Returned or lost,Odisha,4,1525.0
+2022-05,Kurta,Seller,Returned or lost,Punjab,3,1563.0
+2022-05,Kurta,Seller,Returned or lost,Rajasthan,2,602.0
+2022-05,Kurta,Seller,Returned or lost,Sikkim,1,387.0
+2022-05,Kurta,Seller,Returned or lost,Tamil Nadu,23,10146.0
+2022-05,Kurta,Seller,Returned or lost,Telangana,18,6895.0
+2022-05,Kurta,Seller,Returned or lost,Unknown,1,368.0
+2022-05,Kurta,Seller,Returned or lost,Uttar Pradesh,25,11264.0
+2022-05,Kurta,Seller,Returned or lost,Uttarakhand,6,2662.0
+2022-05,Kurta,Seller,Returned or lost,West Bengal,12,6284.0
+2022-05,Kurta,Seller,Shipped,Andaman & Nicobar,5,1667.0
+2022-05,Kurta,Seller,Shipped,Andhra Pradesh,190,89649.0
+2022-05,Kurta,Seller,Shipped,Arunachal Pradesh,2,650.0
+2022-05,Kurta,Seller,Shipped,Assam,33,14658.0
+2022-05,Kurta,Seller,Shipped,Bihar,49,22597.0
+2022-05,Kurta,Seller,Shipped,Chandigarh,16,9050.0
+2022-05,Kurta,Seller,Shipped,Chhattisgarh,27,13243.0
+2022-05,Kurta,Seller,Shipped,Dadra And Nagar,2,710.0
+2022-05,Kurta,Seller,Shipped,Delhi,152,73565.0
+2022-05,Kurta,Seller,Shipped,Goa,39,18022.0
+2022-05,Kurta,Seller,Shipped,Gujarat,101,47569.0
+2022-05,Kurta,Seller,Shipped,Haryana,71,31972.0
+2022-05,Kurta,Seller,Shipped,Himachal Pradesh,14,6780.0
+2022-05,Kurta,Seller,Shipped,Jammu & Kashmir,12,5285.0
+2022-05,Kurta,Seller,Shipped,Jharkhand,29,14225.0
+2022-05,Kurta,Seller,Shipped,Karnataka,425,197466.0
+2022-05,Kurta,Seller,Shipped,Kerala,218,106006.0
+2022-05,Kurta,Seller,Shipped,Madhya Pradesh,63,31544.0
+2022-05,Kurta,Seller,Shipped,Maharashtra,560,265071.0
+2022-05,Kurta,Seller,Shipped,Manipur,4,1623.0
+2022-05,Kurta,Seller,Shipped,Meghalaya,5,1886.0
+2022-05,Kurta,Seller,Shipped,Mizoram,1,318.0
+2022-05,Kurta,Seller,Shipped,Nagaland,6,2562.0
+2022-05,Kurta,Seller,Shipped,Odisha,48,23986.0
+2022-05,Kurta,Seller,Shipped,Puducherry,10,4398.0
+2022-05,Kurta,Seller,Shipped,Punjab,44,17603.0
+2022-05,Kurta,Seller,Shipped,Rajasthan,60,27983.0
+2022-05,Kurta,Seller,Shipped,Sikkim,2,893.0
+2022-05,Kurta,Seller,Shipped,Tamil Nadu,386,179040.0
+2022-05,Kurta,Seller,Shipped,Telangana,324,150025.0
+2022-05,Kurta,Seller,Shipped,Tripura,2,744.0
+2022-05,Kurta,Seller,Shipped,Unknown,1,376.0
+2022-05,Kurta,Seller,Shipped,Uttar Pradesh,226,105032.0
+2022-05,Kurta,Seller,Shipped,Uttarakhand,35,15227.0
+2022-05,Kurta,Seller,Shipped,West Bengal,119,58861.0
+2022-05,Saree,Amazon,Cancelled,Jammu & Kashmir,1,819.0
+2022-05,Saree,Amazon,Cancelled,Karnataka,3,0.0
+2022-05,Saree,Amazon,Shipped,Bihar,1,756.0
+2022-05,Saree,Amazon,Shipped,Chhattisgarh,1,885.0
+2022-05,Saree,Amazon,Shipped,Delhi,3,2219.0
+2022-05,Saree,Amazon,Shipped,Goa,2,1805.0
+2022-05,Saree,Amazon,Shipped,Haryana,2,1671.0
+2022-05,Saree,Amazon,Shipped,Karnataka,10,7416.0
+2022-05,Saree,Amazon,Shipped,Kerala,3,2400.0
+2022-05,Saree,Amazon,Shipped,Madhya Pradesh,1,973.0
+2022-05,Saree,Amazon,Shipped,Maharashtra,3,2253.0
+2022-05,Saree,Amazon,Shipped,Odisha,3,2570.0
+2022-05,Saree,Amazon,Shipped,Rajasthan,2,1770.0
+2022-05,Saree,Amazon,Shipped,Tamil Nadu,5,4798.0
+2022-05,Saree,Amazon,Shipped,Uttar Pradesh,2,1747.0
+2022-05,Saree,Amazon,Shipped,West Bengal,5,4130.0
+2022-05,Saree,Seller,Cancelled,Uttar Pradesh,1,527.62
+2022-05,Saree,Seller,Shipped,Maharashtra,2,2526.0
+2022-05,Saree,Seller,Shipped,Odisha,1,885.0
+2022-05,Saree,Seller,Shipped,Telangana,1,832.0
+2022-05,Saree,Seller,Shipped,Uttar Pradesh,1,554.0
+2022-05,Set,Amazon,Cancelled,Andaman & Nicobar,4,1282.0
+2022-05,Set,Amazon,Cancelled,Andhra Pradesh,78,29432.0
+2022-05,Set,Amazon,Cancelled,Arunachal Pradesh,2,1186.0
+2022-05,Set,Amazon,Cancelled,Assam,17,9002.0
+2022-05,Set,Amazon,Cancelled,Bihar,46,17370.0
+2022-05,Set,Amazon,Cancelled,Chandigarh,4,2908.0
+2022-05,Set,Amazon,Cancelled,Chhattisgarh,9,641.0
+2022-05,Set,Amazon,Cancelled,Dadra And Nagar,1,0.0
+2022-05,Set,Amazon,Cancelled,Delhi,86,25840.0
+2022-05,Set,Amazon,Cancelled,Goa,15,4988.0
+2022-05,Set,Amazon,Cancelled,Gujarat,55,26716.0
+2022-05,Set,Amazon,Cancelled,Haryana,41,16161.0
+2022-05,Set,Amazon,Cancelled,Himachal Pradesh,18,5440.0
+2022-05,Set,Amazon,Cancelled,Jammu & Kashmir,9,3879.0
+2022-05,Set,Amazon,Cancelled,Jharkhand,21,7413.0
+2022-05,Set,Amazon,Cancelled,Karnataka,179,83908.0
+2022-05,Set,Amazon,Cancelled,Kerala,65,25654.0
+2022-05,Set,Amazon,Cancelled,Madhya Pradesh,21,7103.0
+2022-05,Set,Amazon,Cancelled,Maharashtra,245,108828.0
+2022-05,Set,Amazon,Cancelled,Manipur,3,0.0
+2022-05,Set,Amazon,Cancelled,Meghalaya,3,1132.0
+2022-05,Set,Amazon,Cancelled,Nagaland,2,1099.0
+2022-05,Set,Amazon,Cancelled,Odisha,40,14707.0
+2022-05,Set,Amazon,Cancelled,Puducherry,2,0.0
+2022-05,Set,Amazon,Cancelled,Punjab,28,8474.0
+2022-05,Set,Amazon,Cancelled,Rajasthan,27,7390.0
+2022-05,Set,Amazon,Cancelled,Sikkim,2,0.0
+2022-05,Set,Amazon,Cancelled,Tamil Nadu,84,35641.0
+2022-05,Set,Amazon,Cancelled,Telangana,118,54475.0
+2022-05,Set,Amazon,Cancelled,Tripura,2,517.0
+2022-05,Set,Amazon,Cancelled,Unknown,1,0.0
+2022-05,Set,Amazon,Cancelled,Uttar Pradesh,159,59712.0
+2022-05,Set,Amazon,Cancelled,Uttarakhand,18,5017.0
+2022-05,Set,Amazon,Cancelled,West Bengal,63,23291.0
+2022-05,Set,Amazon,Pending,Delhi,1,595.0
+2022-05,Set,Amazon,Pending,Maharashtra,2,899.0
+2022-05,Set,Amazon,Pending,Manipur,1,1523.0
+2022-05,Set,Amazon,Pending,Tamil Nadu,1,626.0
+2022-05,Set,Amazon,Shipped,Andaman & Nicobar,22,19745.0
+2022-05,Set,Amazon,Shipped,Andhra Pradesh,335,292854.0
+2022-05,Set,Amazon,Shipped,Arunachal Pradesh,13,11659.0
+2022-05,Set,Amazon,Shipped,Assam,102,87854.0
+2022-05,Set,Amazon,Shipped,Bihar,210,184845.0
+2022-05,Set,Amazon,Shipped,Chandigarh,31,26640.0
+2022-05,Set,Amazon,Shipped,Chhattisgarh,89,75256.0
+2022-05,Set,Amazon,Shipped,Dadra And Nagar,9,7078.0
+2022-05,Set,Amazon,Shipped,Delhi,572,472021.0
+2022-05,Set,Amazon,Shipped,Goa,60,44667.0
+2022-05,Set,Amazon,Shipped,Gujarat,335,270107.0
+2022-05,Set,Amazon,Shipped,Haryana,411,354238.0
+2022-05,Set,Amazon,Shipped,Himachal Pradesh,67,54700.0
+2022-05,Set,Amazon,Shipped,Jammu & Kashmir,64,52995.0
+2022-05,Set,Amazon,Shipped,Jharkhand,150,119580.0
+2022-05,Set,Amazon,Shipped,Karnataka,1314,1088682.0
+2022-05,Set,Amazon,Shipped,Kerala,317,267215.0
+2022-05,Set,Amazon,Shipped,Ladakh,7,7420.0
+2022-05,Set,Amazon,Shipped,Madhya Pradesh,229,194677.0
+2022-05,Set,Amazon,Shipped,Maharashtra,1665,1367241.0
+2022-05,Set,Amazon,Shipped,Manipur,37,31831.0
+2022-05,Set,Amazon,Shipped,Meghalaya,13,10125.0
+2022-05,Set,Amazon,Shipped,Mizoram,6,4272.0
+2022-05,Set,Amazon,Shipped,Nagaland,26,26270.0
+2022-05,Set,Amazon,Shipped,Odisha,154,138391.0
+2022-05,Set,Amazon,Shipped,Puducherry,14,11662.0
+2022-05,Set,Amazon,Shipped,Punjab,157,124174.0
+2022-05,Set,Amazon,Shipped,Rajasthan,245,222857.0
+2022-05,Set,Amazon,Shipped,Sikkim,27,21289.0
+2022-05,Set,Amazon,Shipped,Tamil Nadu,728,604076.0
+2022-05,Set,Amazon,Shipped,Telangana,778,660977.0
+2022-05,Set,Amazon,Shipped,Tripura,9,6929.0
+2022-05,Set,Amazon,Shipped,Unknown,1,666.0
+2022-05,Set,Amazon,Shipped,Uttar Pradesh,1014,893629.0
+2022-05,Set,Amazon,Shipped,Uttarakhand,132,116600.0
+2022-05,Set,Amazon,Shipped,West Bengal,415,341078.0
+2022-05,Set,Seller,Cancelled,Andaman & Nicobar,2,1368.58
+2022-05,Set,Seller,Cancelled,Andhra Pradesh,36,29478.19
+2022-05,Set,Seller,Cancelled,Arunachal Pradesh,1,0.0
+2022-05,Set,Seller,Cancelled,Assam,10,5819.95
+2022-05,Set,Seller,Cancelled,Bihar,25,17658.43
+2022-05,Set,Seller,Cancelled,Chandigarh,1,0.0
+2022-05,Set,Seller,Cancelled,Chhattisgarh,8,4247.93
+2022-05,Set,Seller,Cancelled,Dadra And Nagar,1,1070.54
+2022-05,Set,Seller,Cancelled,Delhi,59,32046.6
+2022-05,Set,Seller,Cancelled,Goa,5,1460.0
+2022-05,Set,Seller,Cancelled,Gujarat,30,17811.8
+2022-05,Set,Seller,Cancelled,Haryana,25,13640.07
+2022-05,Set,Seller,Cancelled,Himachal Pradesh,10,5917.63
+2022-05,Set,Seller,Cancelled,Jammu & Kashmir,10,7364.66
+2022-05,Set,Seller,Cancelled,Jharkhand,11,6897.22
+2022-05,Set,Seller,Cancelled,Karnataka,102,54012.59
+2022-05,Set,Seller,Cancelled,Kerala,30,16815.67
+2022-05,Set,Seller,Cancelled,Madhya Pradesh,19,8175.72
+2022-05,Set,Seller,Cancelled,Maharashtra,119,76000.24
+2022-05,Set,Seller,Cancelled,Manipur,1,540.95
+2022-05,Set,Seller,Cancelled,Meghalaya,1,1104.46
+2022-05,Set,Seller,Cancelled,Nagaland,1,0.0
+2022-05,Set,Seller,Cancelled,Odisha,14,8794.71
+2022-05,Set,Seller,Cancelled,Puducherry,1,634.29
+2022-05,Set,Seller,Cancelled,Punjab,21,11617.15
+2022-05,Set,Seller,Cancelled,Rajasthan,31,19235.49
+2022-05,Set,Seller,Cancelled,Sikkim,2,1966.84
+2022-05,Set,Seller,Cancelled,Tamil Nadu,73,45539.4
+2022-05,Set,Seller,Cancelled,Telangana,56,40725.61
+2022-05,Set,Seller,Cancelled,Tripura,2,700.95
+2022-05,Set,Seller,Cancelled,Uttar Pradesh,96,60618.29
+2022-05,Set,Seller,Cancelled,Uttarakhand,14,7819.64
+2022-05,Set,Seller,Cancelled,West Bengal,46,27185.75
+2022-05,Set,Seller,Returned or lost,Andaman & Nicobar,4,3598.0
+2022-05,Set,Seller,Returned or lost,Andhra Pradesh,13,9516.0
+2022-05,Set,Seller,Returned or lost,Arunachal Pradesh,1,969.0
+2022-05,Set,Seller,Returned or lost,Assam,11,10053.0
+2022-05,Set,Seller,Returned or lost,Bihar,8,6575.0
+2022-05,Set,Seller,Returned or lost,Chandigarh,1,674.0
+2022-05,Set,Seller,Returned or lost,Chhattisgarh,5,3826.0
+2022-05,Set,Seller,Returned or lost,Delhi,14,11309.0
+2022-05,Set,Seller,Returned or lost,Gujarat,11,9109.0
+2022-05,Set,Seller,Returned or lost,Haryana,6,7742.0
+2022-05,Set,Seller,Returned or lost,Himachal Pradesh,5,3786.0
+2022-05,Set,Seller,Returned or lost,Jammu & Kashmir,4,2701.0
+2022-05,Set,Seller,Returned or lost,Jharkhand,7,6647.0
+2022-05,Set,Seller,Returned or lost,Karnataka,16,14058.0
+2022-05,Set,Seller,Returned or lost,Kerala,9,6905.0
+2022-05,Set,Seller,Returned or lost,Madhya Pradesh,4,2110.0
+2022-05,Set,Seller,Returned or lost,Maharashtra,29,23934.0
+2022-05,Set,Seller,Returned or lost,Nagaland,7,6856.0
+2022-05,Set,Seller,Returned or lost,Odisha,10,10021.0
+2022-05,Set,Seller,Returned or lost,Punjab,5,3550.0
+2022-05,Set,Seller,Returned or lost,Rajasthan,9,7980.0
+2022-05,Set,Seller,Returned or lost,Sikkim,3,2403.0
+2022-05,Set,Seller,Returned or lost,Tamil Nadu,19,15344.0
+2022-05,Set,Seller,Returned or lost,Telangana,18,14692.0
+2022-05,Set,Seller,Returned or lost,Unknown,1,607.0
+2022-05,Set,Seller,Returned or lost,Uttar Pradesh,39,31301.0
+2022-05,Set,Seller,Returned or lost,Uttarakhand,3,1761.0
+2022-05,Set,Seller,Returned or lost,West Bengal,11,9451.0
+2022-05,Set,Seller,Shipped,Andaman & Nicobar,7,5067.0
+2022-05,Set,Seller,Shipped,Andhra Pradesh,141,122929.0
+2022-05,Set,Seller,Shipped,Arunachal Pradesh,8,7593.0
+2022-05,Set,Seller,Shipped,Assam,58,50711.0
+2022-05,Set,Seller,Shipped,Bihar,87,80413.0
+2022-05,Set,Seller,Shipped,Chandigarh,11,9894.0
+2022-05,Set,Seller,Shipped,Chhattisgarh,32,27956.0
+2022-05,Set,Seller,Shipped,Dadra And Nagar,2,2398.0
+2022-05,Set,Seller,Shipped,Delhi,237,184782.0
+2022-05,Set,Seller,Shipped,Goa,24,17745.0
+2022-05,Set,Seller,Shipped,Gujarat,162,130973.0
+2022-05,Set,Seller,Shipped,Haryana,167,144194.0
+2022-05,Set,Seller,Shipped,Himachal Pradesh,36,31883.0
+2022-05,Set,Seller,Shipped,Jammu & Kashmir,24,20667.0
+2022-05,Set,Seller,Shipped,Jharkhand,41,37729.0
+2022-05,Set,Seller,Shipped,Karnataka,397,334219.0
+2022-05,Set,Seller,Shipped,Kerala,157,122554.0
+2022-05,Set,Seller,Shipped,Madhya Pradesh,89,84476.0
+2022-05,Set,Seller,Shipped,Maharashtra,543,452553.0
+2022-05,Set,Seller,Shipped,Manipur,17,13569.0
+2022-05,Set,Seller,Shipped,Meghalaya,3,2856.0
+2022-05,Set,Seller,Shipped,Mizoram,1,999.0
+2022-05,Set,Seller,Shipped,Nagaland,4,4218.0
+2022-05,Set,Seller,Shipped,Odisha,63,55408.0
+2022-05,Set,Seller,Shipped,Puducherry,1,597.0
+2022-05,Set,Seller,Shipped,Punjab,91,80372.0
+2022-05,Set,Seller,Shipped,Rajasthan,118,106788.0
+2022-05,Set,Seller,Shipped,Sikkim,8,8708.0
+2022-05,Set,Seller,Shipped,Tamil Nadu,267,219661.0
+2022-05,Set,Seller,Shipped,Telangana,273,228729.0
+2022-05,Set,Seller,Shipped,Tripura,5,2717.0
+2022-05,Set,Seller,Shipped,Unknown,2,1458.0
+2022-05,Set,Seller,Shipped,Uttar Pradesh,395,339982.0
+2022-05,Set,Seller,Shipped,Uttarakhand,68,57759.0
+2022-05,Set,Seller,Shipped,West Bengal,109,89306.0
+2022-05,Top,Amazon,Cancelled,Andhra Pradesh,3,550.0
+2022-05,Top,Amazon,Cancelled,Arunachal Pradesh,1,599.0
+2022-05,Top,Amazon,Cancelled,Assam,4,434.0
+2022-05,Top,Amazon,Cancelled,Bihar,4,0.0
+2022-05,Top,Amazon,Cancelled,Chandigarh,2,916.0
+2022-05,Top,Amazon,Cancelled,Chhattisgarh,2,1106.0
+2022-05,Top,Amazon,Cancelled,Dadra And Nagar,1,0.0
+2022-05,Top,Amazon,Cancelled,Delhi,37,11380.0
+2022-05,Top,Amazon,Cancelled,Goa,4,1722.0
+2022-05,Top,Amazon,Cancelled,Gujarat,7,2016.0
+2022-05,Top,Amazon,Cancelled,Haryana,16,6824.0
+2022-05,Top,Amazon,Cancelled,Jammu & Kashmir,2,0.0
+2022-05,Top,Amazon,Cancelled,Karnataka,30,8768.0
+2022-05,Top,Amazon,Cancelled,Kerala,12,4939.0
+2022-05,Top,Amazon,Cancelled,Madhya Pradesh,4,1071.0
+2022-05,Top,Amazon,Cancelled,Maharashtra,63,21917.0
+2022-05,Top,Amazon,Cancelled,Manipur,5,3244.0
+2022-05,Top,Amazon,Cancelled,Odisha,4,1521.0
+2022-05,Top,Amazon,Cancelled,Puducherry,1,1148.0
+2022-05,Top,Amazon,Cancelled,Punjab,5,1630.0
+2022-05,Top,Amazon,Cancelled,Rajasthan,6,1006.0
+2022-05,Top,Amazon,Cancelled,Tamil Nadu,29,4695.0
+2022-05,Top,Amazon,Cancelled,Telangana,25,8269.0
+2022-05,Top,Amazon,Cancelled,Uttar Pradesh,34,9673.0
+2022-05,Top,Amazon,Cancelled,Uttarakhand,8,2285.0
+2022-05,Top,Amazon,Cancelled,West Bengal,15,3749.0
+2022-05,Top,Amazon,Pending,Manipur,1,464.0
+2022-05,Top,Amazon,Shipped,Andhra Pradesh,47,27067.0
+2022-05,Top,Amazon,Shipped,Arunachal Pradesh,8,3960.0
+2022-05,Top,Amazon,Shipped,Assam,23,11509.0
+2022-05,Top,Amazon,Shipped,Bihar,19,9543.0
+2022-05,Top,Amazon,Shipped,Chandigarh,14,7477.0
+2022-05,Top,Amazon,Shipped,Chhattisgarh,10,5133.0
+2022-05,Top,Amazon,Shipped,Delhi,240,126904.0
+2022-05,Top,Amazon,Shipped,Goa,27,12586.0
+2022-05,Top,Amazon,Shipped,Gujarat,127,65448.0
+2022-05,Top,Amazon,Shipped,Haryana,162,85849.0
+2022-05,Top,Amazon,Shipped,Himachal Pradesh,9,4407.0
+2022-05,Top,Amazon,Shipped,Jammu & Kashmir,10,5165.0
+2022-05,Top,Amazon,Shipped,Jharkhand,17,9883.0
+2022-05,Top,Amazon,Shipped,Karnataka,302,158474.0
+2022-05,Top,Amazon,Shipped,Kerala,53,29481.0
+2022-05,Top,Amazon,Shipped,Ladakh,1,545.0
+2022-05,Top,Amazon,Shipped,Madhya Pradesh,41,21110.0
+2022-05,Top,Amazon,Shipped,Maharashtra,601,310744.0
+2022-05,Top,Amazon,Shipped,Manipur,15,8434.0
+2022-05,Top,Amazon,Shipped,Meghalaya,6,2890.0
+2022-05,Top,Amazon,Shipped,Mizoram,4,1939.0
+2022-05,Top,Amazon,Shipped,Nagaland,6,3908.0
+2022-05,Top,Amazon,Shipped,Odisha,29,14434.0
+2022-05,Top,Amazon,Shipped,Puducherry,9,5469.0
+2022-05,Top,Amazon,Shipped,Punjab,60,31697.0
+2022-05,Top,Amazon,Shipped,Rajasthan,41,21235.0
+2022-05,Top,Amazon,Shipped,Sikkim,3,1838.0
+2022-05,Top,Amazon,Shipped,Tamil Nadu,178,91082.0
+2022-05,Top,Amazon,Shipped,Telangana,159,84282.0
+2022-05,Top,Amazon,Shipped,Tripura,3,1612.0
+2022-05,Top,Amazon,Shipped,Unknown,1,487.0
+2022-05,Top,Amazon,Shipped,Uttar Pradesh,206,107827.0
+2022-05,Top,Amazon,Shipped,Uttarakhand,29,15230.0
+2022-05,Top,Amazon,Shipped,West Bengal,132,67064.0
+2022-05,Top,Seller,Cancelled,Andaman & Nicobar,1,380.0
+2022-05,Top,Seller,Cancelled,Andhra Pradesh,3,1093.34
+2022-05,Top,Seller,Cancelled,Assam,4,713.33
+2022-05,Top,Seller,Cancelled,Bihar,2,463.81
+2022-05,Top,Seller,Cancelled,Chandigarh,2,963.81
+2022-05,Top,Seller,Cancelled,Delhi,12,4376.19
+2022-05,Top,Seller,Cancelled,Goa,1,542.86
+2022-05,Top,Seller,Cancelled,Gujarat,4,1263.8
+2022-05,Top,Seller,Cancelled,Haryana,5,1785.72
+2022-05,Top,Seller,Cancelled,Himachal Pradesh,1,0.0
+2022-05,Top,Seller,Cancelled,Jammu & Kashmir,2,0.0
+2022-05,Top,Seller,Cancelled,Jharkhand,1,0.0
+2022-05,Top,Seller,Cancelled,Karnataka,13,3665.7
+2022-05,Top,Seller,Cancelled,Kerala,6,1649.53
+2022-05,Top,Seller,Cancelled,Madhya Pradesh,1,519.05
+2022-05,Top,Seller,Cancelled,Maharashtra,34,12653.65
+2022-05,Top,Seller,Cancelled,Manipur,2,380.0
+2022-05,Top,Seller,Cancelled,Puducherry,2,1190.48
+2022-05,Top,Seller,Cancelled,Punjab,5,1984.11
+2022-05,Top,Seller,Cancelled,Rajasthan,6,1350.48
+2022-05,Top,Seller,Cancelled,Tamil Nadu,6,2606.67
+2022-05,Top,Seller,Cancelled,Telangana,11,4151.43
+2022-05,Top,Seller,Cancelled,Uttar Pradesh,15,7013.34
+2022-05,Top,Seller,Cancelled,Uttarakhand,16,7327.63
+2022-05,Top,Seller,Cancelled,West Bengal,8,2895.23
+2022-05,Top,Seller,Returned or lost,Arunachal Pradesh,2,1052.0
+2022-05,Top,Seller,Returned or lost,Assam,2,905.0
+2022-05,Top,Seller,Returned or lost,Bihar,1,371.0
+2022-05,Top,Seller,Returned or lost,Chandigarh,1,690.0
+2022-05,Top,Seller,Returned or lost,Delhi,6,3352.0
+2022-05,Top,Seller,Returned or lost,Gujarat,3,1290.0
+2022-05,Top,Seller,Returned or lost,Haryana,5,5484.0
+2022-05,Top,Seller,Returned or lost,Jharkhand,3,1525.0
+2022-05,Top,Seller,Returned or lost,Karnataka,5,2114.0
+2022-05,Top,Seller,Returned or lost,Kerala,1,498.0
+2022-05,Top,Seller,Returned or lost,Madhya Pradesh,2,1258.0
+2022-05,Top,Seller,Returned or lost,Maharashtra,8,3897.0
+2022-05,Top,Seller,Returned or lost,Rajasthan,5,2982.0
+2022-05,Top,Seller,Returned or lost,Tamil Nadu,5,2452.0
+2022-05,Top,Seller,Returned or lost,Telangana,6,2929.0
+2022-05,Top,Seller,Returned or lost,Uttar Pradesh,4,1747.0
+2022-05,Top,Seller,Returned or lost,Uttarakhand,2,1020.0
+2022-05,Top,Seller,Returned or lost,West Bengal,5,2827.0
+2022-05,Top,Seller,Shipped,Andaman & Nicobar,2,892.0
+2022-05,Top,Seller,Shipped,Andhra Pradesh,8,4342.0
+2022-05,Top,Seller,Shipped,Arunachal Pradesh,7,2703.0
+2022-05,Top,Seller,Shipped,Assam,11,5450.0
+2022-05,Top,Seller,Shipped,Bihar,11,5819.0
+2022-05,Top,Seller,Shipped,Chandigarh,6,2877.0
+2022-05,Top,Seller,Shipped,Chhattisgarh,6,2497.0
+2022-05,Top,Seller,Shipped,Dadra And Nagar,1,388.0
+2022-05,Top,Seller,Shipped,Delhi,68,32419.0
+2022-05,Top,Seller,Shipped,Goa,10,4404.0
+2022-05,Top,Seller,Shipped,Gujarat,48,24909.0
+2022-05,Top,Seller,Shipped,Haryana,55,27677.0
+2022-05,Top,Seller,Shipped,Himachal Pradesh,2,1108.0
+2022-05,Top,Seller,Shipped,Jammu & Kashmir,3,1802.0
+2022-05,Top,Seller,Shipped,Jharkhand,5,2903.0
+2022-05,Top,Seller,Shipped,Karnataka,104,50693.0
+2022-05,Top,Seller,Shipped,Kerala,31,15228.0
+2022-05,Top,Seller,Shipped,Ladakh,1,563.0
+2022-05,Top,Seller,Shipped,Madhya Pradesh,8,4006.0
+2022-05,Top,Seller,Shipped,Maharashtra,207,99275.0
+2022-05,Top,Seller,Shipped,Manipur,8,4083.0
+2022-05,Top,Seller,Shipped,Meghalaya,2,1144.0
+2022-05,Top,Seller,Shipped,Mizoram,2,1058.0
+2022-05,Top,Seller,Shipped,Nagaland,1,387.0
+2022-05,Top,Seller,Shipped,Odisha,9,3593.0
+2022-05,Top,Seller,Shipped,Puducherry,1,529.0
+2022-05,Top,Seller,Shipped,Punjab,19,10079.0
+2022-05,Top,Seller,Shipped,Rajasthan,22,10352.0
+2022-05,Top,Seller,Shipped,Sikkim,1,545.0
+2022-05,Top,Seller,Shipped,Tamil Nadu,60,28140.0
+2022-05,Top,Seller,Shipped,Telangana,55,27664.0
+2022-05,Top,Seller,Shipped,Tripura,2,1092.0
+2022-05,Top,Seller,Shipped,Uttar Pradesh,69,35725.0
+2022-05,Top,Seller,Shipped,Uttarakhand,21,10460.0
+2022-05,Top,Seller,Shipped,West Bengal,43,20799.0
+2022-05,Western Dress,Amazon,Cancelled,Andaman & Nicobar,1,0.0
+2022-05,Western Dress,Amazon,Cancelled,Andhra Pradesh,30,10532.0
+2022-05,Western Dress,Amazon,Cancelled,Assam,2,625.0
+2022-05,Western Dress,Amazon,Cancelled,Bihar,1,661.0
+2022-05,Western Dress,Amazon,Cancelled,Delhi,12,2427.0
+2022-05,Western Dress,Amazon,Cancelled,Goa,2,377.0
+2022-05,Western Dress,Amazon,Cancelled,Gujarat,17,10558.0
+2022-05,Western Dress,Amazon,Cancelled,Haryana,6,1287.0
+2022-05,Western Dress,Amazon,Cancelled,Jharkhand,4,2351.0
+2022-05,Western Dress,Amazon,Cancelled,Karnataka,44,20051.0
+2022-05,Western Dress,Amazon,Cancelled,Kerala,40,17028.0
+2022-05,Western Dress,Amazon,Cancelled,Madhya Pradesh,4,2367.0
+2022-05,Western Dress,Amazon,Cancelled,Maharashtra,74,32629.0
+2022-05,Western Dress,Amazon,Cancelled,Odisha,5,771.0
+2022-05,Western Dress,Amazon,Cancelled,Punjab,1,859.0
+2022-05,Western Dress,Amazon,Cancelled,Rajasthan,7,2409.0
+2022-05,Western Dress,Amazon,Cancelled,Tamil Nadu,42,17845.0
+2022-05,Western Dress,Amazon,Cancelled,Telangana,54,21936.0
+2022-05,Western Dress,Amazon,Cancelled,Uttar Pradesh,30,15565.0
+2022-05,Western Dress,Amazon,Cancelled,Uttarakhand,4,0.0
+2022-05,Western Dress,Amazon,Cancelled,West Bengal,19,2923.0
+2022-05,Western Dress,Amazon,Shipped,Andaman & Nicobar,1,665.0
+2022-05,Western Dress,Amazon,Shipped,Andhra Pradesh,119,95527.0
+2022-05,Western Dress,Amazon,Shipped,Arunachal Pradesh,3,2441.0
+2022-05,Western Dress,Amazon,Shipped,Assam,28,21134.0
+2022-05,Western Dress,Amazon,Shipped,Bihar,28,21709.0
+2022-05,Western Dress,Amazon,Shipped,Chandigarh,3,2261.0
+2022-05,Western Dress,Amazon,Shipped,Chhattisgarh,12,9857.0
+2022-05,Western Dress,Amazon,Shipped,Delhi,110,88178.0
+2022-05,Western Dress,Amazon,Shipped,Goa,31,21697.0
+2022-05,Western Dress,Amazon,Shipped,Gujarat,124,93952.0
+2022-05,Western Dress,Amazon,Shipped,Haryana,89,69932.0
+2022-05,Western Dress,Amazon,Shipped,Himachal Pradesh,11,9052.0
+2022-05,Western Dress,Amazon,Shipped,Jammu & Kashmir,8,5998.0
+2022-05,Western Dress,Amazon,Shipped,Jharkhand,22,17087.0
+2022-05,Western Dress,Amazon,Shipped,Karnataka,386,302633.0
+2022-05,Western Dress,Amazon,Shipped,Kerala,179,140449.0
+2022-05,Western Dress,Amazon,Shipped,Madhya Pradesh,45,35516.0
+2022-05,Western Dress,Amazon,Shipped,Maharashtra,549,422396.0
+2022-05,Western Dress,Amazon,Shipped,Manipur,5,3941.0
+2022-05,Western Dress,Amazon,Shipped,Meghalaya,5,3787.0
+2022-05,Western Dress,Amazon,Shipped,Nagaland,2,1710.0
+2022-05,Western Dress,Amazon,Shipped,Odisha,32,24177.0
+2022-05,Western Dress,Amazon,Shipped,Puducherry,4,2985.0
+2022-05,Western Dress,Amazon,Shipped,Punjab,43,32513.0
+2022-05,Western Dress,Amazon,Shipped,Rajasthan,42,33924.0
+2022-05,Western Dress,Amazon,Shipped,Sikkim,2,1542.0
+2022-05,Western Dress,Amazon,Shipped,Tamil Nadu,200,160798.0
+2022-05,Western Dress,Amazon,Shipped,Telangana,322,258934.0
+2022-05,Western Dress,Amazon,Shipped,Tripura,4,3172.0
+2022-05,Western Dress,Amazon,Shipped,Uttar Pradesh,185,138303.0
+2022-05,Western Dress,Amazon,Shipped,Uttarakhand,15,11545.0
+2022-05,Western Dress,Amazon,Shipped,West Bengal,120,94074.0
+2022-05,Western Dress,Seller,Cancelled,Andaman & Nicobar,3,1468.58
+2022-05,Western Dress,Seller,Cancelled,Andhra Pradesh,33,19821.97
+2022-05,Western Dress,Seller,Cancelled,Arunachal Pradesh,3,1407.62
+2022-05,Western Dress,Seller,Cancelled,Assam,7,4680.97
+2022-05,Western Dress,Seller,Cancelled,Bihar,5,1577.15
+2022-05,Western Dress,Seller,Cancelled,Chandigarh,1,686.67
+2022-05,Western Dress,Seller,Cancelled,Chhattisgarh,2,1468.58
+2022-05,Western Dress,Seller,Cancelled,Delhi,6,3842.87
+2022-05,Western Dress,Seller,Cancelled,Goa,2,0.0
+2022-05,Western Dress,Seller,Cancelled,Gujarat,18,8163.82
+2022-05,Western Dress,Seller,Cancelled,Haryana,7,4668.57
+2022-05,Western Dress,Seller,Cancelled,Himachal Pradesh,2,1590.48
+2022-05,Western Dress,Seller,Cancelled,Jammu & Kashmir,1,856.19
+2022-05,Western Dress,Seller,Cancelled,Jharkhand,4,1488.58
+2022-05,Western Dress,Seller,Cancelled,Karnataka,70,32134.41
+2022-05,Western Dress,Seller,Cancelled,Kerala,45,26065.83
+2022-05,Western Dress,Seller,Cancelled,Lakshadweep,1,734.29
+2022-05,Western Dress,Seller,Cancelled,Madhya Pradesh,11,4474.3
+2022-05,Western Dress,Seller,Cancelled,Maharashtra,64,34863.89
+2022-05,Western Dress,Seller,Cancelled,Manipur,1,400.0
+2022-05,Western Dress,Seller,Cancelled,Nagaland,1,785.71
+2022-05,Western Dress,Seller,Cancelled,Odisha,8,5798.11
+2022-05,Western Dress,Seller,Cancelled,Puducherry,1,842.86
+2022-05,Western Dress,Seller,Cancelled,Punjab,3,872.38
+2022-05,Western Dress,Seller,Cancelled,Rajasthan,8,3642.87
+2022-05,Western Dress,Seller,Cancelled,Sikkim,1,734.29
+2022-05,Western Dress,Seller,Cancelled,Tamil Nadu,50,29370.55
+2022-05,Western Dress,Seller,Cancelled,Telangana,55,25768.64
+2022-05,Western Dress,Seller,Cancelled,Tripura,1,657.14
+2022-05,Western Dress,Seller,Cancelled,Uttar Pradesh,40,21787.64
+2022-05,Western Dress,Seller,Cancelled,Uttarakhand,1,0.0
+2022-05,Western Dress,Seller,Cancelled,West Bengal,12,7271.45
+2022-05,Western Dress,Seller,Returned or lost,Andhra Pradesh,7,4772.0
+2022-05,Western Dress,Seller,Returned or lost,Assam,3,2133.0
+2022-05,Western Dress,Seller,Returned or lost,Bihar,2,1542.0
+2022-05,Western Dress,Seller,Returned or lost,Chandigarh,1,771.0
+2022-05,Western Dress,Seller,Returned or lost,Chhattisgarh,1,771.0
+2022-05,Western Dress,Seller,Returned or lost,Dadra And Nagar,1,771.0
+2022-05,Western Dress,Seller,Returned or lost,Delhi,6,4590.0
+2022-05,Western Dress,Seller,Returned or lost,Goa,1,741.0
+2022-05,Western Dress,Seller,Returned or lost,Gujarat,4,2986.0
+2022-05,Western Dress,Seller,Returned or lost,Haryana,2,1403.0
+2022-05,Western Dress,Seller,Returned or lost,Himachal Pradesh,2,1670.0
+2022-05,Western Dress,Seller,Returned or lost,Jammu & Kashmir,2,1542.0
+2022-05,Western Dress,Seller,Returned or lost,Jharkhand,4,3183.0
+2022-05,Western Dress,Seller,Returned or lost,Karnataka,15,11248.0
+2022-05,Western Dress,Seller,Returned or lost,Kerala,11,8349.0
+2022-05,Western Dress,Seller,Returned or lost,Madhya Pradesh,4,2766.0
+2022-05,Western Dress,Seller,Returned or lost,Maharashtra,20,13834.0
+2022-05,Western Dress,Seller,Returned or lost,Manipur,1,434.0
+2022-05,Western Dress,Seller,Returned or lost,Odisha,1,735.0
+2022-05,Western Dress,Seller,Returned or lost,Punjab,1,0.0
+2022-05,Western Dress,Seller,Returned or lost,Rajasthan,2,1670.0
+2022-05,Western Dress,Seller,Returned or lost,Tamil Nadu,11,7235.0
+2022-05,Western Dress,Seller,Returned or lost,Telangana,14,11074.0
+2022-05,Western Dress,Seller,Returned or lost,Tripura,1,771.0
+2022-05,Western Dress,Seller,Returned or lost,Uttar Pradesh,14,9391.0
+2022-05,Western Dress,Seller,Returned or lost,Uttarakhand,1,771.0
+2022-05,Western Dress,Seller,Returned or lost,West Bengal,12,8780.0
+2022-05,Western Dress,Seller,Shipped,Andaman & Nicobar,5,3665.0
+2022-05,Western Dress,Seller,Shipped,Andhra Pradesh,100,77115.0
+2022-05,Western Dress,Seller,Shipped,Arunachal Pradesh,2,1542.0
+2022-05,Western Dress,Seller,Shipped,Assam,21,14797.0
+2022-05,Western Dress,Seller,Shipped,Bihar,18,12919.0
+2022-05,Western Dress,Seller,Shipped,Chandigarh,3,2313.0
+2022-05,Western Dress,Seller,Shipped,Chhattisgarh,14,10352.0
+2022-05,Western Dress,Seller,Shipped,Dadra And Nagar,2,1542.0
+2022-05,Western Dress,Seller,Shipped,Delhi,88,63361.0
+2022-05,Western Dress,Seller,Shipped,Goa,23,16716.0
+2022-05,Western Dress,Seller,Shipped,Gujarat,109,82242.0
+2022-05,Western Dress,Seller,Shipped,Haryana,65,46113.0
+2022-05,Western Dress,Seller,Shipped,Himachal Pradesh,3,2600.0
+2022-05,Western Dress,Seller,Shipped,Jammu & Kashmir,14,9981.0
+2022-05,Western Dress,Seller,Shipped,Jharkhand,19,14407.0
+2022-05,Western Dress,Seller,Shipped,Karnataka,323,242453.0
+2022-05,Western Dress,Seller,Shipped,Kerala,230,172560.0
+2022-05,Western Dress,Seller,Shipped,Lakshadweep,1,771.0
+2022-05,Western Dress,Seller,Shipped,Madhya Pradesh,48,34803.0
+2022-05,Western Dress,Seller,Shipped,Maharashtra,429,318575.0
+2022-05,Western Dress,Seller,Shipped,Manipur,3,2313.0
+2022-05,Western Dress,Seller,Shipped,Meghalaya,1,771.0
+2022-05,Western Dress,Seller,Shipped,Nagaland,3,2401.0
+2022-05,Western Dress,Seller,Shipped,Odisha,28,20651.0
+2022-05,Western Dress,Seller,Shipped,Puducherry,9,6695.0
+2022-05,Western Dress,Seller,Shipped,Punjab,28,21865.0
+2022-05,Western Dress,Seller,Shipped,Rajasthan,48,36423.0
+2022-05,Western Dress,Seller,Shipped,Sikkim,3,2313.0
+2022-05,Western Dress,Seller,Shipped,Tamil Nadu,218,165562.0
+2022-05,Western Dress,Seller,Shipped,Telangana,239,179956.0
+2022-05,Western Dress,Seller,Shipped,Tripura,1,771.0
+2022-05,Western Dress,Seller,Shipped,Uttar Pradesh,139,104227.0
+2022-05,Western Dress,Seller,Shipped,Uttarakhand,12,8228.0
+2022-05,Western Dress,Seller,Shipped,West Bengal,71,53352.0
+2022-06,Blouse,Amazon,Cancelled,Assam,1,625.0
+2022-06,Blouse,Amazon,Cancelled,Bihar,2,625.0
+2022-06,Blouse,Amazon,Cancelled,Delhi,2,879.0
+2022-06,Blouse,Amazon,Cancelled,Haryana,1,0.0
+2022-06,Blouse,Amazon,Cancelled,Himachal Pradesh,1,0.0
+2022-06,Blouse,Amazon,Cancelled,Karnataka,1,0.0
+2022-06,Blouse,Amazon,Cancelled,Kerala,1,0.0
+2022-06,Blouse,Amazon,Cancelled,Odisha,1,647.0
+2022-06,Blouse,Amazon,Cancelled,Tamil Nadu,1,0.0
+2022-06,Blouse,Amazon,Cancelled,Telangana,1,0.0
+2022-06,Blouse,Amazon,Cancelled,Uttar Pradesh,1,0.0
+2022-06,Blouse,Amazon,Pending,Jharkhand,1,625.0
+2022-06,Blouse,Amazon,Pending,Karnataka,1,625.0
+2022-06,Blouse,Amazon,Pending,Telangana,1,388.0
+2022-06,Blouse,Amazon,Shipped,Andhra Pradesh,8,4966.0
+2022-06,Blouse,Amazon,Shipped,Assam,1,625.0
+2022-06,Blouse,Amazon,Shipped,Bihar,3,1635.0
+2022-06,Blouse,Amazon,Shipped,Delhi,5,3300.0
+2022-06,Blouse,Amazon,Shipped,Goa,1,388.0
+2022-06,Blouse,Amazon,Shipped,Gujarat,2,1011.0
+2022-06,Blouse,Amazon,Shipped,Haryana,4,2638.0
+2022-06,Blouse,Amazon,Shipped,Jammu & Kashmir,1,493.0
+2022-06,Blouse,Amazon,Shipped,Jharkhand,1,625.0
+2022-06,Blouse,Amazon,Shipped,Karnataka,39,25254.0
+2022-06,Blouse,Amazon,Shipped,Kerala,1,311.0
+2022-06,Blouse,Amazon,Shipped,Madhya Pradesh,4,2243.0
+2022-06,Blouse,Amazon,Shipped,Maharashtra,15,10174.0
+2022-06,Blouse,Amazon,Shipped,Meghalaya,1,463.0
+2022-06,Blouse,Amazon,Shipped,Odisha,2,1272.0
+2022-06,Blouse,Amazon,Shipped,Puducherry,1,460.0
+2022-06,Blouse,Amazon,Shipped,Punjab,3,1227.0
+2022-06,Blouse,Amazon,Shipped,Rajasthan,1,794.0
+2022-06,Blouse,Amazon,Shipped,Tamil Nadu,22,12215.0
+2022-06,Blouse,Amazon,Shipped,Telangana,10,6207.0
+2022-06,Blouse,Amazon,Shipped,Uttar Pradesh,10,4885.0
+2022-06,Blouse,Amazon,Shipped,Uttarakhand,2,1520.0
+2022-06,Blouse,Amazon,Shipped,West Bengal,4,2680.0
+2022-06,Blouse,Seller,Cancelled,Chhattisgarh,1,595.24
+2022-06,Blouse,Seller,Cancelled,Maharashtra,1,307.62
+2022-06,Blouse,Seller,Cancelled,Tamil Nadu,3,1318.1
+2022-06,Blouse,Seller,Cancelled,Telangana,1,313.33
+2022-06,Blouse,Seller,Pending,Karnataka,1,529.0
+2022-06,Blouse,Seller,Returned or lost,Karnataka,1,588.0
+2022-06,Blouse,Seller,Returned or lost,West Bengal,1,388.0
+2022-06,Blouse,Seller,Shipped,Gujarat,1,625.0
+2022-06,Blouse,Seller,Shipped,Himachal Pradesh,1,879.0
+2022-06,Blouse,Seller,Shipped,Karnataka,1,499.0
+2022-06,Blouse,Seller,Shipped,Kerala,3,1309.0
+2022-06,Blouse,Seller,Shipped,Madhya Pradesh,1,625.0
+2022-06,Blouse,Seller,Shipped,Maharashtra,4,2057.0
+2022-06,Blouse,Seller,Shipped,Tamil Nadu,1,418.0
+2022-06,Blouse,Seller,Shipped,Telangana,4,1705.0
+2022-06,Blouse,Seller,Shipped,Uttar Pradesh,1,301.0
+2022-06,Blouse,Seller,Shipped,West Bengal,1,493.0
+2022-06,Bottom,Amazon,Cancelled,Jharkhand,1,345.0
+2022-06,Bottom,Amazon,Cancelled,Karnataka,1,301.0
+2022-06,Bottom,Amazon,Cancelled,Maharashtra,1,301.0
+2022-06,Bottom,Amazon,Cancelled,Telangana,2,518.0
+2022-06,Bottom,Amazon,Pending,Maharashtra,1,0.0
+2022-06,Bottom,Amazon,Shipped,Bihar,2,1247.0
+2022-06,Bottom,Amazon,Shipped,Delhi,2,661.0
+2022-06,Bottom,Amazon,Shipped,Haryana,1,331.0
+2022-06,Bottom,Amazon,Shipped,Himachal Pradesh,1,331.0
+2022-06,Bottom,Amazon,Shipped,Jammu & Kashmir,1,301.0
+2022-06,Bottom,Amazon,Shipped,Jharkhand,2,1036.0
+2022-06,Bottom,Amazon,Shipped,Karnataka,5,1955.0
+2022-06,Bottom,Amazon,Shipped,Kerala,4,1876.0
+2022-06,Bottom,Amazon,Shipped,Madhya Pradesh,1,518.0
+2022-06,Bottom,Amazon,Shipped,Maharashtra,6,2133.0
+2022-06,Bottom,Amazon,Shipped,Punjab,1,331.0
+2022-06,Bottom,Amazon,Shipped,Tamil Nadu,12,3124.0
+2022-06,Bottom,Amazon,Shipped,Telangana,10,3576.0
+2022-06,Bottom,Amazon,Shipped,Uttar Pradesh,4,1486.0
+2022-06,Bottom,Amazon,Shipped,West Bengal,2,819.0
+2022-06,Bottom,Seller,Cancelled,Karnataka,1,315.24
+2022-06,Bottom,Seller,Cancelled,Uttar Pradesh,3,685.72
+2022-06,Bottom,Seller,Pending,Jammu & Kashmir,1,301.0
+2022-06,Bottom,Seller,Pending,Madhya Pradesh,1,301.0
+2022-06,Bottom,Seller,Returned or lost,Madhya Pradesh,1,360.0
+2022-06,Bottom,Seller,Shipped,Andhra Pradesh,1,312.0
+2022-06,Bottom,Seller,Shipped,Assam,3,735.0
+2022-06,Bottom,Seller,Shipped,Bihar,1,301.0
+2022-06,Bottom,Seller,Shipped,Delhi,1,331.0
+2022-06,Bottom,Seller,Shipped,Haryana,2,646.0
+2022-06,Bottom,Seller,Shipped,Karnataka,10,2984.0
+2022-06,Bottom,Seller,Shipped,Kerala,3,945.0
+2022-06,Bottom,Seller,Shipped,Madhya Pradesh,1,0.0
+2022-06,Bottom,Seller,Shipped,Maharashtra,5,1604.0
+2022-06,Bottom,Seller,Shipped,Odisha,2,677.0
+2022-06,Bottom,Seller,Shipped,Punjab,1,301.0
+2022-06,Bottom,Seller,Shipped,Tamil Nadu,2,623.0
+2022-06,Bottom,Seller,Shipped,Telangana,7,2190.0
+2022-06,Bottom,Seller,Shipped,Uttar Pradesh,3,1390.0
+2022-06,Bottom,Seller,Shipped,West Bengal,1,301.0
+2022-06,Dupatta,Amazon,Shipped,Karnataka,1,305.0
+2022-06,Dupatta,Amazon,Shipped,Telangana,2,610.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Assam,1,0.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Bihar,1,690.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Delhi,3,438.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Gujarat,2,1044.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Karnataka,5,1706.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Maharashtra,8,1307.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Odisha,1,0.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Tamil Nadu,1,855.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Telangana,8,3149.0
+2022-06,Ethnic Dress,Amazon,Cancelled,Uttar Pradesh,2,0.0
+2022-06,Ethnic Dress,Amazon,Cancelled,West Bengal,2,855.0
+2022-06,Ethnic Dress,Amazon,Pending,Maharashtra,2,1623.0
+2022-06,Ethnic Dress,Amazon,Pending,Telangana,1,855.0
+2022-06,Ethnic Dress,Amazon,Pending,West Bengal,1,855.0
+2022-06,Ethnic Dress,Amazon,Shipped,Andhra Pradesh,10,8635.0
+2022-06,Ethnic Dress,Amazon,Shipped,Assam,3,2214.0
+2022-06,Ethnic Dress,Amazon,Shipped,Bihar,3,1545.0
+2022-06,Ethnic Dress,Amazon,Shipped,Chhattisgarh,1,855.0
+2022-06,Ethnic Dress,Amazon,Shipped,Delhi,18,12330.0
+2022-06,Ethnic Dress,Amazon,Shipped,Goa,3,1692.0
+2022-06,Ethnic Dress,Amazon,Shipped,Gujarat,9,6768.0
+2022-06,Ethnic Dress,Amazon,Shipped,Haryana,11,7532.0
+2022-06,Ethnic Dress,Amazon,Shipped,Jammu & Kashmir,1,855.0
+2022-06,Ethnic Dress,Amazon,Shipped,Jharkhand,2,1217.0
+2022-06,Ethnic Dress,Amazon,Shipped,Karnataka,44,31278.0
+2022-06,Ethnic Dress,Amazon,Shipped,Kerala,4,2465.0
+2022-06,Ethnic Dress,Amazon,Shipped,Madhya Pradesh,3,1745.0
+2022-06,Ethnic Dress,Amazon,Shipped,Maharashtra,55,40737.0
+2022-06,Ethnic Dress,Amazon,Shipped,Manipur,1,812.0
+2022-06,Ethnic Dress,Amazon,Shipped,Meghalaya,2,399.0
+2022-06,Ethnic Dress,Amazon,Shipped,Odisha,7,5654.0
+2022-06,Ethnic Dress,Amazon,Shipped,Puducherry,1,855.0
+2022-06,Ethnic Dress,Amazon,Shipped,Punjab,2,1496.0
+2022-06,Ethnic Dress,Amazon,Shipped,Rajasthan,3,2454.0
+2022-06,Ethnic Dress,Amazon,Shipped,Tamil Nadu,24,20826.0
+2022-06,Ethnic Dress,Amazon,Shipped,Telangana,26,22308.0
+2022-06,Ethnic Dress,Amazon,Shipped,Uttar Pradesh,21,15378.0
+2022-06,Ethnic Dress,Amazon,Shipped,Uttarakhand,2,1210.0
+2022-06,Ethnic Dress,Amazon,Shipped,West Bengal,19,14381.0
+2022-06,Ethnic Dress,Seller,Cancelled,Jammu & Kashmir,1,421.9
+2022-06,Ethnic Dress,Seller,Cancelled,Karnataka,2,1788.58
+2022-06,Ethnic Dress,Seller,Cancelled,Maharashtra,3,719.05
+2022-06,Ethnic Dress,Seller,Cancelled,Tamil Nadu,1,417.14
+2022-06,Ethnic Dress,Seller,Pending,Telangana,1,999.0
+2022-06,Ethnic Dress,Seller,Pending,West Bengal,1,373.0
+2022-06,Ethnic Dress,Seller,Shipped,Andhra Pradesh,2,1398.0
+2022-06,Ethnic Dress,Seller,Shipped,Assam,1,766.0
+2022-06,Ethnic Dress,Seller,Shipped,Delhi,1,837.0
+2022-06,Ethnic Dress,Seller,Shipped,Haryana,3,1588.0
+2022-06,Ethnic Dress,Seller,Shipped,Himachal Pradesh,1,1099.0
+2022-06,Ethnic Dress,Seller,Shipped,Karnataka,3,2631.0
+2022-06,Ethnic Dress,Seller,Shipped,Kerala,1,399.0
+2022-06,Ethnic Dress,Seller,Shipped,Maharashtra,11,5733.0
+2022-06,Ethnic Dress,Seller,Shipped,Odisha,1,744.0
+2022-06,Ethnic Dress,Seller,Shipped,Rajasthan,1,885.0
+2022-06,Ethnic Dress,Seller,Shipped,Telangana,6,4448.0
+2022-06,Ethnic Dress,Seller,Shipped,Uttar Pradesh,2,1250.0
+2022-06,Ethnic Dress,Seller,Shipped,West Bengal,1,845.0
+2022-06,Kurta,Amazon,Cancelled,Andhra Pradesh,78,17182.0
+2022-06,Kurta,Amazon,Cancelled,Assam,16,3886.0
+2022-06,Kurta,Amazon,Cancelled,Bihar,15,3558.0
+2022-06,Kurta,Amazon,Cancelled,Chandigarh,1,491.0
+2022-06,Kurta,Amazon,Cancelled,Chhattisgarh,11,2248.0
+2022-06,Kurta,Amazon,Cancelled,Delhi,63,11459.0
+2022-06,Kurta,Amazon,Cancelled,Goa,14,3411.0
+2022-06,Kurta,Amazon,Cancelled,Gujarat,58,14767.0
+2022-06,Kurta,Amazon,Cancelled,Haryana,43,11094.0
+2022-06,Kurta,Amazon,Cancelled,Himachal Pradesh,9,1211.0
+2022-06,Kurta,Amazon,Cancelled,Jammu & Kashmir,8,645.0
+2022-06,Kurta,Amazon,Cancelled,Jharkhand,11,2112.0
+2022-06,Kurta,Amazon,Cancelled,Karnataka,183,50245.0
+2022-06,Kurta,Amazon,Cancelled,Kerala,124,30606.0
+2022-06,Kurta,Amazon,Cancelled,Madhya Pradesh,35,6221.0
+2022-06,Kurta,Amazon,Cancelled,Maharashtra,302,72210.0
+2022-06,Kurta,Amazon,Cancelled,Meghalaya,1,0.0
+2022-06,Kurta,Amazon,Cancelled,Nagaland,2,725.0
+2022-06,Kurta,Amazon,Cancelled,Odisha,35,7824.0
+2022-06,Kurta,Amazon,Cancelled,Puducherry,5,736.0
+2022-06,Kurta,Amazon,Cancelled,Punjab,18,1892.0
+2022-06,Kurta,Amazon,Cancelled,Rajasthan,18,4589.0
+2022-06,Kurta,Amazon,Cancelled,Sikkim,1,292.0
+2022-06,Kurta,Amazon,Cancelled,Tamil Nadu,172,33888.0
+2022-06,Kurta,Amazon,Cancelled,Telangana,169,38125.0
+2022-06,Kurta,Amazon,Cancelled,Tripura,1,422.0
+2022-06,Kurta,Amazon,Cancelled,Unknown,2,491.0
+2022-06,Kurta,Amazon,Cancelled,Uttar Pradesh,88,18590.0
+2022-06,Kurta,Amazon,Cancelled,Uttarakhand,18,4163.0
+2022-06,Kurta,Amazon,Cancelled,West Bengal,81,16973.0
+2022-06,Kurta,Amazon,Pending,Andhra Pradesh,9,3377.0
+2022-06,Kurta,Amazon,Pending,Assam,4,2306.0
+2022-06,Kurta,Amazon,Pending,Bihar,3,1317.0
+2022-06,Kurta,Amazon,Pending,Chhattisgarh,1,533.0
+2022-06,Kurta,Amazon,Pending,Delhi,8,3247.0
+2022-06,Kurta,Amazon,Pending,Goa,4,1469.0
+2022-06,Kurta,Amazon,Pending,Gujarat,2,736.0
+2022-06,Kurta,Amazon,Pending,Haryana,3,1409.0
+2022-06,Kurta,Amazon,Pending,Jammu & Kashmir,1,533.0
+2022-06,Kurta,Amazon,Pending,Jharkhand,3,1064.0
+2022-06,Kurta,Amazon,Pending,Karnataka,15,7027.0
+2022-06,Kurta,Amazon,Pending,Kerala,9,4348.0
+2022-06,Kurta,Amazon,Pending,Madhya Pradesh,1,496.0
+2022-06,Kurta,Amazon,Pending,Maharashtra,41,17846.0
+2022-06,Kurta,Amazon,Pending,Mizoram,1,699.0
+2022-06,Kurta,Amazon,Pending,Odisha,4,2541.0
+2022-06,Kurta,Amazon,Pending,Puducherry,2,733.0
+2022-06,Kurta,Amazon,Pending,Punjab,2,878.0
+2022-06,Kurta,Amazon,Pending,Rajasthan,2,1022.0
+2022-06,Kurta,Amazon,Pending,Tamil Nadu,18,8315.0
+2022-06,Kurta,Amazon,Pending,Telangana,9,5326.0
+2022-06,Kurta,Amazon,Pending,Uttar Pradesh,8,3278.0
+2022-06,Kurta,Amazon,Pending,Uttarakhand,3,1799.0
+2022-06,Kurta,Amazon,Pending,West Bengal,8,3810.0
+2022-06,Kurta,Amazon,Shipped,Andaman & Nicobar,26,12014.0
+2022-06,Kurta,Amazon,Shipped,Andhra Pradesh,578,259413.0
+2022-06,Kurta,Amazon,Shipped,Arunachal Pradesh,3,1615.0
+2022-06,Kurta,Amazon,Shipped,Assam,116,52478.0
+2022-06,Kurta,Amazon,Shipped,Bihar,117,56121.0
+2022-06,Kurta,Amazon,Shipped,Chandigarh,25,12885.0
+2022-06,Kurta,Amazon,Shipped,Chhattisgarh,73,32406.0
+2022-06,Kurta,Amazon,Shipped,Dadra And Nagar,5,1959.0
+2022-06,Kurta,Amazon,Shipped,Delhi,419,198730.0
+2022-06,Kurta,Amazon,Shipped,Goa,112,47010.0
+2022-06,Kurta,Amazon,Shipped,Gujarat,298,137723.0
+2022-06,Kurta,Amazon,Shipped,Haryana,232,115493.0
+2022-06,Kurta,Amazon,Shipped,Himachal Pradesh,40,19070.0
+2022-06,Kurta,Amazon,Shipped,Jammu & Kashmir,45,20415.0
+2022-06,Kurta,Amazon,Shipped,Jharkhand,73,36368.0
+2022-06,Kurta,Amazon,Shipped,Karnataka,1448,673793.0
+2022-06,Kurta,Amazon,Shipped,Kerala,586,262863.0
+2022-06,Kurta,Amazon,Shipped,Ladakh,1,696.0
+2022-06,Kurta,Amazon,Shipped,Madhya Pradesh,178,82241.0
+2022-06,Kurta,Amazon,Shipped,Maharashtra,1743,805306.0
+2022-06,Kurta,Amazon,Shipped,Manipur,13,5478.0
+2022-06,Kurta,Amazon,Shipped,Meghalaya,7,2999.0
+2022-06,Kurta,Amazon,Shipped,Mizoram,3,1217.0
+2022-06,Kurta,Amazon,Shipped,Nagaland,2,1324.0
+2022-06,Kurta,Amazon,Shipped,Odisha,164,79223.0
+2022-06,Kurta,Amazon,Shipped,Puducherry,34,16222.0
+2022-06,Kurta,Amazon,Shipped,Punjab,118,55543.0
+2022-06,Kurta,Amazon,Shipped,Rajasthan,162,80844.0
+2022-06,Kurta,Amazon,Shipped,Sikkim,13,6172.0
+2022-06,Kurta,Amazon,Shipped,Tamil Nadu,1272,573349.0
+2022-06,Kurta,Amazon,Shipped,Telangana,1076,511921.0
+2022-06,Kurta,Amazon,Shipped,Tripura,10,4921.0
+2022-06,Kurta,Amazon,Shipped,Unknown,2,862.0
+2022-06,Kurta,Amazon,Shipped,Uttar Pradesh,617,292466.0
+2022-06,Kurta,Amazon,Shipped,Uttarakhand,87,37656.0
+2022-06,Kurta,Amazon,Shipped,West Bengal,441,218907.0
+2022-06,Kurta,Seller,Cancelled,Andaman & Nicobar,3,1214.29
+2022-06,Kurta,Seller,Cancelled,Andhra Pradesh,48,14366.68
+2022-06,Kurta,Seller,Cancelled,Assam,8,2237.15
+2022-06,Kurta,Seller,Cancelled,Bihar,6,2204.76
+2022-06,Kurta,Seller,Cancelled,Chandigarh,1,286.67
+2022-06,Kurta,Seller,Cancelled,Chhattisgarh,5,928.58
+2022-06,Kurta,Seller,Cancelled,Dadra And Nagar,1,0.0
+2022-06,Kurta,Seller,Cancelled,Delhi,26,9666.68
+2022-06,Kurta,Seller,Cancelled,Goa,2,462.86
+2022-06,Kurta,Seller,Cancelled,Gujarat,19,7762.86
+2022-06,Kurta,Seller,Cancelled,Haryana,14,4812.39
+2022-06,Kurta,Seller,Cancelled,Himachal Pradesh,7,1766.67
+2022-06,Kurta,Seller,Cancelled,Jammu & Kashmir,3,658.1
+2022-06,Kurta,Seller,Cancelled,Jharkhand,7,3414.28
+2022-06,Kurta,Seller,Cancelled,Karnataka,74,23175.29
+2022-06,Kurta,Seller,Cancelled,Kerala,45,16965.75
+2022-06,Kurta,Seller,Cancelled,Madhya Pradesh,16,5928.6
+2022-06,Kurta,Seller,Cancelled,Maharashtra,92,27518.15
+2022-06,Kurta,Seller,Cancelled,Manipur,1,0.0
+2022-06,Kurta,Seller,Cancelled,Meghalaya,1,351.43
+2022-06,Kurta,Seller,Cancelled,Mizoram,1,278.1
+2022-06,Kurta,Seller,Cancelled,Nagaland,2,644.77
+2022-06,Kurta,Seller,Cancelled,Odisha,11,3580.01
+2022-06,Kurta,Seller,Cancelled,Puducherry,1,336.19
+2022-06,Kurta,Seller,Cancelled,Punjab,5,1340.96
+2022-06,Kurta,Seller,Cancelled,Rajasthan,11,3681.92
+2022-06,Kurta,Seller,Cancelled,Tamil Nadu,64,22627.99
+2022-06,Kurta,Seller,Cancelled,Telangana,53,14893.39
+2022-06,Kurta,Seller,Cancelled,Uttar Pradesh,46,13102.88
+2022-06,Kurta,Seller,Cancelled,Uttarakhand,4,1139.05
+2022-06,Kurta,Seller,Cancelled,West Bengal,30,10488.58
+2022-06,Kurta,Seller,Pending,Andhra Pradesh,8,3711.0
+2022-06,Kurta,Seller,Pending,Assam,4,1790.0
+2022-06,Kurta,Seller,Pending,Bihar,6,2993.0
+2022-06,Kurta,Seller,Pending,Chandigarh,1,329.0
+2022-06,Kurta,Seller,Pending,Delhi,2,964.0
+2022-06,Kurta,Seller,Pending,Goa,2,867.0
+2022-06,Kurta,Seller,Pending,Gujarat,5,2846.0
+2022-06,Kurta,Seller,Pending,Haryana,1,292.0
+2022-06,Kurta,Seller,Pending,Himachal Pradesh,1,486.0
+2022-06,Kurta,Seller,Pending,Jammu & Kashmir,2,1178.0
+2022-06,Kurta,Seller,Pending,Jharkhand,2,927.0
+2022-06,Kurta,Seller,Pending,Karnataka,16,6496.0
+2022-06,Kurta,Seller,Pending,Kerala,2,759.0
+2022-06,Kurta,Seller,Pending,Madhya Pradesh,1,533.0
+2022-06,Kurta,Seller,Pending,Maharashtra,33,14594.0
+2022-06,Kurta,Seller,Pending,Odisha,1,696.0
+2022-06,Kurta,Seller,Pending,Puducherry,8,2695.0
+2022-06,Kurta,Seller,Pending,Punjab,1,461.0
+2022-06,Kurta,Seller,Pending,Rajasthan,1,318.0
+2022-06,Kurta,Seller,Pending,Tamil Nadu,18,9294.0
+2022-06,Kurta,Seller,Pending,Telangana,21,11125.0
+2022-06,Kurta,Seller,Pending,Uttar Pradesh,10,5126.0
+2022-06,Kurta,Seller,Pending,Uttarakhand,2,1031.0
+2022-06,Kurta,Seller,Pending,West Bengal,9,5291.0
+2022-06,Kurta,Seller,Returned or lost,Andaman & Nicobar,1,292.0
+2022-06,Kurta,Seller,Returned or lost,Andhra Pradesh,13,5106.0
+2022-06,Kurta,Seller,Returned or lost,Assam,5,3032.0
+2022-06,Kurta,Seller,Returned or lost,Bihar,7,3410.0
+2022-06,Kurta,Seller,Returned or lost,Delhi,7,3991.0
+2022-06,Kurta,Seller,Returned or lost,Goa,1,399.0
+2022-06,Kurta,Seller,Returned or lost,Gujarat,1,301.0
+2022-06,Kurta,Seller,Returned or lost,Haryana,5,3080.0
+2022-06,Kurta,Seller,Returned or lost,Jharkhand,2,1177.0
+2022-06,Kurta,Seller,Returned or lost,Karnataka,23,11529.0
+2022-06,Kurta,Seller,Returned or lost,Kerala,4,2161.0
+2022-06,Kurta,Seller,Returned or lost,Ladakh,1,486.0
+2022-06,Kurta,Seller,Returned or lost,Madhya Pradesh,5,2489.0
+2022-06,Kurta,Seller,Returned or lost,Maharashtra,26,11670.0
+2022-06,Kurta,Seller,Returned or lost,Odisha,5,2636.0
+2022-06,Kurta,Seller,Returned or lost,Punjab,1,399.0
+2022-06,Kurta,Seller,Returned or lost,Rajasthan,3,1521.0
+2022-06,Kurta,Seller,Returned or lost,Tamil Nadu,12,6325.0
+2022-06,Kurta,Seller,Returned or lost,Telangana,10,5255.0
+2022-06,Kurta,Seller,Returned or lost,Uttar Pradesh,14,6464.0
+2022-06,Kurta,Seller,Returned or lost,Uttarakhand,1,735.0
+2022-06,Kurta,Seller,Returned or lost,West Bengal,8,4171.0
+2022-06,Kurta,Seller,Shipped,Andaman & Nicobar,7,3114.0
+2022-06,Kurta,Seller,Shipped,Andhra Pradesh,124,57352.0
+2022-06,Kurta,Seller,Shipped,Arunachal Pradesh,1,568.0
+2022-06,Kurta,Seller,Shipped,Assam,21,8366.0
+2022-06,Kurta,Seller,Shipped,Bihar,27,13006.0
+2022-06,Kurta,Seller,Shipped,Chandigarh,9,5055.0
+2022-06,Kurta,Seller,Shipped,Chhattisgarh,17,8027.0
+2022-06,Kurta,Seller,Shipped,Dadra And Nagar,1,487.0
+2022-06,Kurta,Seller,Shipped,Delhi,103,49292.0
+2022-06,Kurta,Seller,Shipped,Goa,23,10236.0
+2022-06,Kurta,Seller,Shipped,Gujarat,84,42649.0
+2022-06,Kurta,Seller,Shipped,Haryana,52,24115.0
+2022-06,Kurta,Seller,Shipped,Himachal Pradesh,14,7317.0
+2022-06,Kurta,Seller,Shipped,Jammu & Kashmir,16,8765.0
+2022-06,Kurta,Seller,Shipped,Jharkhand,27,11524.0
+2022-06,Kurta,Seller,Shipped,Karnataka,336,159390.0
+2022-06,Kurta,Seller,Shipped,Kerala,144,66210.0
+2022-06,Kurta,Seller,Shipped,Madhya Pradesh,53,25614.0
+2022-06,Kurta,Seller,Shipped,Maharashtra,401,183588.0
+2022-06,Kurta,Seller,Shipped,Manipur,6,2626.0
+2022-06,Kurta,Seller,Shipped,Meghalaya,3,1088.0
+2022-06,Kurta,Seller,Shipped,Mizoram,1,435.0
+2022-06,Kurta,Seller,Shipped,Nagaland,2,1047.0
+2022-06,Kurta,Seller,Shipped,Odisha,34,18471.0
+2022-06,Kurta,Seller,Shipped,Puducherry,8,4074.0
+2022-06,Kurta,Seller,Shipped,Punjab,29,15856.0
+2022-06,Kurta,Seller,Shipped,Rajasthan,49,25479.0
+2022-06,Kurta,Seller,Shipped,Sikkim,1,369.0
+2022-06,Kurta,Seller,Shipped,Tamil Nadu,241,103646.0
+2022-06,Kurta,Seller,Shipped,Telangana,195,89248.0
+2022-06,Kurta,Seller,Shipped,Uttar Pradesh,159,76635.0
+2022-06,Kurta,Seller,Shipped,Uttarakhand,28,12784.0
+2022-06,Kurta,Seller,Shipped,West Bengal,104,52001.0
+2022-06,Saree,Amazon,Cancelled,Andhra Pradesh,1,0.0
+2022-06,Saree,Amazon,Cancelled,Kerala,1,659.0
+2022-06,Saree,Amazon,Cancelled,Telangana,1,0.0
+2022-06,Saree,Amazon,Cancelled,Uttar Pradesh,1,0.0
+2022-06,Saree,Amazon,Shipped,Andhra Pradesh,1,885.0
+2022-06,Saree,Amazon,Shipped,Bihar,2,1318.0
+2022-06,Saree,Amazon,Shipped,Delhi,1,772.0
+2022-06,Saree,Amazon,Shipped,Karnataka,4,3110.0
+2022-06,Saree,Amazon,Shipped,Kerala,1,659.0
+2022-06,Saree,Amazon,Shipped,Madhya Pradesh,1,756.0
+2022-06,Saree,Amazon,Shipped,Maharashtra,2,1770.0
+2022-06,Saree,Amazon,Shipped,Odisha,1,885.0
+2022-06,Saree,Amazon,Shipped,Tamil Nadu,4,4069.0
+2022-06,Saree,Amazon,Shipped,Uttar Pradesh,5,4360.0
+2022-06,Saree,Amazon,Shipped,West Bengal,2,1935.0
+2022-06,Saree,Seller,Cancelled,Delhi,1,0.0
+2022-06,Saree,Seller,Cancelled,West Bengal,1,701.9
+2022-06,Saree,Seller,Returned or lost,West Bengal,1,998.0
+2022-06,Saree,Seller,Shipped,Madhya Pradesh,1,737.0
+2022-06,Saree,Seller,Shipped,Maharashtra,1,686.0
+2022-06,Saree,Seller,Shipped,Odisha,1,737.0
+2022-06,Saree,Seller,Shipped,Uttar Pradesh,1,948.0
+2022-06,Saree,Seller,Shipped,Uttarakhand,1,756.0
+2022-06,Set,Amazon,Cancelled,Andaman & Nicobar,1,0.0
+2022-06,Set,Amazon,Cancelled,Andhra Pradesh,51,18337.0
+2022-06,Set,Amazon,Cancelled,Arunachal Pradesh,1,1164.0
+2022-06,Set,Amazon,Cancelled,Assam,20,11814.0
+2022-06,Set,Amazon,Cancelled,Bihar,24,5578.0
+2022-06,Set,Amazon,Cancelled,Chandigarh,4,0.0
+2022-06,Set,Amazon,Cancelled,Chhattisgarh,13,7382.0
+2022-06,Set,Amazon,Cancelled,Delhi,67,28913.0
+2022-06,Set,Amazon,Cancelled,Goa,4,1701.0
+2022-06,Set,Amazon,Cancelled,Gujarat,40,17739.0
+2022-06,Set,Amazon,Cancelled,Haryana,54,29511.0
+2022-06,Set,Amazon,Cancelled,Himachal Pradesh,22,10162.0
+2022-06,Set,Amazon,Cancelled,Jammu & Kashmir,6,1404.0
+2022-06,Set,Amazon,Cancelled,Jharkhand,14,3774.0
+2022-06,Set,Amazon,Cancelled,Karnataka,165,65059.0
+2022-06,Set,Amazon,Cancelled,Kerala,70,33230.0
+2022-06,Set,Amazon,Cancelled,Ladakh,3,1527.0
+2022-06,Set,Amazon,Cancelled,Madhya Pradesh,34,15410.0
+2022-06,Set,Amazon,Cancelled,Maharashtra,228,86326.0
+2022-06,Set,Amazon,Cancelled,Manipur,2,582.0
+2022-06,Set,Amazon,Cancelled,Meghalaya,3,1425.0
+2022-06,Set,Amazon,Cancelled,Mizoram,2,1480.0
+2022-06,Set,Amazon,Cancelled,Nagaland,1,958.0
+2022-06,Set,Amazon,Cancelled,Odisha,38,22625.0
+2022-06,Set,Amazon,Cancelled,Puducherry,3,2345.0
+2022-06,Set,Amazon,Cancelled,Punjab,23,10935.0
+2022-06,Set,Amazon,Cancelled,Rajasthan,40,18779.0
+2022-06,Set,Amazon,Cancelled,Sikkim,8,2747.0
+2022-06,Set,Amazon,Cancelled,Tamil Nadu,91,42156.0
+2022-06,Set,Amazon,Cancelled,Telangana,110,54433.0
+2022-06,Set,Amazon,Cancelled,Tripura,2,0.0
+2022-06,Set,Amazon,Cancelled,Uttar Pradesh,141,58937.0
+2022-06,Set,Amazon,Cancelled,Uttarakhand,13,5954.0
+2022-06,Set,Amazon,Cancelled,West Bengal,59,26943.0
+2022-06,Set,Amazon,Pending,Andaman & Nicobar,2,1111.0
+2022-06,Set,Amazon,Pending,Andhra Pradesh,2,2098.0
+2022-06,Set,Amazon,Pending,Assam,1,1075.0
+2022-06,Set,Amazon,Pending,Bihar,1,882.0
+2022-06,Set,Amazon,Pending,Chandigarh,1,573.0
+2022-06,Set,Amazon,Pending,Chhattisgarh,1,1137.0
+2022-06,Set,Amazon,Pending,Delhi,9,7043.0
+2022-06,Set,Amazon,Pending,Gujarat,7,7912.0
+2022-06,Set,Amazon,Pending,Haryana,2,1329.0
+2022-06,Set,Amazon,Pending,Jammu & Kashmir,1,799.0
+2022-06,Set,Amazon,Pending,Jharkhand,2,2398.0
+2022-06,Set,Amazon,Pending,Karnataka,27,21880.0
+2022-06,Set,Amazon,Pending,Kerala,5,3248.0
+2022-06,Set,Amazon,Pending,Ladakh,1,1556.0
+2022-06,Set,Amazon,Pending,Maharashtra,28,20840.0
+2022-06,Set,Amazon,Pending,Meghalaya,1,699.0
+2022-06,Set,Amazon,Pending,Mizoram,2,1028.0
+2022-06,Set,Amazon,Pending,Odisha,11,8608.0
+2022-06,Set,Amazon,Pending,Puducherry,1,749.0
+2022-06,Set,Amazon,Pending,Punjab,4,2338.0
+2022-06,Set,Amazon,Pending,Rajasthan,3,2142.0
+2022-06,Set,Amazon,Pending,Sikkim,1,1398.0
+2022-06,Set,Amazon,Pending,Tamil Nadu,6,5079.0
+2022-06,Set,Amazon,Pending,Telangana,12,12205.0
+2022-06,Set,Amazon,Pending,Tripura,1,1329.0
+2022-06,Set,Amazon,Pending,Uttar Pradesh,12,9515.0
+2022-06,Set,Amazon,Pending,Uttarakhand,3,2141.0
+2022-06,Set,Amazon,Pending,West Bengal,8,7036.0
+2022-06,Set,Amazon,Shipped,Andaman & Nicobar,24,20890.0
+2022-06,Set,Amazon,Shipped,Andhra Pradesh,327,268497.0
+2022-06,Set,Amazon,Shipped,Arunachal Pradesh,7,6614.0
+2022-06,Set,Amazon,Shipped,Assam,95,76360.0
+2022-06,Set,Amazon,Shipped,Bihar,171,151270.0
+2022-06,Set,Amazon,Shipped,Chandigarh,22,18047.0
+2022-06,Set,Amazon,Shipped,Chhattisgarh,55,47018.0
+2022-06,Set,Amazon,Shipped,Dadra And Nagar,7,4985.0
+2022-06,Set,Amazon,Shipped,Delhi,534,442251.0
+2022-06,Set,Amazon,Shipped,Goa,56,44566.0
+2022-06,Set,Amazon,Shipped,Gujarat,309,236565.0
+2022-06,Set,Amazon,Shipped,Haryana,368,310131.0
+2022-06,Set,Amazon,Shipped,Himachal Pradesh,67,59970.0
+2022-06,Set,Amazon,Shipped,Jammu & Kashmir,69,62490.0
+2022-06,Set,Amazon,Shipped,Jharkhand,104,85379.0
+2022-06,Set,Amazon,Shipped,Karnataka,1278,1064081.0
+2022-06,Set,Amazon,Shipped,Kerala,303,264439.0
+2022-06,Set,Amazon,Shipped,Ladakh,6,5484.0
+2022-06,Set,Amazon,Shipped,Lakshadweep,1,845.0
+2022-06,Set,Amazon,Shipped,Madhya Pradesh,185,165590.0
+2022-06,Set,Amazon,Shipped,Maharashtra,1426,1167011.0
+2022-06,Set,Amazon,Shipped,Manipur,17,15281.0
+2022-06,Set,Amazon,Shipped,Meghalaya,16,11645.0
+2022-06,Set,Amazon,Shipped,Mizoram,4,3552.0
+2022-06,Set,Amazon,Shipped,Nagaland,32,29306.0
+2022-06,Set,Amazon,Shipped,Odisha,172,155571.0
+2022-06,Set,Amazon,Shipped,Puducherry,25,21015.0
+2022-06,Set,Amazon,Shipped,Punjab,142,118453.0
+2022-06,Set,Amazon,Shipped,Rajasthan,208,166609.0
+2022-06,Set,Amazon,Shipped,Sikkim,23,19123.0
+2022-06,Set,Amazon,Shipped,Tamil Nadu,679,566739.0
+2022-06,Set,Amazon,Shipped,Telangana,784,661136.0
+2022-06,Set,Amazon,Shipped,Tripura,6,5897.0
+2022-06,Set,Amazon,Shipped,Unknown,2,1706.0
+2022-06,Set,Amazon,Shipped,Uttar Pradesh,783,661600.0
+2022-06,Set,Amazon,Shipped,Uttarakhand,89,78093.0
+2022-06,Set,Amazon,Shipped,West Bengal,320,266848.0
+2022-06,Set,Seller,Cancelled,Andaman & Nicobar,4,2538.63
+2022-06,Set,Seller,Cancelled,Andhra Pradesh,35,22864.45
+2022-06,Set,Seller,Cancelled,Assam,9,4964.16
+2022-06,Set,Seller,Cancelled,Bihar,8,5783.8
+2022-06,Set,Seller,Cancelled,Chandigarh,4,1989.52
+2022-06,Set,Seller,Cancelled,Chhattisgarh,9,5514.89
+2022-06,Set,Seller,Cancelled,Dadra And Nagar,2,870.48
+2022-06,Set,Seller,Cancelled,Delhi,39,19760.79
+2022-06,Set,Seller,Cancelled,Goa,3,2665.84
+2022-06,Set,Seller,Cancelled,Gujarat,18,9999.2
+2022-06,Set,Seller,Cancelled,Haryana,15,7241.66
+2022-06,Set,Seller,Cancelled,Himachal Pradesh,14,6999.48
+2022-06,Set,Seller,Cancelled,Jammu & Kashmir,5,2373.33
+2022-06,Set,Seller,Cancelled,Jharkhand,7,3785.66
+2022-06,Set,Seller,Cancelled,Karnataka,77,40166.53
+2022-06,Set,Seller,Cancelled,Kerala,36,20840.8
+2022-06,Set,Seller,Cancelled,Ladakh,1,951.43
+2022-06,Set,Seller,Cancelled,Madhya Pradesh,20,9463.97
+2022-06,Set,Seller,Cancelled,Maharashtra,85,48260.4
+2022-06,Set,Seller,Cancelled,Meghalaya,5,3247.63
+2022-06,Set,Seller,Cancelled,Mizoram,4,2787.61
+2022-06,Set,Seller,Cancelled,Odisha,12,9287.8
+2022-06,Set,Seller,Cancelled,Puducherry,3,992.38
+2022-06,Set,Seller,Cancelled,Punjab,8,4050.07
+2022-06,Set,Seller,Cancelled,Rajasthan,18,12017.27
+2022-06,Set,Seller,Cancelled,Sikkim,2,0.0
+2022-06,Set,Seller,Cancelled,Tamil Nadu,56,38748.45
+2022-06,Set,Seller,Cancelled,Telangana,59,34318.65
+2022-06,Set,Seller,Cancelled,Tripura,5,3916.07
+2022-06,Set,Seller,Cancelled,Uttar Pradesh,68,39336.96
+2022-06,Set,Seller,Cancelled,Uttarakhand,10,5757.92
+2022-06,Set,Seller,Cancelled,West Bengal,20,11155.29
+2022-06,Set,Seller,Pending,Andaman & Nicobar,2,1398.0
+2022-06,Set,Seller,Pending,Andhra Pradesh,12,10950.0
+2022-06,Set,Seller,Pending,Arunachal Pradesh,1,1399.0
+2022-06,Set,Seller,Pending,Assam,7,6099.0
+2022-06,Set,Seller,Pending,Bihar,6,4085.0
+2022-06,Set,Seller,Pending,Chandigarh,1,565.0
+2022-06,Set,Seller,Pending,Chhattisgarh,3,2026.0
+2022-06,Set,Seller,Pending,Delhi,10,7714.0
+2022-06,Set,Seller,Pending,Goa,1,0.0
+2022-06,Set,Seller,Pending,Gujarat,7,6693.0
+2022-06,Set,Seller,Pending,Haryana,9,7155.0
+2022-06,Set,Seller,Pending,Himachal Pradesh,1,852.0
+2022-06,Set,Seller,Pending,Jammu & Kashmir,3,1598.0
+2022-06,Set,Seller,Pending,Jharkhand,2,1959.0
+2022-06,Set,Seller,Pending,Karnataka,31,26040.0
+2022-06,Set,Seller,Pending,Kerala,5,3066.0
+2022-06,Set,Seller,Pending,Madhya Pradesh,4,2640.0
+2022-06,Set,Seller,Pending,Maharashtra,24,18313.0
+2022-06,Set,Seller,Pending,Manipur,1,899.0
+2022-06,Set,Seller,Pending,Meghalaya,1,699.0
+2022-06,Set,Seller,Pending,Nagaland,2,1024.0
+2022-06,Set,Seller,Pending,Odisha,1,1075.0
+2022-06,Set,Seller,Pending,Puducherry,1,635.0
+2022-06,Set,Seller,Pending,Punjab,3,2215.0
+2022-06,Set,Seller,Pending,Rajasthan,5,4340.0
+2022-06,Set,Seller,Pending,Tamil Nadu,10,8700.0
+2022-06,Set,Seller,Pending,Telangana,17,15493.0
+2022-06,Set,Seller,Pending,Uttar Pradesh,25,22324.0
+2022-06,Set,Seller,Pending,Uttarakhand,1,0.0
+2022-06,Set,Seller,Pending,West Bengal,4,3939.0
+2022-06,Set,Seller,Returned or lost,Andhra Pradesh,7,6292.0
+2022-06,Set,Seller,Returned or lost,Assam,6,5996.0
+2022-06,Set,Seller,Returned or lost,Bihar,6,5340.0
+2022-06,Set,Seller,Returned or lost,Chandigarh,1,771.0
+2022-06,Set,Seller,Returned or lost,Delhi,12,9404.0
+2022-06,Set,Seller,Returned or lost,Gujarat,4,3258.0
+2022-06,Set,Seller,Returned or lost,Haryana,3,2102.0
+2022-06,Set,Seller,Returned or lost,Himachal Pradesh,2,2166.0
+2022-06,Set,Seller,Returned or lost,Jharkhand,1,759.0
+2022-06,Set,Seller,Returned or lost,Karnataka,14,9957.0
+2022-06,Set,Seller,Returned or lost,Kerala,1,999.0
+2022-06,Set,Seller,Returned or lost,Madhya Pradesh,5,4332.0
+2022-06,Set,Seller,Returned or lost,Maharashtra,31,26505.0
+2022-06,Set,Seller,Returned or lost,Manipur,1,1399.0
+2022-06,Set,Seller,Returned or lost,Mizoram,1,771.0
+2022-06,Set,Seller,Returned or lost,Nagaland,2,2113.0
+2022-06,Set,Seller,Returned or lost,Odisha,8,7055.0
+2022-06,Set,Seller,Returned or lost,Punjab,4,3454.0
+2022-06,Set,Seller,Returned or lost,Rajasthan,5,5149.0
+2022-06,Set,Seller,Returned or lost,Tamil Nadu,11,9269.0
+2022-06,Set,Seller,Returned or lost,Telangana,18,14078.0
+2022-06,Set,Seller,Returned or lost,Tripura,1,1063.0
+2022-06,Set,Seller,Returned or lost,Uttar Pradesh,25,21646.0
+2022-06,Set,Seller,Returned or lost,Uttarakhand,6,4408.0
+2022-06,Set,Seller,Returned or lost,West Bengal,9,8674.0
+2022-06,Set,Seller,Shipped,Andaman & Nicobar,6,5473.0
+2022-06,Set,Seller,Shipped,Andhra Pradesh,119,105126.0
+2022-06,Set,Seller,Shipped,Arunachal Pradesh,4,3802.0
+2022-06,Set,Seller,Shipped,Assam,47,42532.0
+2022-06,Set,Seller,Shipped,Bihar,65,58231.0
+2022-06,Set,Seller,Shipped,Chandigarh,7,5118.0
+2022-06,Set,Seller,Shipped,Chhattisgarh,20,17588.0
+2022-06,Set,Seller,Shipped,Dadra And Nagar,1,1031.0
+2022-06,Set,Seller,Shipped,Delhi,175,148107.0
+2022-06,Set,Seller,Shipped,Goa,26,21105.0
+2022-06,Set,Seller,Shipped,Gujarat,82,66491.0
+2022-06,Set,Seller,Shipped,Haryana,104,88230.0
+2022-06,Set,Seller,Shipped,Himachal Pradesh,27,23513.0
+2022-06,Set,Seller,Shipped,Jammu & Kashmir,28,22279.0
+2022-06,Set,Seller,Shipped,Jharkhand,33,27179.0
+2022-06,Set,Seller,Shipped,Karnataka,323,260682.0
+2022-06,Set,Seller,Shipped,Kerala,132,107117.0
+2022-06,Set,Seller,Shipped,Ladakh,2,2884.0
+2022-06,Set,Seller,Shipped,Madhya Pradesh,68,59968.0
+2022-06,Set,Seller,Shipped,Maharashtra,419,347935.0
+2022-06,Set,Seller,Shipped,Manipur,11,10226.0
+2022-06,Set,Seller,Shipped,Meghalaya,1,1281.0
+2022-06,Set,Seller,Shipped,Mizoram,4,2536.0
+2022-06,Set,Seller,Shipped,Nagaland,12,12021.0
+2022-06,Set,Seller,Shipped,Odisha,48,42690.0
+2022-06,Set,Seller,Shipped,Puducherry,8,6985.0
+2022-06,Set,Seller,Shipped,Punjab,47,38923.0
+2022-06,Set,Seller,Shipped,Rajasthan,80,72230.0
+2022-06,Set,Seller,Shipped,Sikkim,6,5104.0
+2022-06,Set,Seller,Shipped,Tamil Nadu,194,154767.0
+2022-06,Set,Seller,Shipped,Telangana,202,179439.0
+2022-06,Set,Seller,Shipped,Tripura,5,5033.0
+2022-06,Set,Seller,Shipped,Unknown,1,792.0
+2022-06,Set,Seller,Shipped,Uttar Pradesh,279,238150.0
+2022-06,Set,Seller,Shipped,Uttarakhand,40,31972.0
+2022-06,Set,Seller,Shipped,West Bengal,89,76122.0
+2022-06,Top,Amazon,Cancelled,Andhra Pradesh,9,4070.0
+2022-06,Top,Amazon,Cancelled,Arunachal Pradesh,1,574.0
+2022-06,Top,Amazon,Cancelled,Assam,2,518.0
+2022-06,Top,Amazon,Cancelled,Bihar,3,493.0
+2022-06,Top,Amazon,Cancelled,Chhattisgarh,3,1518.0
+2022-06,Top,Amazon,Cancelled,Delhi,22,8065.0
+2022-06,Top,Amazon,Cancelled,Goa,1,649.0
+2022-06,Top,Amazon,Cancelled,Gujarat,7,3401.0
+2022-06,Top,Amazon,Cancelled,Haryana,11,5661.0
+2022-06,Top,Amazon,Cancelled,Himachal Pradesh,1,0.0
+2022-06,Top,Amazon,Cancelled,Jammu & Kashmir,2,693.0
+2022-06,Top,Amazon,Cancelled,Jharkhand,1,0.0
+2022-06,Top,Amazon,Cancelled,Karnataka,38,13164.0
+2022-06,Top,Amazon,Cancelled,Kerala,4,1552.0
+2022-06,Top,Amazon,Cancelled,Madhya Pradesh,3,1200.0
+2022-06,Top,Amazon,Cancelled,Maharashtra,53,26779.0
+2022-06,Top,Amazon,Cancelled,Meghalaya,2,758.0
+2022-06,Top,Amazon,Cancelled,Odisha,4,343.0
+2022-06,Top,Amazon,Cancelled,Punjab,6,2680.0
+2022-06,Top,Amazon,Cancelled,Rajasthan,6,572.0
+2022-06,Top,Amazon,Cancelled,Sikkim,3,1816.0
+2022-06,Top,Amazon,Cancelled,Tamil Nadu,10,2711.0
+2022-06,Top,Amazon,Cancelled,Telangana,9,6475.0
+2022-06,Top,Amazon,Cancelled,Uttar Pradesh,19,10187.0
+2022-06,Top,Amazon,Cancelled,Uttarakhand,5,2426.0
+2022-06,Top,Amazon,Cancelled,West Bengal,10,4207.0
+2022-06,Top,Amazon,Pending,Andhra Pradesh,1,493.0
+2022-06,Top,Amazon,Pending,Arunachal Pradesh,1,487.0
+2022-06,Top,Amazon,Pending,Bihar,1,599.0
+2022-06,Top,Amazon,Pending,Delhi,2,1271.0
+2022-06,Top,Amazon,Pending,Gujarat,4,2082.0
+2022-06,Top,Amazon,Pending,Haryana,2,916.0
+2022-06,Top,Amazon,Pending,Jammu & Kashmir,1,758.0
+2022-06,Top,Amazon,Pending,Karnataka,6,3688.0
+2022-06,Top,Amazon,Pending,Kerala,2,1011.0
+2022-06,Top,Amazon,Pending,Madhya Pradesh,1,879.0
+2022-06,Top,Amazon,Pending,Maharashtra,5,2452.0
+2022-06,Top,Amazon,Pending,Mizoram,1,518.0
+2022-06,Top,Amazon,Pending,Tamil Nadu,6,3252.0
+2022-06,Top,Amazon,Pending,Telangana,3,1969.0
+2022-06,Top,Amazon,Pending,Uttar Pradesh,2,1407.0
+2022-06,Top,Amazon,Pending,West Bengal,1,0.0
+2022-06,Top,Amazon,Shipped,Andaman & Nicobar,2,1342.0
+2022-06,Top,Amazon,Shipped,Andhra Pradesh,31,20951.0
+2022-06,Top,Amazon,Shipped,Arunachal Pradesh,10,6310.0
+2022-06,Top,Amazon,Shipped,Assam,19,11355.0
+2022-06,Top,Amazon,Shipped,Bihar,17,11103.0
+2022-06,Top,Amazon,Shipped,Chandigarh,8,4977.0
+2022-06,Top,Amazon,Shipped,Chhattisgarh,3,1630.0
+2022-06,Top,Amazon,Shipped,Dadra And Nagar,1,693.0
+2022-06,Top,Amazon,Shipped,Delhi,162,99169.0
+2022-06,Top,Amazon,Shipped,Goa,16,9328.0
+2022-06,Top,Amazon,Shipped,Gujarat,58,36956.0
+2022-06,Top,Amazon,Shipped,Haryana,114,72155.0
+2022-06,Top,Amazon,Shipped,Himachal Pradesh,7,4840.0
+2022-06,Top,Amazon,Shipped,Jammu & Kashmir,5,3117.0
+2022-06,Top,Amazon,Shipped,Jharkhand,10,5858.0
+2022-06,Top,Amazon,Shipped,Karnataka,289,178075.0
+2022-06,Top,Amazon,Shipped,Kerala,54,34710.0
+2022-06,Top,Amazon,Shipped,Ladakh,1,908.0
+2022-06,Top,Amazon,Shipped,Madhya Pradesh,32,18313.0
+2022-06,Top,Amazon,Shipped,Maharashtra,422,253453.0
+2022-06,Top,Amazon,Shipped,Manipur,2,1529.0
+2022-06,Top,Amazon,Shipped,Nagaland,1,443.0
+2022-06,Top,Amazon,Shipped,Odisha,22,13073.0
+2022-06,Top,Amazon,Shipped,Puducherry,4,2570.0
+2022-06,Top,Amazon,Shipped,Punjab,40,24490.0
+2022-06,Top,Amazon,Shipped,Rajasthan,43,27016.0
+2022-06,Top,Amazon,Shipped,Sikkim,2,1584.0
+2022-06,Top,Amazon,Shipped,Tamil Nadu,110,69862.0
+2022-06,Top,Amazon,Shipped,Telangana,103,67765.0
+2022-06,Top,Amazon,Shipped,Tripura,1,663.0
+2022-06,Top,Amazon,Shipped,Uttar Pradesh,136,85542.0
+2022-06,Top,Amazon,Shipped,Uttarakhand,26,16639.0
+2022-06,Top,Amazon,Shipped,West Bengal,69,41517.0
+2022-06,Top,Seller,Cancelled,Andhra Pradesh,2,1215.24
+2022-06,Top,Seller,Cancelled,Assam,2,981.9
+2022-06,Top,Seller,Cancelled,Dadra And Nagar,1,0.0
+2022-06,Top,Seller,Cancelled,Delhi,3,764.76
+2022-06,Top,Seller,Cancelled,Gujarat,2,633.34
+2022-06,Top,Seller,Cancelled,Haryana,3,1196.19
+2022-06,Top,Seller,Cancelled,Jammu & Kashmir,1,0.0
+2022-06,Top,Seller,Cancelled,Karnataka,11,3720.0
+2022-06,Top,Seller,Cancelled,Kerala,3,1333.33
+2022-06,Top,Seller,Cancelled,Madhya Pradesh,1,488.57
+2022-06,Top,Seller,Cancelled,Maharashtra,21,9809.51
+2022-06,Top,Seller,Cancelled,Nagaland,2,939.04
+2022-06,Top,Seller,Cancelled,Odisha,1,989.52
+2022-06,Top,Seller,Cancelled,Punjab,2,1308.57
+2022-06,Top,Seller,Cancelled,Rajasthan,1,473.33
+2022-06,Top,Seller,Cancelled,Tamil Nadu,6,3132.38
+2022-06,Top,Seller,Cancelled,Telangana,3,978.1
+2022-06,Top,Seller,Cancelled,Uttar Pradesh,8,4352.38
+2022-06,Top,Seller,Cancelled,Uttarakhand,2,1320.0
+2022-06,Top,Seller,Cancelled,West Bengal,7,2144.76
+2022-06,Top,Seller,Pending,Andaman & Nicobar,1,690.0
+2022-06,Top,Seller,Pending,Andhra Pradesh,1,726.0
+2022-06,Top,Seller,Pending,Assam,2,1296.0
+2022-06,Top,Seller,Pending,Chhattisgarh,1,574.0
+2022-06,Top,Seller,Pending,Delhi,2,1442.0
+2022-06,Top,Seller,Pending,Haryana,2,881.0
+2022-06,Top,Seller,Pending,Himachal Pradesh,1,574.0
+2022-06,Top,Seller,Pending,Karnataka,5,2152.0
+2022-06,Top,Seller,Pending,Kerala,1,518.0
+2022-06,Top,Seller,Pending,Maharashtra,8,4095.0
+2022-06,Top,Seller,Pending,Mizoram,1,518.0
+2022-06,Top,Seller,Pending,Odisha,1,388.0
+2022-06,Top,Seller,Pending,Punjab,1,377.0
+2022-06,Top,Seller,Pending,Tamil Nadu,3,1457.0
+2022-06,Top,Seller,Pending,Telangana,1,330.0
+2022-06,Top,Seller,Pending,Uttar Pradesh,2,1347.0
+2022-06,Top,Seller,Pending,West Bengal,1,346.0
+2022-06,Top,Seller,Returned or lost,Assam,1,693.0
+2022-06,Top,Seller,Returned or lost,Bihar,2,1162.0
+2022-06,Top,Seller,Returned or lost,Delhi,1,518.0
+2022-06,Top,Seller,Returned or lost,Haryana,3,1684.0
+2022-06,Top,Seller,Returned or lost,Jammu & Kashmir,1,513.0
+2022-06,Top,Seller,Returned or lost,Kerala,1,463.0
+2022-06,Top,Seller,Returned or lost,Maharashtra,6,3414.0
+2022-06,Top,Seller,Returned or lost,Tamil Nadu,2,1601.0
+2022-06,Top,Seller,Returned or lost,Telangana,2,479.0
+2022-06,Top,Seller,Returned or lost,Uttar Pradesh,3,1643.0
+2022-06,Top,Seller,Returned or lost,Uttarakhand,1,493.0
+2022-06,Top,Seller,Returned or lost,West Bengal,1,443.0
+2022-06,Top,Seller,Shipped,Andhra Pradesh,12,8254.0
+2022-06,Top,Seller,Shipped,Arunachal Pradesh,3,1219.0
+2022-06,Top,Seller,Shipped,Assam,7,3713.0
+2022-06,Top,Seller,Shipped,Bihar,8,4914.0
+2022-06,Top,Seller,Shipped,Chandigarh,1,625.0
+2022-06,Top,Seller,Shipped,Chhattisgarh,6,3059.0
+2022-06,Top,Seller,Shipped,Delhi,23,12017.0
+2022-06,Top,Seller,Shipped,Goa,6,3145.0
+2022-06,Top,Seller,Shipped,Gujarat,14,7120.0
+2022-06,Top,Seller,Shipped,Haryana,20,11373.0
+2022-06,Top,Seller,Shipped,Himachal Pradesh,3,1452.0
+2022-06,Top,Seller,Shipped,Jammu & Kashmir,1,693.0
+2022-06,Top,Seller,Shipped,Jharkhand,1,625.0
+2022-06,Top,Seller,Shipped,Karnataka,55,27953.0
+2022-06,Top,Seller,Shipped,Kerala,11,6130.0
+2022-06,Top,Seller,Shipped,Madhya Pradesh,6,2584.0
+2022-06,Top,Seller,Shipped,Maharashtra,74,37548.0
+2022-06,Top,Seller,Shipped,Mizoram,2,872.0
+2022-06,Top,Seller,Shipped,Nagaland,3,1235.0
+2022-06,Top,Seller,Shipped,Odisha,4,2316.0
+2022-06,Top,Seller,Shipped,Puducherry,1,483.0
+2022-06,Top,Seller,Shipped,Punjab,14,8118.0
+2022-06,Top,Seller,Shipped,Rajasthan,5,2626.0
+2022-06,Top,Seller,Shipped,Sikkim,1,421.0
+2022-06,Top,Seller,Shipped,Tamil Nadu,28,13997.0
+2022-06,Top,Seller,Shipped,Telangana,25,14384.0
+2022-06,Top,Seller,Shipped,Uttar Pradesh,33,17440.0
+2022-06,Top,Seller,Shipped,Uttarakhand,3,1423.0
+2022-06,Top,Seller,Shipped,West Bengal,26,13214.0
+2022-06,Western Dress,Amazon,Cancelled,Andaman & Nicobar,1,0.0
+2022-06,Western Dress,Amazon,Cancelled,Andhra Pradesh,18,9726.0
+2022-06,Western Dress,Amazon,Cancelled,Assam,3,2093.0
+2022-06,Western Dress,Amazon,Cancelled,Bihar,5,1683.0
+2022-06,Western Dress,Amazon,Cancelled,Chandigarh,1,0.0
+2022-06,Western Dress,Amazon,Cancelled,Chhattisgarh,1,0.0
+2022-06,Western Dress,Amazon,Cancelled,Delhi,30,12092.0
+2022-06,Western Dress,Amazon,Cancelled,Goa,1,0.0
+2022-06,Western Dress,Amazon,Cancelled,Gujarat,10,6454.0
+2022-06,Western Dress,Amazon,Cancelled,Haryana,10,4852.0
+2022-06,Western Dress,Amazon,Cancelled,Himachal Pradesh,1,735.0
+2022-06,Western Dress,Amazon,Cancelled,Jammu & Kashmir,1,0.0
+2022-06,Western Dress,Amazon,Cancelled,Jharkhand,4,1168.0
+2022-06,Western Dress,Amazon,Cancelled,Karnataka,41,19978.0
+2022-06,Western Dress,Amazon,Cancelled,Kerala,26,13109.0
+2022-06,Western Dress,Amazon,Cancelled,Madhya Pradesh,5,1470.0
+2022-06,Western Dress,Amazon,Cancelled,Maharashtra,42,20749.0
+2022-06,Western Dress,Amazon,Cancelled,Meghalaya,2,1470.0
+2022-06,Western Dress,Amazon,Cancelled,Odisha,2,1615.0
+2022-06,Western Dress,Amazon,Cancelled,Punjab,1,0.0
+2022-06,Western Dress,Amazon,Cancelled,Rajasthan,5,735.0
+2022-06,Western Dress,Amazon,Cancelled,Tamil Nadu,30,12951.0
+2022-06,Western Dress,Amazon,Cancelled,Telangana,43,21046.0
+2022-06,Western Dress,Amazon,Cancelled,Uttar Pradesh,18,6267.0
+2022-06,Western Dress,Amazon,Cancelled,Uttarakhand,8,4731.0
+2022-06,Western Dress,Amazon,Cancelled,West Bengal,12,4617.0
+2022-06,Western Dress,Amazon,Pending,Delhi,3,2947.0
+2022-06,Western Dress,Amazon,Pending,Goa,1,735.0
+2022-06,Western Dress,Amazon,Pending,Gujarat,1,885.0
+2022-06,Western Dress,Amazon,Pending,Haryana,3,2030.0
+2022-06,Western Dress,Amazon,Pending,Karnataka,3,2261.0
+2022-06,Western Dress,Amazon,Pending,Kerala,3,2333.0
+2022-06,Western Dress,Amazon,Pending,Maharashtra,9,7428.0
+2022-06,Western Dress,Amazon,Pending,Meghalaya,2,1470.0
+2022-06,Western Dress,Amazon,Pending,Nagaland,1,741.0
+2022-06,Western Dress,Amazon,Pending,Tamil Nadu,4,2936.0
+2022-06,Western Dress,Amazon,Pending,Telangana,3,2039.0
+2022-06,Western Dress,Amazon,Pending,Uttar Pradesh,7,5665.0
+2022-06,Western Dress,Amazon,Pending,Uttarakhand,1,735.0
+2022-06,Western Dress,Amazon,Pending,West Bengal,2,1749.0
+2022-06,Western Dress,Amazon,Shipped,Andaman & Nicobar,1,741.0
+2022-06,Western Dress,Amazon,Shipped,Andhra Pradesh,110,87031.0
+2022-06,Western Dress,Amazon,Shipped,Arunachal Pradesh,2,1705.0
+2022-06,Western Dress,Amazon,Shipped,Assam,26,22046.0
+2022-06,Western Dress,Amazon,Shipped,Bihar,31,25647.0
+2022-06,Western Dress,Amazon,Shipped,Chandigarh,4,2305.0
+2022-06,Western Dress,Amazon,Shipped,Chhattisgarh,10,6710.0
+2022-06,Western Dress,Amazon,Shipped,Delhi,143,121360.0
+2022-06,Western Dress,Amazon,Shipped,Goa,18,13886.0
+2022-06,Western Dress,Amazon,Shipped,Gujarat,89,71798.0
+2022-06,Western Dress,Amazon,Shipped,Haryana,110,93047.0
+2022-06,Western Dress,Amazon,Shipped,Himachal Pradesh,5,3681.0
+2022-06,Western Dress,Amazon,Shipped,Jammu & Kashmir,5,4482.0
+2022-06,Western Dress,Amazon,Shipped,Jharkhand,9,7901.0
+2022-06,Western Dress,Amazon,Shipped,Karnataka,422,345120.0
+2022-06,Western Dress,Amazon,Shipped,Kerala,165,127085.0
+2022-06,Western Dress,Amazon,Shipped,Ladakh,1,735.0
+2022-06,Western Dress,Amazon,Shipped,Madhya Pradesh,30,21663.0
+2022-06,Western Dress,Amazon,Shipped,Maharashtra,442,344994.0
+2022-06,Western Dress,Amazon,Shipped,Manipur,4,2940.0
+2022-06,Western Dress,Amazon,Shipped,Meghalaya,5,3269.0
+2022-06,Western Dress,Amazon,Shipped,Nagaland,5,3762.0
+2022-06,Western Dress,Amazon,Shipped,Odisha,31,25083.0
+2022-06,Western Dress,Amazon,Shipped,Puducherry,3,3016.0
+2022-06,Western Dress,Amazon,Shipped,Punjab,26,19919.0
+2022-06,Western Dress,Amazon,Shipped,Rajasthan,47,36004.0
+2022-06,Western Dress,Amazon,Shipped,Sikkim,8,5196.0
+2022-06,Western Dress,Amazon,Shipped,Tamil Nadu,212,170573.0
+2022-06,Western Dress,Amazon,Shipped,Telangana,306,256437.0
+2022-06,Western Dress,Amazon,Shipped,Tripura,3,2148.0
+2022-06,Western Dress,Amazon,Shipped,Uttar Pradesh,152,116093.0
+2022-06,Western Dress,Amazon,Shipped,Uttarakhand,17,13361.0
+2022-06,Western Dress,Amazon,Shipped,West Bengal,94,74949.0
+2022-06,Western Dress,Seller,Cancelled,Andaman & Nicobar,1,700.0
+2022-06,Western Dress,Seller,Cancelled,Andhra Pradesh,24,13114.3
+2022-06,Western Dress,Seller,Cancelled,Assam,7,2100.0
+2022-06,Western Dress,Seller,Cancelled,Bihar,5,2100.0
+2022-06,Western Dress,Seller,Cancelled,Chandigarh,2,1390.48
+2022-06,Western Dress,Seller,Cancelled,Chhattisgarh,2,1434.29
+2022-06,Western Dress,Seller,Cancelled,Delhi,21,10365.72
+2022-06,Western Dress,Seller,Cancelled,Gujarat,17,11427.44
+2022-06,Western Dress,Seller,Cancelled,Haryana,6,3500.0
+2022-06,Western Dress,Seller,Cancelled,Himachal Pradesh,1,700.0
+2022-06,Western Dress,Seller,Cancelled,Jammu & Kashmir,3,2090.48
+2022-06,Western Dress,Seller,Cancelled,Jharkhand,1,1112.38
+2022-06,Western Dress,Seller,Cancelled,Karnataka,34,15490.68
+2022-06,Western Dress,Seller,Cancelled,Kerala,52,27958.13
+2022-06,Western Dress,Seller,Cancelled,Ladakh,1,700.0
+2022-06,Western Dress,Seller,Cancelled,Madhya Pradesh,8,4039.05
+2022-06,Western Dress,Seller,Cancelled,Maharashtra,54,29847.66
+2022-06,Western Dress,Seller,Cancelled,Meghalaya,4,2800.0
+2022-06,Western Dress,Seller,Cancelled,Nagaland,1,700.0
+2022-06,Western Dress,Seller,Cancelled,Odisha,7,4200.0
+2022-06,Western Dress,Seller,Cancelled,Puducherry,2,1112.38
+2022-06,Western Dress,Seller,Cancelled,Punjab,6,2747.62
+2022-06,Western Dress,Seller,Cancelled,Rajasthan,3,1400.0
+2022-06,Western Dress,Seller,Cancelled,Sikkim,2,700.0
+2022-06,Western Dress,Seller,Cancelled,Tamil Nadu,25,13018.11
+2022-06,Western Dress,Seller,Cancelled,Telangana,40,19577.69
+2022-06,Western Dress,Seller,Cancelled,Uttar Pradesh,33,17065.75
+2022-06,Western Dress,Seller,Cancelled,Uttarakhand,7,1984.76
+2022-06,Western Dress,Seller,Cancelled,West Bengal,14,7668.57
+2022-06,Western Dress,Seller,Pending,Andhra Pradesh,8,5565.0
+2022-06,Western Dress,Seller,Pending,Assam,3,2069.0
+2022-06,Western Dress,Seller,Pending,Bihar,3,2269.0
+2022-06,Western Dress,Seller,Pending,Chhattisgarh,2,1470.0
+2022-06,Western Dress,Seller,Pending,Delhi,8,5945.0
+2022-06,Western Dress,Seller,Pending,Goa,1,735.0
+2022-06,Western Dress,Seller,Pending,Gujarat,4,3104.0
+2022-06,Western Dress,Seller,Pending,Haryana,1,0.0
+2022-06,Western Dress,Seller,Pending,Jharkhand,1,799.0
+2022-06,Western Dress,Seller,Pending,Karnataka,21,15892.0
+2022-06,Western Dress,Seller,Pending,Kerala,14,10867.0
+2022-06,Western Dress,Seller,Pending,Madhya Pradesh,2,1470.0
+2022-06,Western Dress,Seller,Pending,Maharashtra,15,11040.0
+2022-06,Western Dress,Seller,Pending,Odisha,2,1460.0
+2022-06,Western Dress,Seller,Pending,Rajasthan,1,725.0
+2022-06,Western Dress,Seller,Pending,Tamil Nadu,12,8902.0
+2022-06,Western Dress,Seller,Pending,Telangana,13,10005.0
+2022-06,Western Dress,Seller,Pending,Uttar Pradesh,8,5998.0
+2022-06,Western Dress,Seller,Pending,Uttarakhand,1,735.0
+2022-06,Western Dress,Seller,Pending,West Bengal,8,5664.0
+2022-06,Western Dress,Seller,Returned or lost,Andaman & Nicobar,1,735.0
+2022-06,Western Dress,Seller,Returned or lost,Andhra Pradesh,9,8017.0
+2022-06,Western Dress,Seller,Returned or lost,Assam,2,1470.0
+2022-06,Western Dress,Seller,Returned or lost,Bihar,2,1460.0
+2022-06,Western Dress,Seller,Returned or lost,Chandigarh,1,845.0
+2022-06,Western Dress,Seller,Returned or lost,Delhi,3,2349.0
+2022-06,Western Dress,Seller,Returned or lost,Goa,1,899.0
+2022-06,Western Dress,Seller,Returned or lost,Gujarat,2,1349.0
+2022-06,Western Dress,Seller,Returned or lost,Haryana,4,2942.0
+2022-06,Western Dress,Seller,Returned or lost,Jammu & Kashmir,2,1893.0
+2022-06,Western Dress,Seller,Returned or lost,Karnataka,15,11232.0
+2022-06,Western Dress,Seller,Returned or lost,Kerala,10,7500.0
+2022-06,Western Dress,Seller,Returned or lost,Maharashtra,11,6531.0
+2022-06,Western Dress,Seller,Returned or lost,Odisha,3,2231.0
+2022-06,Western Dress,Seller,Returned or lost,Puducherry,1,899.0
+2022-06,Western Dress,Seller,Returned or lost,Rajasthan,1,735.0
+2022-06,Western Dress,Seller,Returned or lost,Tamil Nadu,14,10776.0
+2022-06,Western Dress,Seller,Returned or lost,Telangana,17,12987.0
+2022-06,Western Dress,Seller,Returned or lost,Tripura,1,735.0
+2022-06,Western Dress,Seller,Returned or lost,Uttar Pradesh,12,8876.0
+2022-06,Western Dress,Seller,Returned or lost,Uttarakhand,1,735.0
+2022-06,Western Dress,Seller,Returned or lost,West Bengal,7,5217.0
+2022-06,Western Dress,Seller,Shipped,Andaman & Nicobar,5,3675.0
+2022-06,Western Dress,Seller,Shipped,Andhra Pradesh,86,66105.0
+2022-06,Western Dress,Seller,Shipped,Arunachal Pradesh,4,2930.0
+2022-06,Western Dress,Seller,Shipped,Assam,24,18123.0
+2022-06,Western Dress,Seller,Shipped,Bihar,31,22480.0
+2022-06,Western Dress,Seller,Shipped,Chandigarh,4,2930.0
+2022-06,Western Dress,Seller,Shipped,Chhattisgarh,14,10306.0
+2022-06,Western Dress,Seller,Shipped,Delhi,53,37496.0
+2022-06,Western Dress,Seller,Shipped,Goa,14,10594.0
+2022-06,Western Dress,Seller,Shipped,Gujarat,68,51437.0
+2022-06,Western Dress,Seller,Shipped,Haryana,37,29370.0
+2022-06,Western Dress,Seller,Shipped,Himachal Pradesh,6,5306.0
+2022-06,Western Dress,Seller,Shipped,Jammu & Kashmir,7,5115.0
+2022-06,Western Dress,Seller,Shipped,Jharkhand,14,10331.0
+2022-06,Western Dress,Seller,Shipped,Karnataka,244,178512.0
+2022-06,Western Dress,Seller,Shipped,Kerala,173,125933.0
+2022-06,Western Dress,Seller,Shipped,Madhya Pradesh,42,31347.0
+2022-06,Western Dress,Seller,Shipped,Maharashtra,284,209439.0
+2022-06,Western Dress,Seller,Shipped,Manipur,4,3017.0
+2022-06,Western Dress,Seller,Shipped,Meghalaya,7,4813.0
+2022-06,Western Dress,Seller,Shipped,Mizoram,1,735.0
+2022-06,Western Dress,Seller,Shipped,Nagaland,4,2440.0
+2022-06,Western Dress,Seller,Shipped,Odisha,29,21992.0
+2022-06,Western Dress,Seller,Shipped,Puducherry,5,3839.0
+2022-06,Western Dress,Seller,Shipped,Punjab,13,9478.0
+2022-06,Western Dress,Seller,Shipped,Rajasthan,31,22952.0
+2022-06,Western Dress,Seller,Shipped,Sikkim,2,1984.0
+2022-06,Western Dress,Seller,Shipped,Tamil Nadu,156,115529.0
+2022-06,Western Dress,Seller,Shipped,Telangana,179,143236.0
+2022-06,Western Dress,Seller,Shipped,Tripura,2,1470.0
+2022-06,Western Dress,Seller,Shipped,Unknown,1,735.0
+2022-06,Western Dress,Seller,Shipped,Uttar Pradesh,117,87184.0
+2022-06,Western Dress,Seller,Shipped,Uttarakhand,13,9688.0
+2022-06,Western Dress,Seller,Shipped,West Bengal,63,46459.0

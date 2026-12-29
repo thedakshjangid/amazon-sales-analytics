@@ -1,0 +1,47 @@
+table cancelled_by_category
+	lineageTag: 50629026-337c-5153-920b-7f6922b2bef5
+
+	measure 'Shipped by Amazon (%)' = SUM(cancelled_by_category[amazon_cancelled_pct])
+		formatString: 0.0
+		lineageTag: 7ac7b308-4c6d-5179-a032-9d0773ba86ea
+
+	measure 'Shipped by the seller (%)' = SUM(cancelled_by_category[seller_cancelled_pct])
+		formatString: 0.0
+		lineageTag: b61ae4e9-afaa-581b-87c0-8ccbe7db9c2f
+
+	column category
+		dataType: string
+		lineageTag: 4dcb2d5c-e87e-5781-bd64-fccb81291fa5
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column amazon_cancelled_pct
+		dataType: double
+		lineageTag: fc7978c7-8bb4-5417-9b2d-4838840e48fd
+		summarizeBy: none
+		sourceColumn: amazon_cancelled_pct
+
+		annotation SummarizationSetBy = User
+
+	column seller_cancelled_pct
+		dataType: double
+		lineageTag: 7c1c811d-4316-5712-ac50-b3582adfad57
+		summarizeBy: none
+		sourceColumn: seller_cancelled_pct
+
+		annotation SummarizationSetBy = User
+
+	partition cancelled_by_category = m
+		mode: import
+		source =
+				let
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText("i45WCk4tUdJRMjTWMwZR5noWSrE60UrepUUliRBxQxBloWcEFg9PLS5JLcpTcClKLS4GSRgCNQApMz0DsHxIfgFE1ABEmYJ0xQIA", BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"category", "amazon_cancelled_pct", "seller_cancelled_pct"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"category", type text}, {"amazon_cancelled_pct", type number}, {"seller_cancelled_pct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

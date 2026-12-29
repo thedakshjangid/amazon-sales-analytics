@@ -1,0 +1,35 @@
+table top_states
+	lineageTag: 6c5e9aee-bd1b-56e1-bef6-a883dc740e47
+
+	measure 'State net sales (Rs lakh)' = SUM(top_states[net_sales_rs]) / 100000
+		formatString: #,##0.0
+		lineageTag: 35d4d574-4448-52a7-85be-16d4e0a4ac3e
+
+	column state
+		dataType: string
+		lineageTag: 58a9b415-c943-5025-a9b0-3dd1673e1ace
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = User
+
+	column net_sales_rs
+		dataType: double
+		lineageTag: 87cc5fb4-0c73-59de-b3d4-089ce2d770b9
+		summarizeBy: none
+		sourceColumn: net_sales_rs
+
+		annotation SummarizationSetBy = User
+
+	partition top_states = m
+		mode: import
+		source =
+				let
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText("Tc4xD8IgEIbhv9IwG8MdhcKocTAxGgeNQ9PhkhJpRAaKg/9eUJq43hP43r5nR3IUaXYpElsxQC6FMXrN2bDq2YFioESPQkYiahBVLtZTuFMookC3ErDKNSWKzTnSaGdXlKMA4Ms7ek6+OdH4yiS14qpVlXbWuylfhdEglVwSbCRfVoTALv9Uzzc7p2Zrc4IvBiihWzY2YXSR/hJQo9ByCdxTfP/CMbcZ8V0aPg==", BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"state", "net_sales_rs"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"state", type text}, {"net_sales_rs", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
