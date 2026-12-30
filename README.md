@@ -59,7 +59,3 @@ The queries are in [queries.sql](sales_analysis/queries.sql). The Power BI dashb
 python app.py
 python -m pytest tests
 ```
-
-## AI help
-
-An AI assistant (Claude) helped write the code and text in this project.
